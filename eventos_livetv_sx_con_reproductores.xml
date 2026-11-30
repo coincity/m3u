@@ -1,4343 +1,1173 @@
 <?xml version='1.0' encoding='utf-8'?>
-<eventos generado="2026-11-29 11:58:02" total="434">
+<eventos generado="2026-11-30 12:12:05" total="117">
   <evento id="1">
-    <nombre>Filadelfia – NY Islanders</nombre>
-    <deporte>Hockey</deporte>
-    <competicion>No especificado</competicion>
-    <fecha>29 de noviembre</fecha>
-    <hora>02:30</hora>
-    <url>https://livetv.sx/es/eventinfo/674361174__/</url>
-    <datetime_iso>2026-11-29T02:30:00</datetime_iso>
+    <nombre>Gales (M) Sub-19 –   Israel (M) Sub-19</nombre>
+    <deporte>Fútbol</deporte>
+    <competicion>Mujeres. Campeonato de Europa Sub-19. Calificación</competicion>
+    <fecha>30 de noviembre</fecha>
+    <hora>10:30</hora>
+    <url>https://livetv.sx/es/eventinfo/718629706__/</url>
+    <datetime_iso>2026-11-30T10:30:00</datetime_iso>
     <streams total="0" />
   </evento>
   <evento id="2">
-    <nombre>Real Estelí – Export Sebaco</nombre>
+    <nombre>Chipre (M) –  Luxemburgo (M)</nombre>
     <deporte>Fútbol</deporte>
-    <competicion>Nicaragua. Liga Primera</competicion>
-    <fecha>29 de noviembre</fecha>
-    <hora>03:00</hora>
-    <url>https://livetv.sx/es/eventinfo/722671678__/</url>
-    <datetime_iso>2026-11-29T03:00:00</datetime_iso>
+    <competicion>Mujeres. Partido amistoso. Selecciones</competicion>
+    <fecha>30 de noviembre</fecha>
+    <hora>11:00</hora>
+    <url>https://livetv.sx/es/eventinfo/730065807__/</url>
+    <datetime_iso>2026-11-30T11:00:00</datetime_iso>
     <streams total="0" />
   </evento>
   <evento id="3">
-    <nombre>Instituto – River Plate</nombre>
+    <nombre>Thitsar Arman – Yadanarbon</nombre>
     <deporte>Fútbol</deporte>
-    <competicion>Argentina. Liga Profesional</competicion>
-    <fecha>29 de noviembre</fecha>
-    <hora>03:00</hora>
-    <url>https://livetv.sx/es/eventinfo/707627849__/</url>
-    <datetime_iso>2026-11-29T03:00:00</datetime_iso>
+    <competicion>Myanmar. National League</competicion>
+    <fecha>30 de noviembre</fecha>
+    <hora>11:00</hora>
+    <url>https://livetv.sx/es/eventinfo/731199424__/</url>
+    <datetime_iso>2026-11-30T11:00:00</datetime_iso>
     <streams total="0" />
   </evento>
   <evento id="4">
-    <nombre>Sporting San José – Puntarenas</nombre>
-    <deporte>Fútbol</deporte>
-    <competicion>Costa Rica. Primera División</competicion>
-    <fecha>29 de noviembre</fecha>
-    <hora>03:00</hora>
-    <url>https://livetv.sx/es/eventinfo/677702764__/</url>
-    <datetime_iso>2026-11-29T03:00:00</datetime_iso>
+    <nombre>Elena Pridankina  (M) –  Valentina Ryser (M)</nombre>
+    <deporte>Tenis</deporte>
+    <competicion>WTA. Angers</competicion>
+    <fecha>30 de noviembre</fecha>
+    <hora>11:00</hora>
+    <url>https://livetv.sx/es/eventinfo/727051074__/</url>
+    <datetime_iso>2026-11-30T11:00:00</datetime_iso>
     <streams total="0" />
   </evento>
   <evento id="5">
-    <nombre>Deportivo Saprissa – Inter San Carlos</nombre>
+    <nombre>Карпаты до 21 – Polesia U21</nombre>
     <deporte>Fútbol</deporte>
-    <competicion>Costa Rica. Primera División</competicion>
-    <fecha>29 de noviembre</fecha>
-    <hora>03:00</hora>
-    <url>https://livetv.sx/es/eventinfo/677702765__/</url>
-    <datetime_iso>2026-11-29T03:00:00</datetime_iso>
+    <competicion>Ucrania. Premier League Sub-21</competicion>
+    <fecha>30 de noviembre</fecha>
+    <hora>12:00</hora>
+    <url>https://livetv.sx/es/eventinfo/718338306_karpaty_u21_polesia_u21/</url>
+    <datetime_iso>2026-11-30T12:00:00</datetime_iso>
     <streams total="0" />
   </evento>
   <evento id="6">
-    <nombre>San Carlos – Alajuelense</nombre>
+    <nombre>Grecia (M) Sub-19 –   Kosovo (M) Sub-19</nombre>
     <deporte>Fútbol</deporte>
-    <competicion>Costa Rica. Primera División</competicion>
-    <fecha>29 de noviembre</fecha>
-    <hora>03:00</hora>
-    <url>https://livetv.sx/es/eventinfo/677702766__/</url>
-    <datetime_iso>2026-11-29T03:00:00</datetime_iso>
+    <competicion>Mujeres. Campeonato de Europa Sub-19. Calificación</competicion>
+    <fecha>30 de noviembre</fecha>
+    <hora>12:30</hora>
+    <url>https://livetv.sx/es/eventinfo/680495749__/</url>
+    <datetime_iso>2026-11-30T12:30:00</datetime_iso>
     <streams total="0" />
   </evento>
   <evento id="7">
-    <nombre>Cartaginés – Pérez Zeledón</nombre>
+    <nombre>Polonia (M) Sub-19 –   Eslovaquia (M) Sub-19</nombre>
     <deporte>Fútbol</deporte>
-    <competicion>Costa Rica. Primera División</competicion>
-    <fecha>29 de noviembre</fecha>
-    <hora>03:00</hora>
-    <url>https://livetv.sx/es/eventinfo/677702767__/</url>
-    <datetime_iso>2026-11-29T03:00:00</datetime_iso>
+    <competicion>Mujeres. Campeonato de Europa Sub-19. Calificación</competicion>
+    <fecha>30 de noviembre</fecha>
+    <hora>12:30</hora>
+    <url>https://livetv.sx/es/eventinfo/680495750__/</url>
+    <datetime_iso>2026-11-30T12:30:00</datetime_iso>
     <streams total="0" />
   </evento>
   <evento id="8">
-    <nombre>Atlas – Toluca</nombre>
-    <deporte>Fútbol</deporte>
-    <competicion>México. Liga MX</competicion>
-    <fecha>29 de noviembre</fecha>
-    <hora>03:00</hora>
-    <url>https://livetv.sx/es/eventinfo/708549249__/</url>
-    <datetime_iso>2026-11-29T03:00:00</datetime_iso>
+    <nombre>Sarah Iliev (M) –  Jenny Lim (M)</nombre>
+    <deporte>Tenis</deporte>
+    <competicion>WTA. Angers</competicion>
+    <fecha>30 de noviembre</fecha>
+    <hora>12:30</hora>
+    <url>https://livetv.sx/es/eventinfo/727051070__/</url>
+    <datetime_iso>2026-11-30T12:30:00</datetime_iso>
     <streams total="0" />
   </evento>
   <evento id="9">
-    <nombre>Dallas – Utah Mammoth</nombre>
-    <deporte>Hockey</deporte>
-    <competicion>No especificado</competicion>
-    <fecha>29 de noviembre</fecha>
-    <hora>03:00</hora>
-    <url>https://livetv.sx/es/eventinfo/674445548__/</url>
-    <datetime_iso>2026-11-29T03:00:00</datetime_iso>
+    <nombre>Epicenter U21 – LNZ U21</nombre>
+    <deporte>Fútbol</deporte>
+    <competicion>Ucrania. Premier League Sub-21</competicion>
+    <fecha>30 de noviembre</fecha>
+    <hora>13:00</hora>
+    <url>https://livetv.sx/es/eventinfo/718338308_epicenter_u21_lnz_u21/</url>
+    <datetime_iso>2026-11-30T13:00:00</datetime_iso>
     <streams total="0" />
   </evento>
   <evento id="10">
-    <nombre>Medicine Hat Tigers – Saskatoon Blades</nombre>
-    <deporte>Hockey</deporte>
-    <competicion>Canadá. WHL</competicion>
-    <fecha>29 de noviembre</fecha>
-    <hora>03:00</hora>
-    <url>https://livetv.sx/es/eventinfo/674617452__/</url>
-    <datetime_iso>2026-11-29T03:00:00</datetime_iso>
+    <nombre>Kudrivka – Járkov</nombre>
+    <deporte>Fútbol</deporte>
+    <competicion>Ucrania. Liga Premier</competicion>
+    <fecha>30 de noviembre</fecha>
+    <hora>13:00</hora>
+    <url>https://livetv.sx/es/eventinfo/680026129__/</url>
+    <datetime_iso>2026-11-30T13:00:00</datetime_iso>
     <streams total="0" />
   </evento>
   <evento id="11">
-    <nombre>Kamloops Blazers – Regina Pats</nombre>
-    <deporte>Hockey</deporte>
-    <competicion>Canadá. WHL</competicion>
-    <fecha>29 de noviembre</fecha>
-    <hora>03:00</hora>
-    <url>https://livetv.sx/es/eventinfo/674617453__/</url>
-    <datetime_iso>2026-11-29T03:00:00</datetime_iso>
+    <nombre>Sardarapat – Ararat-Armenia</nombre>
+    <deporte>Fútbol</deporte>
+    <competicion>Armenia. Premier League</competicion>
+    <fecha>30 de noviembre</fecha>
+    <hora>13:00</hora>
+    <url>https://livetv.sx/es/eventinfo/680024015__/</url>
+    <datetime_iso>2026-11-30T13:00:00</datetime_iso>
     <streams total="0" />
   </evento>
   <evento id="12">
-    <nombre>Milwaukee – Oklahoma</nombre>
-    <deporte>Baloncesto</deporte>
-    <competicion>No especificado</competicion>
-    <fecha>29 de noviembre</fecha>
-    <hora>03:00</hora>
-    <url>https://livetv.sx/es/eventinfo/674445380__/</url>
-    <datetime_iso>2026-11-29T03:00:00</datetime_iso>
+    <nombre>Inglaterra (M) Sub-17 –   Hungría (M) Sub-17</nombre>
+    <deporte>Fútbol</deporte>
+    <competicion>Mujeres. Campeonato de Europa Sub-17</competicion>
+    <fecha>30 de noviembre</fecha>
+    <hora>13:00</hora>
+    <url>https://livetv.sx/es/eventinfo/680024546__/</url>
+    <datetime_iso>2026-11-30T13:00:00</datetime_iso>
     <streams total="0" />
   </evento>
   <evento id="13">
-    <nombre>Chicago – Indiana</nombre>
-    <deporte>Baloncesto</deporte>
-    <competicion>No especificado</competicion>
-    <fecha>29 de noviembre</fecha>
-    <hora>03:00</hora>
-    <url>https://livetv.sx/es/eventinfo/674445381__/</url>
-    <datetime_iso>2026-11-29T03:00:00</datetime_iso>
+    <nombre>Oleksii Krutykh – Federico Arnaboldi</nombre>
+    <deporte>Tenis</deporte>
+    <competicion>ATP Challenger. Hersonissos 5</competicion>
+    <fecha>30 de noviembre</fecha>
+    <hora>13:00</hora>
+    <url>https://livetv.sx/es/eventinfo/726874741__/</url>
+    <datetime_iso>2026-11-30T13:00:00</datetime_iso>
     <streams total="0" />
   </evento>
   <evento id="14">
-    <nombre>Costa Rica – Nicaragua</nombre>
-    <deporte>Baloncesto</deporte>
-    <competicion>Campeonato Américas</competicion>
-    <fecha>29 de noviembre</fecha>
-    <hora>03:00</hora>
-    <url>https://livetv.sx/es/eventinfo/726184519__/</url>
-    <datetime_iso>2026-11-29T03:00:00</datetime_iso>
+    <nombre>Georgii Kravchenko – Ryan Peniston</nombre>
+    <deporte>Tenis</deporte>
+    <competicion>ATP Challenger. Hersonissos 5</competicion>
+    <fecha>30 de noviembre</fecha>
+    <hora>13:00</hora>
+    <url>https://livetv.sx/es/eventinfo/726874743__/</url>
+    <datetime_iso>2026-11-30T13:00:00</datetime_iso>
     <streams total="0" />
   </evento>
   <evento id="15">
-    <nombre>Plaza Amador – Tauro</nombre>
+    <nombre>Mumbai City – Chennaiyin</nombre>
     <deporte>Fútbol</deporte>
-    <competicion>Panamá. Liga Panameña</competicion>
-    <fecha>29 de noviembre</fecha>
-    <hora>03:30</hora>
-    <url>https://livetv.sx/es/eventinfo/715307019__/</url>
-    <datetime_iso>2026-11-29T03:30:00</datetime_iso>
+    <competicion>India. Superliga</competicion>
+    <fecha>30 de noviembre</fecha>
+    <hora>13:30</hora>
+    <url>https://livetv.sx/es/eventinfo/680100986__/</url>
+    <datetime_iso>2026-11-30T13:30:00</datetime_iso>
     <streams total="0" />
   </evento>
   <evento id="16">
-    <nombre>Los Ángeles – St. Louis City</nombre>
-    <deporte>Fútbol</deporte>
-    <competicion>EUA. MLS</competicion>
-    <fecha>29 de noviembre</fecha>
-    <hora>03:30</hora>
-    <url>https://livetv.sx/es/eventinfo/674535791__/</url>
-    <datetime_iso>2026-11-29T03:30:00</datetime_iso>
+    <nombre>Dynamo Altay – AKM</nombre>
+    <deporte>Hockey</deporte>
+    <competicion>Rusia. VHL</competicion>
+    <fecha>30 de noviembre</fecha>
+    <hora>14:00</hora>
+    <url>https://livetv.sx/es/eventinfo/680187650__/</url>
+    <datetime_iso>2026-11-30T14:00:00</datetime_iso>
     <streams total="0" />
   </evento>
   <evento id="17">
-    <nombre>Houston – Filadelfia</nombre>
-    <deporte>Baloncesto</deporte>
-    <competicion>No especificado</competicion>
-    <fecha>29 de noviembre</fecha>
-    <hora>03:30</hora>
-    <url>https://livetv.sx/es/eventinfo/674535165__/</url>
-    <datetime_iso>2026-11-29T03:30:00</datetime_iso>
+    <nombre>Sokol Krasnoyarsk – Ryazan</nombre>
+    <deporte>Hockey</deporte>
+    <competicion>Rusia. VHL</competicion>
+    <fecha>30 de noviembre</fecha>
+    <hora>14:00</hora>
+    <url>https://livetv.sx/es/eventinfo/680187651__/</url>
+    <datetime_iso>2026-11-30T14:00:00</datetime_iso>
     <streams total="0" />
   </evento>
   <evento id="18">
-    <nombre>Los Ángeles – Anaheim</nombre>
-    <deporte>Hockey</deporte>
-    <competicion>No especificado</competicion>
-    <fecha>29 de noviembre</fecha>
-    <hora>04:00</hora>
-    <url>https://livetv.sx/es/eventinfo/674618087__/</url>
-    <datetime_iso>2026-11-29T04:00:00</datetime_iso>
+    <nombre>Sri Lanka – Kuwait</nombre>
+    <deporte>Baloncesto</deporte>
+    <competicion>Copa Asiática. Clasificatoria</competicion>
+    <fecha>30 de noviembre</fecha>
+    <hora>14:00</hora>
+    <url>https://livetv.sx/es/eventinfo/713608347_sri_lanka_kuwait/</url>
+    <datetime_iso>2026-11-30T14:00:00</datetime_iso>
     <streams total="0" />
   </evento>
   <evento id="19">
-    <nombre>Colorado – San José</nombre>
-    <deporte>Hockey</deporte>
-    <competicion>No especificado</competicion>
-    <fecha>29 de noviembre</fecha>
-    <hora>04:00</hora>
-    <url>https://livetv.sx/es/eventinfo/674618088__/</url>
-    <datetime_iso>2026-11-29T04:00:00</datetime_iso>
+    <nombre>Darya Astakhova (M) –  Shuai Zhang (M)</nombre>
+    <deporte>Tenis</deporte>
+    <competicion>WTA. Angers</competicion>
+    <fecha>30 de noviembre</fecha>
+    <hora>14:00</hora>
+    <url>https://livetv.sx/es/eventinfo/727051069__/</url>
+    <datetime_iso>2026-11-30T14:00:00</datetime_iso>
     <streams total="0" />
   </evento>
   <evento id="20">
-    <nombre>Wenatchee Wild – Penticton Vees</nombre>
-    <deporte>Hockey</deporte>
-    <competicion>Canadá. WHL</competicion>
-    <fecha>29 de noviembre</fecha>
-    <hora>04:00</hora>
-    <url>https://livetv.sx/es/eventinfo/674617450__/</url>
-    <datetime_iso>2026-11-29T04:00:00</datetime_iso>
+    <nombre>Al-Anwar – Al-Zulfi</nombre>
+    <deporte>Fútbol</deporte>
+    <competicion>Arabia Saudita. Division 1</competicion>
+    <fecha>30 de noviembre</fecha>
+    <hora>14:05</hora>
+    <url>https://livetv.sx/es/eventinfo/729657257__/</url>
+    <datetime_iso>2026-11-30T14:05:00</datetime_iso>
     <streams total="0" />
   </evento>
   <evento id="21">
-    <nombre>Portland Winterhawks – Everett Silvertips</nombre>
-    <deporte>Hockey</deporte>
-    <competicion>Canadá. WHL</competicion>
-    <fecha>29 de noviembre</fecha>
-    <hora>04:00</hora>
-    <url>https://livetv.sx/es/eventinfo/674617451__/</url>
-    <datetime_iso>2026-11-29T04:00:00</datetime_iso>
+    <nombre>Croacia Sub-17 –  Uruguay Sub-17</nombre>
+    <deporte>Fútbol</deporte>
+    <competicion>Copa Mundial Sub-17</competicion>
+    <fecha>30 de noviembre</fecha>
+    <hora>14:30</hora>
+    <url>https://livetv.sx/es/eventinfo/723041574__/</url>
+    <datetime_iso>2026-11-30T14:30:00</datetime_iso>
     <streams total="0" />
   </evento>
   <evento id="22">
-    <nombre>Coachella Valley – Henderson Silver Knights</nombre>
-    <deporte>Hockey</deporte>
-    <competicion>EUA. AHL</competicion>
-    <fecha>29 de noviembre</fecha>
-    <hora>04:00</hora>
-    <url>https://livetv.sx/es/eventinfo/674618613__/</url>
-    <datetime_iso>2026-11-29T04:00:00</datetime_iso>
+    <nombre>Italia Sub-17 –  Tayikistán Sub-17</nombre>
+    <deporte>Fútbol</deporte>
+    <competicion>Copa Mundial Sub-17</competicion>
+    <fecha>30 de noviembre</fecha>
+    <hora>14:30</hora>
+    <url>https://livetv.sx/es/eventinfo/723041575__/</url>
+    <datetime_iso>2026-11-30T14:30:00</datetime_iso>
     <streams total="0" />
   </evento>
   <evento id="23">
-    <nombre>Tucson Roadrunners – San José Barracuda</nombre>
-    <deporte>Hockey</deporte>
-    <competicion>EUA. AHL</competicion>
-    <fecha>29 de noviembre</fecha>
-    <hora>04:00</hora>
-    <url>https://livetv.sx/es/eventinfo/674618614__/</url>
-    <datetime_iso>2026-11-29T04:00:00</datetime_iso>
+    <nombre>España (M) Sub-19 –   Italia (M) Sub-19</nombre>
+    <deporte>Fútbol</deporte>
+    <competicion>Mujeres. Campeonato de Europa Sub-19. Calificación</competicion>
+    <fecha>30 de noviembre</fecha>
+    <hora>14:30</hora>
+    <url>https://livetv.sx/es/eventinfo/718629708__/</url>
+    <datetime_iso>2026-11-30T14:30:00</datetime_iso>
     <streams total="0" />
   </evento>
   <evento id="24">
-    <nombre>Southside Flyers (M) –  Bendigo Spirit (M)</nombre>
-    <deporte>Baloncesto</deporte>
-    <competicion>Australia. Mujeres. WNBL</competicion>
-    <fecha>29 de noviembre</fecha>
-    <hora>04:00</hora>
-    <url>https://livetv.sx/es/eventinfo/725790214__/</url>
-    <datetime_iso>2026-11-29T04:00:00</datetime_iso>
+    <nombre>Sibir – Metallurg Mg</nombre>
+    <deporte>Hockey</deporte>
+    <competicion>No especificado</competicion>
+    <fecha>30 de noviembre</fecha>
+    <hora>14:30</hora>
+    <url>https://livetv.sx/es/eventinfo/680264915__/</url>
+    <datetime_iso>2026-11-30T14:30:00</datetime_iso>
     <streams total="0" />
   </evento>
   <evento id="25">
-    <nombre>Tauranga Whai (M) –  Northern Kahu (M)</nombre>
-    <deporte>Baloncesto</deporte>
-    <competicion>Nueva Zelanda. Mujeres. Campeonato</competicion>
-    <fecha>29 de noviembre</fecha>
-    <hora>04:00</hora>
-    <url>https://livetv.sx/es/eventinfo/721892307__/</url>
-    <datetime_iso>2026-11-29T04:00:00</datetime_iso>
+    <nombre>Sergey Fomin – Radu-Mihai Papoe</nombre>
+    <deporte>Tenis</deporte>
+    <competicion>ATP Challenger. Hersonissos 5</competicion>
+    <fecha>30 de noviembre</fecha>
+    <hora>14:30</hora>
+    <url>https://livetv.sx/es/eventinfo/726874736__/</url>
+    <datetime_iso>2026-11-30T14:30:00</datetime_iso>
     <streams total="0" />
   </evento>
   <evento id="26">
-    <nombre>Spokane Chiefs – Kelowna Rockets</nombre>
-    <deporte>Hockey</deporte>
-    <competicion>Canadá. WHL</competicion>
-    <fecha>29 de noviembre</fecha>
-    <hora>04:05</hora>
-    <url>https://livetv.sx/es/eventinfo/674629850__/</url>
-    <datetime_iso>2026-11-29T04:05:00</datetime_iso>
+    <nombre>Juan Cruz Martin Manzano – Mees Rottgering</nombre>
+    <deporte>Tenis</deporte>
+    <competicion>ATP Challenger. Hersonissos 5</competicion>
+    <fecha>30 de noviembre</fecha>
+    <hora>14:30</hora>
+    <url>https://livetv.sx/es/eventinfo/726874738__/</url>
+    <datetime_iso>2026-11-30T14:30:00</datetime_iso>
     <streams total="0" />
   </evento>
   <evento id="27">
-    <nombre>Nueva Zelanda (M) –  Filipinas (M)</nombre>
+    <nombre>Al-Okhdood – Hajer</nombre>
     <deporte>Fútbol</deporte>
-    <competicion>Mujeres. Partido amistoso. Selecciones</competicion>
-    <fecha>29 de noviembre</fecha>
-    <hora>05:00</hora>
-    <url>https://livetv.sx/es/eventinfo/695325661__/</url>
-    <datetime_iso>2026-11-29T05:00:00</datetime_iso>
+    <competicion>Arabia Saudita. Division 1</competicion>
+    <fecha>30 de noviembre</fecha>
+    <hora>14:35</hora>
+    <url>https://livetv.sx/es/eventinfo/729380375__/</url>
+    <datetime_iso>2026-11-30T14:35:00</datetime_iso>
     <streams total="0" />
   </evento>
   <evento id="28">
-    <nombre>Seattle Kraken – Edmonton</nombre>
-    <deporte>Hockey</deporte>
-    <competicion>No especificado</competicion>
-    <fecha>29 de noviembre</fecha>
-    <hora>05:00</hora>
-    <url>https://livetv.sx/es/eventinfo/674775954__/</url>
-    <datetime_iso>2026-11-29T05:00:00</datetime_iso>
+    <nombre>Zemun – Radnicki 1923</nombre>
+    <deporte>Fútbol</deporte>
+    <competicion>Serbia. Superliga</competicion>
+    <fecha>30 de noviembre</fecha>
+    <hora>15:00</hora>
+    <url>https://livetv.sx/es/eventinfo/673069581__/</url>
+    <datetime_iso>2026-11-30T15:00:00</datetime_iso>
     <streams total="0" />
   </evento>
   <evento id="29">
-    <nombre>América – Monterrey</nombre>
+    <nombre>Brasil Sub-17 –  Mozambique Sub-17</nombre>
     <deporte>Fútbol</deporte>
-    <competicion>México. Liga MX</competicion>
-    <fecha>29 de noviembre</fecha>
-    <hora>05:10</hora>
-    <url>https://livetv.sx/es/eventinfo/708549250__/</url>
-    <datetime_iso>2026-11-29T05:10:00</datetime_iso>
+    <competicion>Copa Mundial Sub-17</competicion>
+    <fecha>30 de noviembre</fecha>
+    <hora>15:00</hora>
+    <url>https://livetv.sx/es/eventinfo/723041576__/</url>
+    <datetime_iso>2026-11-30T15:00:00</datetime_iso>
     <streams total="0" />
   </evento>
   <evento id="30">
-    <nombre>Bakersfield Condors – Abbotsford Canucks</nombre>
-    <deporte>Hockey</deporte>
-    <competicion>EUA. AHL</competicion>
-    <fecha>29 de noviembre</fecha>
-    <hora>05:10</hora>
-    <url>https://livetv.sx/es/eventinfo/674800989__/</url>
-    <datetime_iso>2026-11-29T05:10:00</datetime_iso>
+    <nombre>Bélgica Sub-17 –  Arabia Saudita Sub-17</nombre>
+    <deporte>Fútbol</deporte>
+    <competicion>Copa Mundial Sub-17</competicion>
+    <fecha>30 de noviembre</fecha>
+    <hora>15:30</hora>
+    <url>https://livetv.sx/es/eventinfo/723041577__/</url>
+    <datetime_iso>2026-11-30T15:30:00</datetime_iso>
     <streams total="0" />
   </evento>
   <evento id="31">
-    <nombre>Portland Timbers – Dallas</nombre>
+    <nombre>Juba Sangha (W) – Sethu (W)</nombre>
     <deporte>Fútbol</deporte>
-    <competicion>EUA. MLS</competicion>
-    <fecha>29 de noviembre</fecha>
-    <hora>05:45</hora>
-    <url>https://livetv.sx/es/eventinfo/674857946__/</url>
-    <datetime_iso>2026-11-29T05:45:00</datetime_iso>
+    <competicion>India. Mujeres. IWL</competicion>
+    <fecha>30 de noviembre</fecha>
+    <hora>15:30</hora>
+    <url>https://livetv.sx/es/eventinfo/718382476_juba_sangha_w_sethu_w/</url>
+    <datetime_iso>2026-11-30T15:30:00</datetime_iso>
     <streams total="0" />
   </evento>
   <evento id="32">
-    <nombre>Tasmania Jewels (M) –  Canberra Capitals (M)</nombre>
-    <deporte>Baloncesto</deporte>
-    <competicion>Australia. Mujeres. WNBL</competicion>
-    <fecha>29 de noviembre</fecha>
-    <hora>06:00</hora>
-    <url>https://livetv.sx/es/eventinfo/725790218__/</url>
-    <datetime_iso>2026-11-29T06:00:00</datetime_iso>
+    <nombre>Italia (M) Sub-23 –   Portugal (M) Sub-23</nombre>
+    <deporte>Fútbol</deporte>
+    <competicion>Mujeres. Partido amistoso Sub-23</competicion>
+    <fecha>30 de noviembre</fecha>
+    <hora>15:30</hora>
+    <url>https://livetv.sx/es/eventinfo/730575536__/</url>
+    <datetime_iso>2026-11-30T15:30:00</datetime_iso>
     <streams total="0" />
   </evento>
   <evento id="33">
-    <nombre>Fukushima Firebonds – Yamagata Wyverns</nombre>
-    <deporte>Baloncesto</deporte>
-    <competicion>Japón. B2.League</competicion>
-    <fecha>29 de noviembre</fecha>
-    <hora>06:35</hora>
-    <url>https://livetv.sx/es/eventinfo/725832788__/</url>
-    <datetime_iso>2026-11-29T06:35:00</datetime_iso>
+    <nombre>Zauralie – CSK VVS</nombre>
+    <deporte>Hockey</deporte>
+    <competicion>Rusia. VHL</competicion>
+    <fecha>30 de noviembre</fecha>
+    <hora>15:30</hora>
+    <url>https://livetv.sx/es/eventinfo/680416038__/</url>
+    <datetime_iso>2026-11-30T15:30:00</datetime_iso>
     <streams total="0" />
   </evento>
   <evento id="34">
-    <nombre>Campeonato de Supercars V8</nombre>
-    <deporte>Automovilismo</deporte>
-    <competicion>V8 Supercars</competicion>
-    <fecha>29 de noviembre</fecha>
-    <hora>06:45</hora>
-    <url>https://livetv.sx/es/eventinfo/713717514_v8_supercars_championship/</url>
-    <datetime_iso>2026-11-29T06:45:00</datetime_iso>
+    <nombre>Anna-Lena Friedsam (M) –  Lisa Pigato (M)</nombre>
+    <deporte>Tenis</deporte>
+    <competicion>WTA. Angers</competicion>
+    <fecha>30 de noviembre</fecha>
+    <hora>15:30</hora>
+    <url>https://livetv.sx/es/eventinfo/727051073__/</url>
+    <datetime_iso>2026-11-30T15:30:00</datetime_iso>
     <streams total="0" />
   </evento>
   <evento id="35">
-    <nombre>Japón (M) –  Brasil (M)</nombre>
-    <deporte>Fútbol</deporte>
-    <competicion>Mujeres. Partido amistoso. Selecciones</competicion>
-    <fecha>29 de noviembre</fecha>
-    <hora>06:55</hora>
-    <url>https://livetv.sx/es/eventinfo/675081735__/</url>
-    <datetime_iso>2026-11-29T06:55:00</datetime_iso>
-    <streams total="0" />
-  </evento>
-  <evento id="36">
-    <nombre>Ulsan HD – Jeonbuk Motors</nombre>
-    <deporte>Fútbol</deporte>
-    <competicion>Corea del Sur. K-League</competicion>
-    <fecha>29 de noviembre</fecha>
-    <hora>07:00</hora>
-    <url>https://livetv.sx/es/eventinfo/727559852_ulsan_hd_jeonbuk_motors/</url>
-    <datetime_iso>2026-11-29T07:00:00</datetime_iso>
-    <streams total="0" />
-  </evento>
-  <evento id="37">
-    <nombre>Fiyi – Indonesia</nombre>
-    <deporte>Baloncesto</deporte>
-    <competicion>Copa Asiática. Clasificatoria</competicion>
-    <fecha>29 de noviembre</fecha>
-    <hora>07:00</hora>
-    <url>https://livetv.sx/es/eventinfo/713608344_fiji_indonesia/</url>
-    <datetime_iso>2026-11-29T07:00:00</datetime_iso>
-    <streams total="0" />
-  </evento>
-  <evento id="38">
-    <nombre>Gira mundial, Hong Kong</nombre>
-    <deporte>Baloncesto</deporte>
-    <competicion>No especificado</competicion>
-    <fecha>29 de noviembre</fecha>
-    <hora>07:30</hora>
-    <url>https://livetv.sx/es/eventinfo/713866014_world_tour_hong_kong/</url>
-    <datetime_iso>2026-11-29T07:30:00</datetime_iso>
-    <streams total="0" />
-  </evento>
-  <evento id="39">
-    <nombre>Sakhalinskie Akuly – Almaz</nombre>
-    <deporte>Hockey</deporte>
-    <competicion>Rusia. MHL</competicion>
-    <fecha>29 de noviembre</fecha>
-    <hora>08:00</hora>
-    <url>https://livetv.sx/es/eventinfo/675256618__/</url>
-    <datetime_iso>2026-11-29T08:00:00</datetime_iso>
-    <streams total="0" />
-  </evento>
-  <evento id="40">
-    <nombre>Sibirskie Snaypery – Sputnik Almetyevsk</nombre>
-    <deporte>Hockey</deporte>
-    <competicion>Rusia. MHL</competicion>
-    <fecha>29 de noviembre</fecha>
-    <hora>08:00</hora>
-    <url>https://livetv.sx/es/eventinfo/675256619__/</url>
-    <datetime_iso>2026-11-29T08:00:00</datetime_iso>
-    <streams total="0" />
-  </evento>
-  <evento id="41">
-    <nombre>Siria – Nueva Zelanda</nombre>
-    <deporte>Baloncesto</deporte>
-    <competicion>Clasificación para la Copa Mundial. Asia</competicion>
-    <fecha>29 de noviembre</fecha>
-    <hora>08:00</hora>
-    <url>https://livetv.sx/es/eventinfo/675256357__/</url>
-    <datetime_iso>2026-11-29T08:00:00</datetime_iso>
-    <streams total="0" />
-  </evento>
-  <evento id="42">
-    <nombre>Pekín – Tianjin</nombre>
-    <deporte>Voleibol</deporte>
-    <competicion>China. CVL</competicion>
-    <fecha>29 de noviembre</fecha>
-    <hora>08:55</hora>
-    <url>https://livetv.sx/es/eventinfo/727842787__/</url>
-    <datetime_iso>2026-11-29T08:55:00</datetime_iso>
-    <streams total="0" />
-  </evento>
-  <evento id="43">
-    <nombre>AC Taipei – Taipower</nombre>
-    <deporte>Fútbol</deporte>
-    <competicion>Taiwán. Liga Premier</competicion>
-    <fecha>29 de noviembre</fecha>
-    <hora>09:00</hora>
-    <url>https://livetv.sx/es/eventinfo/675482926__/</url>
-    <datetime_iso>2026-11-29T09:00:00</datetime_iso>
-    <streams total="0" />
-  </evento>
-  <evento id="44">
-    <nombre>Stallion Laguna – Cebu</nombre>
-    <deporte>Fútbol</deporte>
-    <competicion>Filipinas. PFL</competicion>
-    <fecha>29 de noviembre</fecha>
-    <hora>09:00</hora>
-    <url>https://livetv.sx/es/eventinfo/675409227__/</url>
-    <datetime_iso>2026-11-29T09:00:00</datetime_iso>
-    <streams total="0" />
-  </evento>
-  <evento id="45">
-    <nombre>Machida Zelvia – Tokio Verdy</nombre>
-    <deporte>Fútbol</deporte>
-    <competicion>Japón. J League</competicion>
-    <fecha>29 de noviembre</fecha>
-    <hora>09:00</hora>
-    <url>https://livetv.sx/es/eventinfo/718355889__/</url>
-    <datetime_iso>2026-11-29T09:00:00</datetime_iso>
-    <streams total="0" />
-  </evento>
-  <evento id="46">
-    <nombre>Omskiye Yastreby – Reaktor</nombre>
-    <deporte>Hockey</deporte>
-    <competicion>Rusia. MHL</competicion>
-    <fecha>29 de noviembre</fecha>
-    <hora>09:00</hora>
-    <url>https://livetv.sx/es/eventinfo/675408845__/</url>
-    <datetime_iso>2026-11-29T09:00:00</datetime_iso>
-    <streams total="0" />
-  </evento>
-  <evento id="47">
-    <nombre>Kaohsiung (W) – Taichung Sakura (W)</nombre>
-    <deporte>Fútbol</deporte>
-    <competicion>Taiwán. Mujeres. Mulan League</competicion>
-    <fecha>29 de noviembre</fecha>
-    <hora>10:00</hora>
-    <url>https://livetv.sx/es/eventinfo/718414603_kaohsiung_w_taichung_sakura_w/</url>
-    <datetime_iso>2026-11-29T10:00:00</datetime_iso>
-    <streams total="0" />
-  </evento>
-  <evento id="48">
-    <nombre>Chanthabouly – BIS</nombre>
-    <deporte>Fútbol</deporte>
-    <competicion>Laos. Liga Premier</competicion>
-    <fecha>29 de noviembre</fecha>
-    <hora>10:00</hora>
-    <url>https://livetv.sx/es/eventinfo/718387222_chanthabouly_bis/</url>
-    <datetime_iso>2026-11-29T10:00:00</datetime_iso>
-    <streams total="0" />
-  </evento>
-  <evento id="49">
-    <nombre>Salavan United – Champasak Avenir</nombre>
-    <deporte>Fútbol</deporte>
-    <competicion>Laos. Liga Premier</competicion>
-    <fecha>29 de noviembre</fecha>
-    <hora>10:00</hora>
-    <url>https://livetv.sx/es/eventinfo/718387229_salavan_united_champasak_avenir/</url>
-    <datetime_iso>2026-11-29T10:00:00</datetime_iso>
-    <streams total="0" />
-  </evento>
-  <evento id="50">
-    <nombre>Tuloy – ADT</nombre>
-    <deporte>Fútbol</deporte>
-    <competicion>Filipinas. PFL</competicion>
-    <fecha>29 de noviembre</fecha>
-    <hora>10:00</hora>
-    <url>https://livetv.sx/es/eventinfo/675839039__/</url>
-    <datetime_iso>2026-11-29T10:00:00</datetime_iso>
-    <streams total="0" />
-  </evento>
-  <evento id="51">
-    <nombre>Taichung Futuro – Tatung</nombre>
-    <deporte>Fútbol</deporte>
-    <competicion>Taiwán. Liga Premier</competicion>
-    <fecha>29 de noviembre</fecha>
-    <hora>10:00</hora>
-    <url>https://livetv.sx/es/eventinfo/675570174__/</url>
-    <datetime_iso>2026-11-29T10:00:00</datetime_iso>
-    <streams total="0" />
-  </evento>
-  <evento id="52">
-    <nombre>Krasnoyarskiye Rysi – Mamonty Yugry</nombre>
-    <deporte>Hockey</deporte>
-    <competicion>Rusia. MHL</competicion>
-    <fecha>29 de noviembre</fecha>
-    <hora>10:00</hora>
-    <url>https://livetv.sx/es/eventinfo/675569924__/</url>
-    <datetime_iso>2026-11-29T10:00:00</datetime_iso>
-    <streams total="0" />
-  </evento>
-  <evento id="53">
-    <nombre>Tailandia – Hong Kong</nombre>
-    <deporte>Baloncesto</deporte>
-    <competicion>Copa Asiática. Clasificatoria</competicion>
-    <fecha>29 de noviembre</fecha>
-    <hora>10:00</hora>
-    <url>https://livetv.sx/es/eventinfo/713608345_thailand_hong_kong/</url>
-    <datetime_iso>2026-11-29T10:00:00</datetime_iso>
-    <streams total="0" />
-  </evento>
-  <evento id="54">
-    <nombre>Shanghai – Fujian</nombre>
-    <deporte>Voleibol</deporte>
-    <competicion>China. CVL</competicion>
-    <fecha>29 de noviembre</fecha>
-    <hora>10:30</hora>
-    <url>https://livetv.sx/es/eventinfo/727986355__/</url>
-    <datetime_iso>2026-11-29T10:30:00</datetime_iso>
-    <streams total="0" />
-  </evento>
-  <evento id="55">
-    <nombre>Gran Premio de la Valenciana</nombre>
-    <deporte>Automovilismo</deporte>
-    <competicion>Moto GP</competicion>
-    <fecha>29 de noviembre</fecha>
-    <hora>10:40</hora>
-    <url>https://livetv.sx/es/eventinfo/706393446_valencian_grand_prix/</url>
-    <datetime_iso>2026-11-29T10:40:00</datetime_iso>
-    <streams total="0" />
-  </evento>
-  <evento id="56">
-    <nombre>Surkhon Termez – Lokomotiv Tashkent</nombre>
-    <deporte>Fútbol</deporte>
-    <competicion>Uzbekistán. Superliga</competicion>
-    <fecha>29 de noviembre</fecha>
-    <hora>11:00</hora>
-    <url>https://livetv.sx/es/eventinfo/675721491__/</url>
-    <datetime_iso>2026-11-29T11:00:00</datetime_iso>
-    <streams total="0" />
-  </evento>
-  <evento id="57">
-    <nombre>ISPE – Chinland</nombre>
-    <deporte>Fútbol</deporte>
-    <competicion>Myanmar. National League</competicion>
-    <fecha>29 de noviembre</fecha>
-    <hora>11:00</hora>
-    <url>https://livetv.sx/es/eventinfo/725780883__/</url>
-    <datetime_iso>2026-11-29T11:00:00</datetime_iso>
-    <streams total="0" />
-  </evento>
-  <evento id="58">
-    <nombre>Hanthawaddy United – Myawady</nombre>
-    <deporte>Fútbol</deporte>
-    <competicion>Myanmar. National League</competicion>
-    <fecha>29 de noviembre</fecha>
-    <hora>11:00</hora>
-    <url>https://livetv.sx/es/eventinfo/726044064__/</url>
-    <datetime_iso>2026-11-29T11:00:00</datetime_iso>
-    <streams total="0" />
-  </evento>
-  <evento id="59">
-    <nombre>Taoyuan Pauian Pilots – Tainan TSG GhostHawks</nombre>
-    <deporte>Baloncesto</deporte>
-    <competicion>Taiwán. P. League+</competicion>
-    <fecha>29 de noviembre</fecha>
-    <hora>11:00</hora>
-    <url>https://livetv.sx/es/eventinfo/707002923_taoyuan_pauian_pilots_tainan_tsg_ghosthawks/</url>
-    <datetime_iso>2026-11-29T11:00:00</datetime_iso>
-    <streams total="0" />
-  </evento>
-  <evento id="60">
-    <nombre>Budivelnyk (W) – Frankivsk-Prykarpattia (W)</nombre>
-    <deporte>Baloncesto</deporte>
-    <competicion>Ucrania. Mujeres. Superliga</competicion>
-    <fecha>29 de noviembre</fecha>
-    <hora>11:00</hora>
-    <url>https://livetv.sx/es/eventinfo/707005795_budivelnyk_w_frankivsk_prykarpattia_w/</url>
-    <datetime_iso>2026-11-29T11:00:00</datetime_iso>
-    <streams total="0" />
-  </evento>
-  <evento id="61">
-    <nombre>Irán – Filipinas</nombre>
-    <deporte>Baloncesto</deporte>
-    <competicion>Clasificación para la Copa Mundial. Asia</competicion>
-    <fecha>29 de noviembre</fecha>
-    <hora>11:00</hora>
-    <url>https://livetv.sx/es/eventinfo/676192468__/</url>
-    <datetime_iso>2026-11-29T11:00:00</datetime_iso>
-    <streams total="0" />
-  </evento>
-  <evento id="62">
-    <nombre>Dagon – Yangon Utd</nombre>
-    <deporte>Fútbol</deporte>
-    <competicion>Myanmar. National League</competicion>
-    <fecha>29 de noviembre</fecha>
-    <hora>11:30</hora>
-    <url>https://livetv.sx/es/eventinfo/725001487__/</url>
-    <datetime_iso>2026-11-29T11:30:00</datetime_iso>
-    <streams total="0" />
-  </evento>
-  <evento id="63">
-    <nombre>FC Meshakhte Tkibuli – Dinamo Tiflis</nombre>
-    <deporte>Fútbol</deporte>
-    <competicion>Georgia. Erovnuli Liga</competicion>
-    <fecha>29 de noviembre</fecha>
-    <hora>11:30</hora>
-    <url>https://livetv.sx/es/eventinfo/675801116__/</url>
-    <datetime_iso>2026-11-29T11:30:00</datetime_iso>
-    <streams total="0" />
-  </evento>
-  <evento id="64">
-    <nombre>Zabiny Brno (M) –  USK Praga (M)</nombre>
-    <deporte>Baloncesto</deporte>
-    <competicion>República Checa. Mujeres. ZBL</competicion>
-    <fecha>29 de noviembre</fecha>
-    <hora>11:30</hora>
-    <url>https://livetv.sx/es/eventinfo/675805252__/</url>
-    <datetime_iso>2026-11-29T11:30:00</datetime_iso>
-    <streams total="0" />
-  </evento>
-  <evento id="65">
-    <nombre>Dynamo Kiev U21 – Chernomorets U 21</nombre>
-    <deporte>Fútbol</deporte>
-    <competicion>Ucrania. Premier League Sub-21</competicion>
-    <fecha>29 de noviembre</fecha>
-    <hora>12:00</hora>
-    <url>https://livetv.sx/es/eventinfo/718338304_dynamo_kiev_u21_chernomorets_u_21/</url>
-    <datetime_iso>2026-11-29T12:00:00</datetime_iso>
-    <streams total="0" />
-  </evento>
-  <evento id="66">
-    <nombre>Obolon U21 – Zoria U21</nombre>
-    <deporte>Fútbol</deporte>
-    <competicion>Ucrania. Premier League Sub-21</competicion>
-    <fecha>29 de noviembre</fecha>
-    <hora>12:00</hora>
-    <url>https://livetv.sx/es/eventinfo/718338305_obolon_u21_zoria_u21/</url>
-    <datetime_iso>2026-11-29T12:00:00</datetime_iso>
-    <streams total="0" />
-  </evento>
-  <evento id="67">
-    <nombre>Oremburgo – Rodina</nombre>
-    <deporte>Fútbol</deporte>
-    <competicion>Rusia. Premier Liga</competicion>
-    <fecha>29 de noviembre</fecha>
-    <hora>12:00</hora>
-    <url>https://livetv.sx/es/eventinfo/675877912__/</url>
-    <datetime_iso>2026-11-29T12:00:00</datetime_iso>
-    <streams total="0" />
-  </evento>
-  <evento id="68">
-    <nombre>Sporting Escaldes – Carroi</nombre>
-    <deporte>Fútbol</deporte>
-    <competicion>Andorra. Primera División</competicion>
-    <fecha>29 de noviembre</fecha>
-    <hora>12:00</hora>
-    <url>https://livetv.sx/es/eventinfo/675876126__/</url>
-    <datetime_iso>2026-11-29T12:00:00</datetime_iso>
-    <streams total="0" />
-  </evento>
-  <evento id="69">
-    <nombre>Torpedo-BelAZ – Baránavichi</nombre>
-    <deporte>Fútbol</deporte>
-    <competicion>Bielorrusia. Vysheyshaya Liga</competicion>
-    <fecha>29 de noviembre</fecha>
-    <hora>12:00</hora>
-    <url>https://livetv.sx/es/eventinfo/675876176__/</url>
-    <datetime_iso>2026-11-29T12:00:00</datetime_iso>
-    <streams total="0" />
-  </evento>
-  <evento id="70">
-    <nombre>Slavia-Mozyr – Dinamo Brest</nombre>
-    <deporte>Fútbol</deporte>
-    <competicion>Bielorrusia. Vysheyshaya Liga</competicion>
-    <fecha>29 de noviembre</fecha>
-    <hora>12:00</hora>
-    <url>https://livetv.sx/es/eventinfo/675876177__/</url>
-    <datetime_iso>2026-11-29T12:00:00</datetime_iso>
-    <streams total="0" />
-  </evento>
-  <evento id="71">
-    <nombre>Neman – Gómel</nombre>
-    <deporte>Fútbol</deporte>
-    <competicion>Bielorrusia. Vysheyshaya Liga</competicion>
-    <fecha>29 de noviembre</fecha>
-    <hora>12:00</hora>
-    <url>https://livetv.sx/es/eventinfo/675876178__/</url>
-    <datetime_iso>2026-11-29T12:00:00</datetime_iso>
-    <streams total="0" />
-  </evento>
-  <evento id="72">
-    <nombre>Kur-Araz – Semkir</nombre>
-    <deporte>Fútbol</deporte>
-    <competicion>Azerbaiyan. 2 Liga</competicion>
-    <fecha>29 de noviembre</fecha>
-    <hora>12:00</hora>
-    <url>https://livetv.sx/es/eventinfo/721690483_kur_araz_semkir/</url>
-    <datetime_iso>2026-11-29T12:00:00</datetime_iso>
-    <streams total="0" />
-  </evento>
-  <evento id="73">
-    <nombre>North Macedonia U19 (W) – Azerbaijan U19 (M)</nombre>
-    <deporte>Fútbol</deporte>
-    <competicion>Mujeres. Campeonato de Europa Sub-19. Calificación</competicion>
-    <fecha>29 de noviembre</fecha>
-    <hora>12:00</hora>
-    <url>https://livetv.sx/es/eventinfo/706379204_north_macedonia_u19_w_azerbaijan_u19_w/</url>
-    <datetime_iso>2026-11-29T12:00:00</datetime_iso>
-    <streams total="0" />
-  </evento>
-  <evento id="74">
-    <nombre>Poltava – Fenix Mariupol</nombre>
-    <deporte>Fútbol</deporte>
-    <competicion>Ucrania. 1 Liha</competicion>
-    <fecha>29 de noviembre</fecha>
-    <hora>12:00</hora>
-    <url>https://livetv.sx/es/eventinfo/718414049_poltava_fenix_mariupol/</url>
-    <datetime_iso>2026-11-29T12:00:00</datetime_iso>
-    <streams total="0" />
-  </evento>
-  <evento id="75">
-    <nombre>Krylia Sovetov – Spartak MAH</nombre>
-    <deporte>Hockey</deporte>
-    <competicion>Rusia. MHL</competicion>
-    <fecha>29 de noviembre</fecha>
-    <hora>12:00</hora>
-    <url>https://livetv.sx/es/eventinfo/675877899__/</url>
-    <datetime_iso>2026-11-29T12:00:00</datetime_iso>
-    <streams total="0" />
-  </evento>
-  <evento id="76">
-    <nombre>Dinamo-Molodechno – Lida</nombre>
-    <deporte>Hockey</deporte>
-    <competicion>Bielorrusia. Extraliga</competicion>
-    <fecha>29 de noviembre</fecha>
-    <hora>12:00</hora>
-    <url>https://livetv.sx/es/eventinfo/675876215__/</url>
-    <datetime_iso>2026-11-29T12:00:00</datetime_iso>
-    <streams total="0" />
-  </evento>
-  <evento id="77">
-    <nombre>Fenerbahce (M) –  Ilbank (M)</nombre>
-    <deporte>Voleibol</deporte>
-    <competicion>Turquía. Mujeres. Sultanlar Ligi</competicion>
-    <fecha>29 de noviembre</fecha>
-    <hora>12:00</hora>
-    <url>https://livetv.sx/es/eventinfo/675878199__/</url>
-    <datetime_iso>2026-11-29T12:00:00</datetime_iso>
-    <streams total="0" />
-  </evento>
-  <evento id="78">
-    <nombre>Security Police-ZUNU-Dynamo – Stolychna</nombre>
-    <deporte>Voleibol</deporte>
-    <competicion>Ucrania. Superliga</competicion>
-    <fecha>29 de noviembre</fecha>
-    <hora>12:00</hora>
-    <url>https://livetv.sx/es/eventinfo/718151519_security_police_zunu_dynamo_stolychna/</url>
-    <datetime_iso>2026-11-29T12:00:00</datetime_iso>
-    <streams total="0" />
-  </evento>
-  <evento id="79">
-    <nombre>MHP Ladyzyn – Burevesnik</nombre>
-    <deporte>Voleibol</deporte>
-    <competicion>Ucrania. Superliga</competicion>
-    <fecha>29 de noviembre</fecha>
-    <hora>12:00</hora>
-    <url>https://livetv.sx/es/eventinfo/718151520_mhp_ladyzyn_burevesnik/</url>
-    <datetime_iso>2026-11-29T12:00:00</datetime_iso>
-    <streams total="0" />
-  </evento>
-  <evento id="80">
-    <nombre>Shamaji – Gabala</nombre>
-    <deporte>Fútbol</deporte>
-    <competicion>Azerbaiyán. Premier League</competicion>
-    <fecha>29 de noviembre</fecha>
-    <hora>12:30</hora>
-    <url>https://livetv.sx/es/eventinfo/672890173__/</url>
-    <datetime_iso>2026-11-29T12:30:00</datetime_iso>
-    <streams total="0" />
-  </evento>
-  <evento id="81">
-    <nombre>Marathon – Zangazur</nombre>
-    <deporte>Fútbol</deporte>
-    <competicion>Azerbaiyan. 2 Liga</competicion>
-    <fecha>29 de noviembre</fecha>
-    <hora>12:30</hora>
-    <url>https://livetv.sx/es/eventinfo/721690484_marathon_zangazur/</url>
-    <datetime_iso>2026-11-29T12:30:00</datetime_iso>
-    <streams total="0" />
-  </evento>
-  <evento id="82">
-    <nombre>Qaradag Lokbatan – Seki</nombre>
-    <deporte>Fútbol</deporte>
-    <competicion>Azerbaiyan. 2 Liga</competicion>
-    <fecha>29 de noviembre</fecha>
-    <hora>12:30</hora>
-    <url>https://livetv.sx/es/eventinfo/721690485_qaradag_lokbatan_seki/</url>
-    <datetime_iso>2026-11-29T12:30:00</datetime_iso>
-    <streams total="0" />
-  </evento>
-  <evento id="83">
-    <nombre>Pendikspor – Igdir</nombre>
-    <deporte>Fútbol</deporte>
-    <competicion>Turquía. 1 Lig</competicion>
-    <fecha>29 de noviembre</fecha>
-    <hora>12:30</hora>
-    <url>https://livetv.sx/es/eventinfo/677030533__/</url>
-    <datetime_iso>2026-11-29T12:30:00</datetime_iso>
-    <streams total="0" />
-  </evento>
-  <evento id="84">
-    <nombre>Tainan City – Hang Yuen</nombre>
-    <deporte>Fútbol</deporte>
-    <competicion>Taiwán. Liga Premier</competicion>
-    <fecha>29 de noviembre</fecha>
-    <hora>12:30</hora>
-    <url>https://livetv.sx/es/eventinfo/675961496__/</url>
-    <datetime_iso>2026-11-29T12:30:00</datetime_iso>
-    <streams total="0" />
-  </evento>
-  <evento id="85">
-    <nombre>Corum – Kocaelispor</nombre>
-    <deporte>Fútbol</deporte>
-    <competicion>Turquía. Superliga</competicion>
-    <fecha>29 de noviembre</fecha>
-    <hora>12:30</hora>
-    <url>https://livetv.sx/es/eventinfo/675961587__/</url>
-    <datetime_iso>2026-11-29T12:30:00</datetime_iso>
-    <streams total="0" />
-  </evento>
-  <evento id="86">
-    <nombre>Blonay (W) – Pully (W)</nombre>
-    <deporte>Baloncesto</deporte>
-    <competicion>Suiza. Mujeres. NLB</competicion>
-    <fecha>29 de noviembre</fecha>
-    <hora>12:30</hora>
-    <url>https://livetv.sx/es/eventinfo/725778760_blonay_w_pully_w/</url>
-    <datetime_iso>2026-11-29T12:30:00</datetime_iso>
-    <streams total="0" />
-  </evento>
-  <evento id="87">
-    <nombre>Gira mundial, Hong Kong</nombre>
-    <deporte>Baloncesto</deporte>
-    <competicion>No especificado</competicion>
-    <fecha>29 de noviembre</fecha>
-    <hora>12:35</hora>
-    <url>https://livetv.sx/es/eventinfo/713866016_world_tour_hong_kong/</url>
-    <datetime_iso>2026-11-29T12:35:00</datetime_iso>
-    <streams total="0" />
-  </evento>
-  <evento id="88">
-    <nombre>Marbella – Recreativo de Huelva</nombre>
-    <deporte>Fútbol</deporte>
-    <competicion>España. Segunda Federación. Grupo 4</competicion>
-    <fecha>29 de noviembre</fecha>
-    <hora>13:00</hora>
-    <url>https://livetv.sx/es/eventinfo/721955587__/</url>
-    <datetime_iso>2026-11-29T13:00:00</datetime_iso>
-    <streams total="0" />
-  </evento>
-  <evento id="89">
-    <nombre>Skala 1911 – Bratslav Vinnytsia</nombre>
-    <deporte>Fútbol</deporte>
-    <competicion>Ucrania. 2 liha</competicion>
-    <fecha>29 de noviembre</fecha>
-    <hora>13:00</hora>
-    <url>https://livetv.sx/es/eventinfo/718414601_skala_1911_bratslav_vinnytsia/</url>
-    <datetime_iso>2026-11-29T13:00:00</datetime_iso>
-    <streams total="0" />
-  </evento>
-  <evento id="90">
-    <nombre>Taichung Rock – Kaohsiung</nombre>
-    <deporte>Fútbol</deporte>
-    <competicion>Taiwán. Liga Premier</competicion>
-    <fecha>29 de noviembre</fecha>
-    <hora>13:00</hora>
-    <url>https://livetv.sx/es/eventinfo/676032523__/</url>
-    <datetime_iso>2026-11-29T13:00:00</datetime_iso>
-    <streams total="0" />
-  </evento>
-  <evento id="91">
-    <nombre>Suecia (M) Sub-19 –   Turquía (M) Sub-19</nombre>
-    <deporte>Fútbol</deporte>
-    <competicion>Mujeres. Campeonato de Europa Sub-19. Calificación</competicion>
-    <fecha>29 de noviembre</fecha>
-    <hora>13:00</hora>
-    <url>https://livetv.sx/es/eventinfo/676529428__/</url>
-    <datetime_iso>2026-11-29T13:00:00</datetime_iso>
-    <streams total="0" />
-  </evento>
-  <evento id="92">
-    <nombre>Valladolid B – Conquense</nombre>
-    <deporte>Fútbol</deporte>
-    <competicion>España. Segunda Federación. Grupo 5</competicion>
-    <fecha>29 de noviembre</fecha>
-    <hora>13:00</hora>
-    <url>https://livetv.sx/es/eventinfo/721957912__/</url>
-    <datetime_iso>2026-11-29T13:00:00</datetime_iso>
-    <streams total="0" />
-  </evento>
-  <evento id="93">
-    <nombre>Penafiel – Benfica B</nombre>
-    <deporte>Fútbol</deporte>
-    <competicion>Portugal. Segunda Liga</competicion>
-    <fecha>29 de noviembre</fecha>
-    <hora>13:00</hora>
-    <url>https://livetv.sx/es/eventinfo/676779118__/</url>
-    <datetime_iso>2026-11-29T13:00:00</datetime_iso>
-    <streams total="0" />
-  </evento>
-  <evento id="94">
-    <nombre>Andijon – Bunyodkor</nombre>
-    <deporte>Fútbol</deporte>
-    <competicion>Uzbekistán. Superliga</competicion>
-    <fecha>29 de noviembre</fecha>
-    <hora>13:00</hora>
-    <url>https://livetv.sx/es/eventinfo/676032638__/</url>
-    <datetime_iso>2026-11-29T13:00:00</datetime_iso>
-    <streams total="0" />
-  </evento>
-  <evento id="95">
-    <nombre>Nasaf – AGMK</nombre>
-    <deporte>Fútbol</deporte>
-    <competicion>Uzbekistán. Superliga</competicion>
-    <fecha>29 de noviembre</fecha>
-    <hora>13:00</hora>
-    <url>https://livetv.sx/es/eventinfo/676032639__/</url>
-    <datetime_iso>2026-11-29T13:00:00</datetime_iso>
-    <streams total="0" />
-  </evento>
-  <evento id="96">
-    <nombre>Kryvbas – Veres</nombre>
-    <deporte>Fútbol</deporte>
-    <competicion>Ucrania. Liga Premier</competicion>
-    <fecha>29 de noviembre</fecha>
-    <hora>13:00</hora>
-    <url>https://livetv.sx/es/eventinfo/676032651__/</url>
-    <datetime_iso>2026-11-29T13:00:00</datetime_iso>
-    <streams total="0" />
-  </evento>
-  <evento id="97">
-    <nombre>Epitsentr – LNZ Cherkasy</nombre>
-    <deporte>Fútbol</deporte>
-    <competicion>Ucrania. Liga Premier</competicion>
-    <fecha>29 de noviembre</fecha>
-    <hora>13:00</hora>
-    <url>https://livetv.sx/es/eventinfo/676032652__/</url>
-    <datetime_iso>2026-11-29T13:00:00</datetime_iso>
-    <streams total="0" />
-  </evento>
-  <evento id="98">
-    <nombre>Mendiola – Philippine Army</nombre>
-    <deporte>Fútbol</deporte>
-    <competicion>Filipinas. PFL</competicion>
-    <fecha>29 de noviembre</fecha>
-    <hora>13:00</hora>
-    <url>https://livetv.sx/es/eventinfo/676285918__/</url>
-    <datetime_iso>2026-11-29T13:00:00</datetime_iso>
-    <streams total="0" />
-  </evento>
-  <evento id="99">
-    <nombre>SKA – Salavat Yulaev</nombre>
-    <deporte>Hockey</deporte>
-    <competicion>No especificado</competicion>
-    <fecha>29 de noviembre</fecha>
-    <hora>13:00</hora>
-    <url>https://livetv.sx/es/eventinfo/676529986__/</url>
-    <datetime_iso>2026-11-29T13:00:00</datetime_iso>
-    <streams total="0" />
-  </evento>
-  <evento id="100">
-    <nombre>Neftekhimik – Barys</nombre>
-    <deporte>Hockey</deporte>
-    <competicion>No especificado</competicion>
-    <fecha>29 de noviembre</fecha>
-    <hora>13:00</hora>
-    <url>https://livetv.sx/es/eventinfo/676031585__/</url>
-    <datetime_iso>2026-11-29T13:00:00</datetime_iso>
-    <streams total="0" />
-  </evento>
-  <evento id="101">
-    <nombre>JHC Spartak – Chaika</nombre>
-    <deporte>Hockey</deporte>
-    <competicion>Rusia. MHL</competicion>
-    <fecha>29 de noviembre</fecha>
-    <hora>13:00</hora>
-    <url>https://livetv.sx/es/eventinfo/676032272__/</url>
-    <datetime_iso>2026-11-29T13:00:00</datetime_iso>
-    <streams total="0" />
-  </evento>
-  <evento id="102">
-    <nombre>Liepaja – Punks Vilnius</nombre>
-    <deporte>Hockey</deporte>
-    <competicion>Letonia. LHL</competicion>
-    <fecha>29 de noviembre</fecha>
-    <hora>13:00</hora>
-    <url>https://livetv.sx/es/eventinfo/715637365__/</url>
-    <datetime_iso>2026-11-29T13:00:00</datetime_iso>
-    <streams total="0" />
-  </evento>
-  <evento id="103">
-    <nombre>Froelunda (M) –  Skelleftea (M)</nombre>
-    <deporte>Hockey</deporte>
-    <competicion>Suecia. Mujeres. SDHL</competicion>
-    <fecha>29 de noviembre</fecha>
-    <hora>13:00</hora>
-    <url>https://livetv.sx/es/eventinfo/725244287__/</url>
-    <datetime_iso>2026-11-29T13:00:00</datetime_iso>
-    <streams total="0" />
-  </evento>
-  <evento id="104">
-    <nombre>PAOK (W) – Panseraikos (W)</nombre>
-    <deporte>Baloncesto</deporte>
-    <competicion>Grecia. Mujeres. A1 Ethniki</competicion>
-    <fecha>29 de noviembre</fecha>
-    <hora>13:00</hora>
-    <url>https://livetv.sx/es/eventinfo/707000064_paok_w_panseraikos_w/</url>
-    <datetime_iso>2026-11-29T13:00:00</datetime_iso>
-    <streams total="0" />
-  </evento>
-  <evento id="105">
-    <nombre>NIKO-Basket-2 – Polesia</nombre>
-    <deporte>Baloncesto</deporte>
-    <competicion>Ucrania. Vysha Liga</competicion>
-    <fecha>29 de noviembre</fecha>
-    <hora>13:00</hora>
-    <url>https://livetv.sx/es/eventinfo/718426492_niko_basket_2_polesia/</url>
-    <datetime_iso>2026-11-29T13:00:00</datetime_iso>
-    <streams total="0" />
-  </evento>
-  <evento id="106">
-    <nombre>Mongolia – Malasia</nombre>
-    <deporte>Baloncesto</deporte>
-    <competicion>Copa Asiática. Clasificatoria</competicion>
-    <fecha>29 de noviembre</fecha>
-    <hora>13:00</hora>
-    <url>https://livetv.sx/es/eventinfo/713608346_mongolia_malaysia/</url>
-    <datetime_iso>2026-11-29T13:00:00</datetime_iso>
-    <streams total="0" />
-  </evento>
-  <evento id="107">
-    <nombre>Dnipro – Goverla</nombre>
-    <deporte>Baloncesto</deporte>
-    <competicion>Ucrania. Superliga</competicion>
-    <fecha>29 de noviembre</fecha>
-    <hora>13:00</hora>
-    <url>https://livetv.sx/es/eventinfo/695368928__/</url>
-    <datetime_iso>2026-11-29T13:00:00</datetime_iso>
-    <streams total="0" />
-  </evento>
-  <evento id="108">
-    <nombre>Aris (W) – Athinaikos (W)</nombre>
-    <deporte>Baloncesto</deporte>
-    <competicion>Grecia. Mujeres. A1 Ethniki</competicion>
-    <fecha>29 de noviembre</fecha>
-    <hora>13:00</hora>
-    <url>https://livetv.sx/es/eventinfo/707000063_aris_w_athinaikos_w/</url>
-    <datetime_iso>2026-11-29T13:00:00</datetime_iso>
-    <streams total="0" />
-  </evento>
-  <evento id="109">
-    <nombre>Zeren Spor (M) –  Afyon Bld (M)</nombre>
-    <deporte>Voleibol</deporte>
-    <competicion>Turquía. Mujeres. Sultanlar Ligi</competicion>
-    <fecha>29 de noviembre</fecha>
-    <hora>13:00</hora>
-    <url>https://livetv.sx/es/eventinfo/676032583__/</url>
-    <datetime_iso>2026-11-29T13:00:00</datetime_iso>
-    <streams total="0" />
-  </evento>
-  <evento id="110">
-    <nombre>Den Haag – Utrecht</nombre>
-    <deporte>Fútbol</deporte>
-    <competicion>Países Bajos. Eredivisie</competicion>
-    <fecha>29 de noviembre</fecha>
-    <hora>13:15</hora>
-    <url>https://livetv.sx/es/eventinfo/676068471__/</url>
-    <datetime_iso>2026-11-29T13:15:00</datetime_iso>
-    <streams total="0" />
-  </evento>
-  <evento id="111">
-    <nombre>Sogdiana – Navbahor Namangan</nombre>
-    <deporte>Fútbol</deporte>
-    <competicion>Uzbekistán. Superliga</competicion>
-    <fecha>29 de noviembre</fecha>
-    <hora>13:15</hora>
-    <url>https://livetv.sx/es/eventinfo/676069240__/</url>
-    <datetime_iso>2026-11-29T13:15:00</datetime_iso>
-    <streams total="0" />
-  </evento>
-  <evento id="112">
-    <nombre>Volendam – Eindhoven</nombre>
-    <deporte>Fútbol</deporte>
-    <competicion>Países Bajos. Eerste Divisie</competicion>
-    <fecha>29 de noviembre</fecha>
-    <hora>13:15</hora>
-    <url>https://livetv.sx/es/eventinfo/721424318__/</url>
-    <datetime_iso>2026-11-29T13:15:00</datetime_iso>
-    <streams total="0" />
-  </evento>
-  <evento id="113">
-    <nombre>Barletta –  Inter Sub-23</nombre>
-    <deporte>Fútbol</deporte>
-    <competicion>Italia. Serie C. Grupo C</competicion>
-    <fecha>29 de noviembre</fecha>
-    <hora>13:30</hora>
-    <url>https://livetv.sx/es/eventinfo/676111111__/</url>
-    <datetime_iso>2026-11-29T13:30:00</datetime_iso>
-    <streams total="0" />
-  </evento>
-  <evento id="114">
-    <nombre>Rukh Lviv – Vilkhivtsi</nombre>
-    <deporte>Fútbol</deporte>
-    <competicion>Ucrania. 2 liha</competicion>
-    <fecha>29 de noviembre</fecha>
-    <hora>13:30</hora>
-    <url>https://livetv.sx/es/eventinfo/718414602_rukh_lviv_vilkhivtsi/</url>
-    <datetime_iso>2026-11-29T13:30:00</datetime_iso>
-    <streams total="0" />
-  </evento>
-  <evento id="115">
-    <nombre>Goa – Kerala Blasters</nombre>
-    <deporte>Fútbol</deporte>
-    <competicion>India. Superliga</competicion>
-    <fecha>29 de noviembre</fecha>
-    <hora>13:30</hora>
-    <url>https://livetv.sx/es/eventinfo/676110889__/</url>
-    <datetime_iso>2026-11-29T13:30:00</datetime_iso>
-    <streams total="0" />
-  </evento>
-  <evento id="116">
-    <nombre>Arda – CSKA 1948</nombre>
-    <deporte>Fútbol</deporte>
-    <competicion>Bulgaria. Parva Liga</competicion>
-    <fecha>29 de noviembre</fecha>
-    <hora>13:30</hora>
-    <url>https://livetv.sx/es/eventinfo/676110412__/</url>
-    <datetime_iso>2026-11-29T13:30:00</datetime_iso>
-    <streams total="0" />
-  </evento>
-  <evento id="117">
-    <nombre>Young Lions – Lion City Sailors</nombre>
-    <deporte>Fútbol</deporte>
-    <competicion>Singapur. S-League</competicion>
-    <fecha>29 de noviembre</fecha>
-    <hora>13:30</hora>
-    <url>https://livetv.sx/es/eventinfo/676114312__/</url>
-    <datetime_iso>2026-11-29T13:30:00</datetime_iso>
-    <streams total="0" />
-  </evento>
-  <evento id="118">
-    <nombre>Tampines Rovers – Albirex Niigata</nombre>
-    <deporte>Fútbol</deporte>
-    <competicion>Singapur. S-League</competicion>
-    <fecha>29 de noviembre</fecha>
-    <hora>13:30</hora>
-    <url>https://livetv.sx/es/eventinfo/676114313__/</url>
-    <datetime_iso>2026-11-29T13:30:00</datetime_iso>
-    <streams total="0" />
-  </evento>
-  <evento id="119">
-    <nombre>Udinese – Fiorentina</nombre>
-    <deporte>Fútbol</deporte>
-    <competicion>Italia. Serie A</competicion>
-    <fecha>29 de noviembre</fecha>
-    <hora>13:30</hora>
-    <url>https://livetv.sx/es/eventinfo/676111033__/</url>
-    <datetime_iso>2026-11-29T13:30:00</datetime_iso>
-    <streams total="0" />
-  </evento>
-  <evento id="120">
-    <nombre>Arzignano Valchiampo – Trento</nombre>
-    <deporte>Fútbol</deporte>
-    <competicion>Italia. Serie C. Grupo A</competicion>
-    <fecha>29 de noviembre</fecha>
-    <hora>13:30</hora>
-    <url>https://livetv.sx/es/eventinfo/676111067__/</url>
-    <datetime_iso>2026-11-29T13:30:00</datetime_iso>
-    <streams total="0" />
-  </evento>
-  <evento id="121">
-    <nombre>Spezia – Pineto</nombre>
-    <deporte>Fútbol</deporte>
-    <competicion>Italia. Serie C. Grupo B</competicion>
-    <fecha>29 de noviembre</fecha>
-    <hora>13:30</hora>
-    <url>https://livetv.sx/es/eventinfo/676111087__/</url>
-    <datetime_iso>2026-11-29T13:30:00</datetime_iso>
-    <streams total="0" />
-  </evento>
-  <evento id="122">
-    <nombre>Guangdong (W) – Liaoning (W)</nombre>
-    <deporte>Baloncesto</deporte>
-    <competicion>China. Mujeres. WCBA</competicion>
-    <fecha>29 de noviembre</fecha>
-    <hora>13:30</hora>
-    <url>https://livetv.sx/es/eventinfo/721708116_guangdong_w_liaoning_w/</url>
-    <datetime_iso>2026-11-29T13:30:00</datetime_iso>
-    <streams total="0" />
-  </evento>
-  <evento id="123">
-    <nombre>Hefei (W) – Xinjiang (W)</nombre>
-    <deporte>Baloncesto</deporte>
-    <competicion>China. Mujeres. WCBA</competicion>
-    <fecha>29 de noviembre</fecha>
-    <hora>13:30</hora>
-    <url>https://livetv.sx/es/eventinfo/721708117_hefei_w_xinjiang_w/</url>
-    <datetime_iso>2026-11-29T13:30:00</datetime_iso>
-    <streams total="0" />
-  </evento>
-  <evento id="124">
-    <nombre>Henan (W) – Shandong (W)</nombre>
-    <deporte>Baloncesto</deporte>
-    <competicion>China. Mujeres. WCBA</competicion>
-    <fecha>29 de noviembre</fecha>
-    <hora>13:30</hora>
-    <url>https://livetv.sx/es/eventinfo/721708118_henan_w_shandong_w/</url>
-    <datetime_iso>2026-11-29T13:30:00</datetime_iso>
-    <streams total="0" />
-  </evento>
-  <evento id="125">
-    <nombre>Kiev Basket (W) – Vinnitsa lightning (W)</nombre>
-    <deporte>Baloncesto</deporte>
-    <competicion>Ucrania. Mujeres. Superliga</competicion>
-    <fecha>29 de noviembre</fecha>
-    <hora>13:30</hora>
-    <url>https://livetv.sx/es/eventinfo/707005796_kiev_basket_w_vinnitsa_lightning_w/</url>
-    <datetime_iso>2026-11-29T13:30:00</datetime_iso>
-    <streams total="0" />
-  </evento>
-  <evento id="126">
-    <nombre>Serie Copa Clio</nombre>
-    <deporte>Automovilismo</deporte>
-    <competicion>Renault</competicion>
-    <fecha>29 de noviembre</fecha>
-    <hora>13:45</hora>
-    <url>https://livetv.sx/es/eventinfo/710968118_clio_cup_series/</url>
-    <datetime_iso>2026-11-29T13:45:00</datetime_iso>
-    <streams total="0" />
-  </evento>
-  <evento id="127">
-    <nombre>Everton – Liverpool</nombre>
-    <deporte>Fútbol</deporte>
-    <competicion>Inglaterra. Premier League</competicion>
-    <fecha>29 de noviembre</fecha>
-    <hora>14:00</hora>
-    <url>https://livetv.sx/es/eventinfo/676190884__/</url>
-    <datetime_iso>2026-11-29T14:00:00</datetime_iso>
-    <streams total="0" />
-  </evento>
-  <evento id="128">
-    <nombre>Slavia Praga – Banik Ostrava</nombre>
-    <deporte>Fútbol</deporte>
-    <competicion>República Checa. 1. liga</competicion>
-    <fecha>29 de noviembre</fecha>
-    <hora>14:00</hora>
-    <url>https://livetv.sx/es/eventinfo/676193463__/</url>
-    <datetime_iso>2026-11-29T14:00:00</datetime_iso>
-    <streams total="0" />
-  </evento>
-  <evento id="129">
-    <nombre>Luxemburgo U19 (M) – Estonia U19 (M)</nombre>
-    <deporte>Fútbol</deporte>
-    <competicion>Mujeres. Campeonato de Europa Sub-19. Calificación</competicion>
-    <fecha>29 de noviembre</fecha>
-    <hora>14:00</hora>
-    <url>https://livetv.sx/es/eventinfo/706379205_luxembourg_u19_w_estonia_u19_w/</url>
-    <datetime_iso>2026-11-29T14:00:00</datetime_iso>
-    <streams total="0" />
-  </evento>
-  <evento id="130">
-    <nombre>Swansea City – Cardiff City</nombre>
-    <deporte>Fútbol</deporte>
-    <competicion>Inglaterra. Championship</competicion>
-    <fecha>29 de noviembre</fecha>
-    <hora>14:00</hora>
-    <url>https://livetv.sx/es/eventinfo/676190926__/</url>
-    <datetime_iso>2026-11-29T14:00:00</datetime_iso>
-    <streams total="0" />
-  </evento>
-  <evento id="131">
-    <nombre>Niva Ternopol – UCSA</nombre>
-    <deporte>Fútbol</deporte>
-    <competicion>Ucrania. 1 Liha</competicion>
-    <fecha>29 de noviembre</fecha>
-    <hora>14:00</hora>
-    <url>https://livetv.sx/es/eventinfo/718414051_niva_ternopol_ucsa/</url>
-    <datetime_iso>2026-11-29T14:00:00</datetime_iso>
-    <streams total="0" />
-  </evento>
-  <evento id="132">
-    <nombre>Brynas (M) –  Djurgarden (M)</nombre>
-    <deporte>Hockey</deporte>
-    <competicion>Suecia. Mujeres. SDHL</competicion>
-    <fecha>29 de noviembre</fecha>
-    <hora>14:00</hora>
-    <url>https://livetv.sx/es/eventinfo/723153211__/</url>
-    <datetime_iso>2026-11-29T14:00:00</datetime_iso>
-    <streams total="0" />
-  </evento>
-  <evento id="133">
-    <nombre>Kremenchuk – Boguslavskie Hornets</nombre>
-    <deporte>Hockey</deporte>
-    <competicion>Ucrania. UHL</competicion>
-    <fecha>29 de noviembre</fecha>
-    <hora>14:00</hora>
-    <url>https://livetv.sx/es/eventinfo/718370668_kremenchuk_boguslavskie_hornets/</url>
-    <datetime_iso>2026-11-29T14:00:00</datetime_iso>
-    <streams total="0" />
-  </evento>
-  <evento id="134">
-    <nombre>Kremenchuk – Bohuslavski Shershni</nombre>
-    <deporte>Hockey</deporte>
-    <competicion>Ucrania. UHL</competicion>
-    <fecha>29 de noviembre</fecha>
-    <hora>14:00</hora>
-    <url>https://livetv.sx/es/eventinfo/721596026__/</url>
-    <datetime_iso>2026-11-29T14:00:00</datetime_iso>
-    <streams total="0" />
-  </evento>
-  <evento id="135">
-    <nombre>HV71 (M) –  Farjestad (M)</nombre>
-    <deporte>Hockey</deporte>
-    <competicion>Suecia. Mujeres. SDHL</competicion>
-    <fecha>29 de noviembre</fecha>
-    <hora>14:00</hora>
-    <url>https://livetv.sx/es/eventinfo/723218319__/</url>
-    <datetime_iso>2026-11-29T14:00:00</datetime_iso>
-    <streams total="0" />
-  </evento>
-  <evento id="136">
-    <nombre>Toros – Chelmet</nombre>
-    <deporte>Hockey</deporte>
-    <competicion>Rusia. VHL</competicion>
-    <fecha>29 de noviembre</fecha>
-    <hora>14:00</hora>
-    <url>https://livetv.sx/es/eventinfo/676192662__/</url>
-    <datetime_iso>2026-11-29T14:00:00</datetime_iso>
-    <streams total="0" />
-  </evento>
-  <evento id="137">
-    <nombre>Molot – Gornyak Uchaly</nombre>
-    <deporte>Hockey</deporte>
-    <competicion>Rusia. VHL</competicion>
-    <fecha>29 de noviembre</fecha>
-    <hora>14:00</hora>
-    <url>https://livetv.sx/es/eventinfo/676192663__/</url>
-    <datetime_iso>2026-11-29T14:00:00</datetime_iso>
-    <streams total="0" />
-  </evento>
-  <evento id="138">
-    <nombre>Neman Grodno – Gomel</nombre>
-    <deporte>Hockey</deporte>
-    <competicion>Bielorrusia. Extraliga</competicion>
-    <fecha>29 de noviembre</fecha>
-    <hora>14:00</hora>
-    <url>https://livetv.sx/es/eventinfo/676181702__/</url>
-    <datetime_iso>2026-11-29T14:00:00</datetime_iso>
-    <streams total="0" />
-  </evento>
-  <evento id="139">
-    <nombre>Konya BBSK – Kipas Istiklal</nombre>
-    <deporte>Baloncesto</deporte>
-    <competicion>Turquía. TBL</competicion>
-    <fecha>29 de noviembre</fecha>
-    <hora>14:00</hora>
-    <url>https://livetv.sx/es/eventinfo/707002933_konya_bbsk_kipas_istiklal/</url>
-    <datetime_iso>2026-11-29T14:00:00</datetime_iso>
-    <streams total="0" />
-  </evento>
-  <evento id="140">
-    <nombre>Fribourg (W) – Yverdon (W)</nombre>
-    <deporte>Baloncesto</deporte>
-    <competicion>Suiza. Mujeres. NLB</competicion>
-    <fecha>29 de noviembre</fecha>
-    <hora>14:00</hora>
-    <url>https://livetv.sx/es/eventinfo/725778761_fribourg_w_yverdon_w/</url>
-    <datetime_iso>2026-11-29T14:00:00</datetime_iso>
-    <streams total="0" />
-  </evento>
-  <evento id="141">
-    <nombre>Jordania – Australia</nombre>
-    <deporte>Baloncesto</deporte>
-    <competicion>Clasificación para la Copa Mundial. Asia</competicion>
-    <fecha>29 de noviembre</fecha>
-    <hora>14:00</hora>
-    <url>https://livetv.sx/es/eventinfo/675720875__/</url>
-    <datetime_iso>2026-11-29T14:00:00</datetime_iso>
-    <streams total="0" />
-  </evento>
-  <evento id="142">
-    <nombre>Ilkler Sehri Usak – Manisa</nombre>
-    <deporte>Baloncesto</deporte>
-    <competicion>Turquía. TB2L</competicion>
-    <fecha>29 de noviembre</fecha>
-    <hora>14:00</hora>
-    <url>https://livetv.sx/es/eventinfo/710896879_ilkler_sehri_usak_manisa/</url>
-    <datetime_iso>2026-11-29T14:00:00</datetime_iso>
-    <streams total="0" />
-  </evento>
-  <evento id="143">
-    <nombre>Heidelberg (M) – Haro Rioja (W)</nombre>
-    <deporte>Voleibol</deporte>
-    <competicion>España. Mujeres. Superliga</competicion>
-    <fecha>29 de noviembre</fecha>
-    <hora>14:00</hora>
-    <url>https://livetv.sx/es/eventinfo/718376236_heidelberg_w_haro_rioja_w/</url>
-    <datetime_iso>2026-11-29T14:00:00</datetime_iso>
-    <streams total="0" />
-  </evento>
-  <evento id="144">
-    <nombre>Sayre Mayser (W) – Avarca de Menorca (W)</nombre>
-    <deporte>Voleibol</deporte>
-    <competicion>España. Mujeres. Superliga</competicion>
-    <fecha>29 de noviembre</fecha>
-    <hora>14:00</hora>
-    <url>https://livetv.sx/es/eventinfo/718376244_sayre_mayser_w_avarca_de_menorca_w/</url>
-    <datetime_iso>2026-11-29T14:00:00</datetime_iso>
-    <streams total="0" />
-  </evento>
-  <evento id="145">
-    <nombre>Formula 2, Lusail</nombre>
-    <deporte>Automovilismo</deporte>
-    <competicion>Fórmula 2</competicion>
-    <fecha>29 de noviembre</fecha>
-    <hora>14:00</hora>
-    <url>https://livetv.sx/es/eventinfo/706410532_formula_2_lusail/</url>
-    <datetime_iso>2026-11-29T14:00:00</datetime_iso>
-    <streams total="0" />
-  </evento>
-  <evento id="146">
-    <nombre>Rostov – Krasnodar</nombre>
-    <deporte>Fútbol</deporte>
-    <competicion>Rusia. Premier Liga</competicion>
-    <fecha>29 de noviembre</fecha>
-    <hora>14:15</hora>
-    <url>https://livetv.sx/es/eventinfo/676236372__/</url>
-    <datetime_iso>2026-11-29T14:15:00</datetime_iso>
-    <streams total="0" />
-  </evento>
-  <evento id="147">
-    <nombre>Bragantino U17 – Palmeiras U17</nombre>
-    <deporte>Fútbol</deporte>
-    <competicion>Brasil. Campeonato Paulista Sub-17</competicion>
-    <fecha>29 de noviembre</fecha>
-    <hora>14:30</hora>
-    <url>https://livetv.sx/es/eventinfo/721961496_bragantino_u17_palmeiras_u17/</url>
-    <datetime_iso>2026-11-29T14:30:00</datetime_iso>
-    <streams total="0" />
-  </evento>
-  <evento id="148">
-    <nombre>Sint-Truidense – Genk</nombre>
-    <deporte>Fútbol</deporte>
-    <competicion>Bélgica. Pro League</competicion>
-    <fecha>29 de noviembre</fecha>
-    <hora>14:30</hora>
-    <url>https://livetv.sx/es/eventinfo/676281369__/</url>
-    <datetime_iso>2026-11-29T14:30:00</datetime_iso>
-    <streams total="0" />
-  </evento>
-  <evento id="149">
-    <nombre>Damac – Al Jeel</nombre>
-    <deporte>Fútbol</deporte>
-    <competicion>Arabia Saudita. Division 1</competicion>
-    <fecha>29 de noviembre</fecha>
-    <hora>14:30</hora>
-    <url>https://livetv.sx/es/eventinfo/725837954__/</url>
-    <datetime_iso>2026-11-29T14:30:00</datetime_iso>
-    <streams total="0" />
-  </evento>
-  <evento id="150">
-    <nombre>Magdeburgo – Energie Cottbus</nombre>
-    <deporte>Fútbol</deporte>
-    <competicion>Alemania. 2 Bundesliga</competicion>
-    <fecha>29 de noviembre</fecha>
-    <hora>14:30</hora>
-    <url>https://livetv.sx/es/eventinfo/676281522__/</url>
-    <datetime_iso>2026-11-29T14:30:00</datetime_iso>
-    <streams total="0" />
-  </evento>
-  <evento id="151">
-    <nombre>Greuther Fuerth – Arminia</nombre>
-    <deporte>Fútbol</deporte>
-    <competicion>Alemania. 2 Bundesliga</competicion>
-    <fecha>29 de noviembre</fecha>
-    <hora>14:30</hora>
-    <url>https://livetv.sx/es/eventinfo/676281523__/</url>
-    <datetime_iso>2026-11-29T14:30:00</datetime_iso>
-    <streams total="0" />
-  </evento>
-  <evento id="152">
-    <nombre>Brunswick – Wolfsburgo</nombre>
-    <deporte>Fútbol</deporte>
-    <competicion>Alemania. 2 Bundesliga</competicion>
-    <fecha>29 de noviembre</fecha>
-    <hora>14:30</hora>
-    <url>https://livetv.sx/es/eventinfo/676281524__/</url>
-    <datetime_iso>2026-11-29T14:30:00</datetime_iso>
-    <streams total="0" />
-  </evento>
-  <evento id="153">
-    <nombre>Viktoria Colonia – Fortuna Colonia</nombre>
-    <deporte>Fútbol</deporte>
-    <competicion>Alemania. 3 Bundesliga</competicion>
-    <fecha>29 de noviembre</fecha>
-    <hora>14:30</hora>
-    <url>https://livetv.sx/es/eventinfo/676281542__/</url>
-    <datetime_iso>2026-11-29T14:30:00</datetime_iso>
-    <streams total="0" />
-  </evento>
-  <evento id="154">
-    <nombre>Panathinaikos (W) – Giannina (W)</nombre>
-    <deporte>Baloncesto</deporte>
-    <competicion>Grecia. Mujeres. A1 Ethniki</competicion>
-    <fecha>29 de noviembre</fecha>
-    <hora>14:30</hora>
-    <url>https://livetv.sx/es/eventinfo/707000065_panathinaikos_w_giannina_w/</url>
-    <datetime_iso>2026-11-29T14:30:00</datetime_iso>
-    <streams total="0" />
-  </evento>
-  <evento id="155">
-    <nombre>Mersin (W) – Besiktas (M)</nombre>
-    <deporte>Baloncesto</deporte>
-    <competicion>Turquía. Mujeres. KBSL</competicion>
-    <fecha>29 de noviembre</fecha>
-    <hora>14:30</hora>
-    <url>https://livetv.sx/es/eventinfo/707002938_mersin_w_besiktas_w/</url>
-    <datetime_iso>2026-11-29T14:30:00</datetime_iso>
-    <streams total="0" />
-  </evento>
-  <evento id="156">
-    <nombre>Centre National – Goldcoast Wallabies</nombre>
-    <deporte>Baloncesto</deporte>
-    <competicion>Suiza. NLB</competicion>
-    <fecha>29 de noviembre</fecha>
-    <hora>14:30</hora>
-    <url>https://livetv.sx/es/eventinfo/722032726__/</url>
-    <datetime_iso>2026-11-29T14:30:00</datetime_iso>
-    <streams total="0" />
-  </evento>
-  <evento id="157">
-    <nombre>Valencia – Osasuna</nombre>
-    <deporte>Fútbol</deporte>
-    <competicion>España. Primera División</competicion>
-    <fecha>29 de noviembre</fecha>
-    <hora>15:00</hora>
-    <url>https://livetv.sx/es/eventinfo/676369271__/</url>
-    <datetime_iso>2026-11-29T15:00:00</datetime_iso>
-    <streams total="0" />
-  </evento>
-  <evento id="158">
-    <nombre>Al-Shamal – Al-Rayyan</nombre>
-    <deporte>Fútbol</deporte>
-    <competicion>Qatar. Stars League</competicion>
-    <fecha>29 de noviembre</fecha>
-    <hora>15:00</hora>
-    <url>https://livetv.sx/es/eventinfo/721555476__/</url>
-    <datetime_iso>2026-11-29T15:00:00</datetime_iso>
-    <streams total="0" />
-  </evento>
-  <evento id="159">
-    <nombre>Lucerna – Lugano</nombre>
-    <deporte>Fútbol</deporte>
-    <competicion>Suiza. Superliga</competicion>
-    <fecha>29 de noviembre</fecha>
-    <hora>15:00</hora>
-    <url>https://livetv.sx/es/eventinfo/676374037__/</url>
-    <datetime_iso>2026-11-29T15:00:00</datetime_iso>
-    <streams total="0" />
-  </evento>
-  <evento id="160">
-    <nombre>Qarabag – Sumqayit</nombre>
-    <deporte>Fútbol</deporte>
-    <competicion>Azerbaiyán. Premier League</competicion>
-    <fecha>29 de noviembre</fecha>
-    <hora>15:00</hora>
-    <url>https://livetv.sx/es/eventinfo/672890175__/</url>
-    <datetime_iso>2026-11-29T15:00:00</datetime_iso>
-    <streams total="0" />
-  </evento>
-  <evento id="161">
-    <nombre>Maniema Union – Singida Black Stars</nombre>
-    <deporte>Fútbol</deporte>
-    <competicion>Copa Confederaciones CAF</competicion>
-    <fecha>29 de noviembre</fecha>
-    <hora>15:00</hora>
-    <url>https://livetv.sx/es/eventinfo/672891458__/</url>
-    <datetime_iso>2026-11-29T15:00:00</datetime_iso>
-    <streams total="0" />
-  </evento>
-  <evento id="162">
-    <nombre>Boluspor – Esenler Erokspor</nombre>
-    <deporte>Fútbol</deporte>
-    <competicion>Turquía. 1 Lig</competicion>
-    <fecha>29 de noviembre</fecha>
-    <hora>15:00</hora>
-    <url>https://livetv.sx/es/eventinfo/677030528__/</url>
-    <datetime_iso>2026-11-29T15:00:00</datetime_iso>
-    <streams total="0" />
-  </evento>
-  <evento id="163">
-    <nombre>Antalyaspor – Fatih Karagumruk</nombre>
-    <deporte>Fútbol</deporte>
-    <competicion>Turquía. 1 Lig</competicion>
-    <fecha>29 de noviembre</fecha>
-    <hora>15:00</hora>
-    <url>https://livetv.sx/es/eventinfo/677030532__/</url>
-    <datetime_iso>2026-11-29T15:00:00</datetime_iso>
-    <streams total="0" />
-  </evento>
-  <evento id="164">
-    <nombre>Granada – Ceuta</nombre>
-    <deporte>Fútbol</deporte>
-    <competicion>España. Segunda División</competicion>
-    <fecha>29 de noviembre</fecha>
-    <hora>15:00</hora>
-    <url>https://livetv.sx/es/eventinfo/676369294__/</url>
-    <datetime_iso>2026-11-29T15:00:00</datetime_iso>
-    <streams total="0" />
-  </evento>
-  <evento id="165">
-    <nombre>Hobro – Fredericia</nombre>
-    <deporte>Fútbol</deporte>
-    <competicion>Dinamarca. 1 División</competicion>
-    <fecha>29 de noviembre</fecha>
-    <hora>15:00</hora>
-    <url>https://livetv.sx/es/eventinfo/676369061__/</url>
-    <datetime_iso>2026-11-29T15:00:00</datetime_iso>
-    <streams total="0" />
-  </evento>
-  <evento id="166">
-    <nombre>Lyngby – Viborg</nombre>
-    <deporte>Fútbol</deporte>
-    <competicion>Dinamarca. Superliga</competicion>
-    <fecha>29 de noviembre</fecha>
-    <hora>15:00</hora>
-    <url>https://livetv.sx/es/eventinfo/676369071__/</url>
-    <datetime_iso>2026-11-29T15:00:00</datetime_iso>
-    <streams total="0" />
-  </evento>
-  <evento id="167">
-    <nombre>Randers – Horsens</nombre>
-    <deporte>Fútbol</deporte>
-    <competicion>Dinamarca. Superliga</competicion>
-    <fecha>29 de noviembre</fecha>
-    <hora>15:00</hora>
-    <url>https://livetv.sx/es/eventinfo/676369072__/</url>
-    <datetime_iso>2026-11-29T15:00:00</datetime_iso>
-    <streams total="0" />
-  </evento>
-  <evento id="168">
-    <nombre>Serbia U19(W) – Montenegro U19 (M)</nombre>
-    <deporte>Fútbol</deporte>
-    <competicion>Mujeres. Campeonato de Europa Sub-19. Calificación</competicion>
-    <fecha>29 de noviembre</fecha>
-    <hora>15:00</hora>
-    <url>https://livetv.sx/es/eventinfo/706379206_serbia_u19_w_montenegro_u19_w/</url>
-    <datetime_iso>2026-11-29T15:00:00</datetime_iso>
-    <streams total="0" />
-  </evento>
-  <evento id="169">
-    <nombre>Penya Encarnada – Atlètic Escaldes</nombre>
-    <deporte>Fútbol</deporte>
-    <competicion>Andorra. Primera División</competicion>
-    <fecha>29 de noviembre</fecha>
-    <hora>15:00</hora>
-    <url>https://livetv.sx/es/eventinfo/676368599__/</url>
-    <datetime_iso>2026-11-29T15:00:00</datetime_iso>
-    <streams total="0" />
-  </evento>
-  <evento id="170">
-    <nombre>Otelul Galati – UTA Arad</nombre>
-    <deporte>Fútbol</deporte>
-    <competicion>Rumania. Liga 1</competicion>
-    <fecha>29 de noviembre</fecha>
-    <hora>15:00</hora>
-    <url>https://livetv.sx/es/eventinfo/673069530__/</url>
-    <datetime_iso>2026-11-29T15:00:00</datetime_iso>
-    <streams total="0" />
-  </evento>
-  <evento id="171">
-    <nombre>Eyupspor – Basaksehir</nombre>
-    <deporte>Fútbol</deporte>
-    <competicion>Turquía. Superliga</competicion>
-    <fecha>29 de noviembre</fecha>
-    <hora>15:00</hora>
-    <url>https://livetv.sx/es/eventinfo/676371707__/</url>
-    <datetime_iso>2026-11-29T15:00:00</datetime_iso>
-    <streams total="0" />
-  </evento>
-  <evento id="172">
-    <nombre>ZSC Lions – Ajoie</nombre>
-    <deporte>Hockey</deporte>
-    <competicion>Suiza. National League</competicion>
-    <fecha>29 de noviembre</fecha>
-    <hora>15:00</hora>
-    <url>https://livetv.sx/es/eventinfo/676374022__/</url>
-    <datetime_iso>2026-11-29T15:00:00</datetime_iso>
-    <streams total="0" />
-  </evento>
-  <evento id="173">
-    <nombre>Koelner Haie – Ingolstadt</nombre>
-    <deporte>Hockey</deporte>
-    <competicion>Alemania. DEL</competicion>
-    <fecha>29 de noviembre</fecha>
-    <hora>15:00</hora>
-    <url>https://livetv.sx/es/eventinfo/676368966__/</url>
-    <datetime_iso>2026-11-29T15:00:00</datetime_iso>
-    <streams total="0" />
-  </evento>
-  <evento id="174">
-    <nombre>Eisbaeren Berlín – Fischtown Pinguins</nombre>
-    <deporte>Hockey</deporte>
-    <competicion>Alemania. DEL</competicion>
-    <fecha>29 de noviembre</fecha>
-    <hora>15:00</hora>
-    <url>https://livetv.sx/es/eventinfo/676368967__/</url>
-    <datetime_iso>2026-11-29T15:00:00</datetime_iso>
-    <streams total="0" />
-  </evento>
-  <evento id="175">
-    <nombre>Adler Mannheim – Augsburgo</nombre>
-    <deporte>Hockey</deporte>
-    <competicion>Alemania. DEL</competicion>
-    <fecha>29 de noviembre</fecha>
-    <hora>15:00</hora>
-    <url>https://livetv.sx/es/eventinfo/676368968__/</url>
-    <datetime_iso>2026-11-29T15:00:00</datetime_iso>
-    <streams total="0" />
-  </evento>
-  <evento id="176">
-    <nombre>Mladá-Boleslav – Ocelari Trinec</nombre>
-    <deporte>Hockey</deporte>
-    <competicion>República Checa. Extraliga</competicion>
-    <fecha>29 de noviembre</fecha>
-    <hora>15:00</hora>
-    <url>https://livetv.sx/es/eventinfo/676698765__/</url>
-    <datetime_iso>2026-11-29T15:00:00</datetime_iso>
-    <streams total="0" />
-  </evento>
-  <evento id="177">
-    <nombre>Izhstal – Magnitka</nombre>
-    <deporte>Hockey</deporte>
-    <competicion>Rusia. VHL</competicion>
-    <fecha>29 de noviembre</fecha>
-    <hora>15:00</hora>
-    <url>https://livetv.sx/es/eventinfo/676370344__/</url>
-    <datetime_iso>2026-11-29T15:00:00</datetime_iso>
-    <streams total="0" />
-  </evento>
-  <evento id="178">
-    <nombre>Katar – Japón</nombre>
-    <deporte>Baloncesto</deporte>
-    <competicion>Clasificación para la Copa Mundial. Asia</competicion>
-    <fecha>29 de noviembre</fecha>
-    <hora>15:00</hora>
-    <url>https://livetv.sx/es/eventinfo/676370148__/</url>
-    <datetime_iso>2026-11-29T15:00:00</datetime_iso>
-    <streams total="0" />
-  </evento>
-  <evento id="179">
-    <nombre>Manisa (M) –  Aras Kargo (M)</nombre>
-    <deporte>Voleibol</deporte>
-    <competicion>Turquía. Mujeres. Sultanlar Ligi</competicion>
-    <fecha>29 de noviembre</fecha>
-    <hora>15:00</hora>
-    <url>https://livetv.sx/es/eventinfo/676371516__/</url>
-    <datetime_iso>2026-11-29T15:00:00</datetime_iso>
-    <streams total="0" />
-  </evento>
-  <evento id="180">
-    <nombre>Podillya Khmelnytskyi – Lokomotiv 1945</nombre>
-    <deporte>Voleibol</deporte>
-    <competicion>Ucrania. Superliga</competicion>
-    <fecha>29 de noviembre</fecha>
-    <hora>15:00</hora>
-    <url>https://livetv.sx/es/eventinfo/718151521_podillya_khmelnytskyi_lokomotiv_1945/</url>
-    <datetime_iso>2026-11-29T15:00:00</datetime_iso>
-    <streams total="0" />
-  </evento>
-  <evento id="181">
-    <nombre>Botev Vratsa – Ludogorets</nombre>
-    <deporte>Fútbol</deporte>
-    <competicion>Bulgaria. Parva Liga</competicion>
-    <fecha>29 de noviembre</fecha>
-    <hora>15:15</hora>
-    <url>https://livetv.sx/es/eventinfo/672446648__/</url>
-    <datetime_iso>2026-11-29T15:15:00</datetime_iso>
-    <streams total="0" />
-  </evento>
-  <evento id="182">
-    <nombre>Ferencvaros – ZTE</nombre>
-    <deporte>Fútbol</deporte>
-    <competicion>Hungría. NB I</competicion>
-    <fecha>29 de noviembre</fecha>
-    <hora>15:15</hora>
-    <url>https://livetv.sx/es/eventinfo/676409563__/</url>
-    <datetime_iso>2026-11-29T15:15:00</datetime_iso>
-    <streams total="0" />
-  </evento>
-  <evento id="183">
-    <nombre>Juventus NG Sub-23 – Dolomiti Bellunesi</nombre>
-    <deporte>Fútbol</deporte>
-    <competicion>Italia. Serie C. Grupo A</competicion>
-    <fecha>29 de noviembre</fecha>
-    <hora>15:30</hora>
-    <url>https://livetv.sx/es/eventinfo/676447785__/</url>
-    <datetime_iso>2026-11-29T15:30:00</datetime_iso>
-    <streams total="0" />
-  </evento>
-  <evento id="184">
-    <nombre>Cittadella – Pro Vercelli</nombre>
-    <deporte>Fútbol</deporte>
-    <competicion>Italia. Serie C. Grupo A</competicion>
-    <fecha>29 de noviembre</fecha>
-    <hora>15:30</hora>
-    <url>https://livetv.sx/es/eventinfo/676447786__/</url>
-    <datetime_iso>2026-11-29T15:30:00</datetime_iso>
-    <streams total="0" />
-  </evento>
-  <evento id="185">
-    <nombre>Rávena – Torres</nombre>
-    <deporte>Fútbol</deporte>
-    <competicion>Italia. Serie C. Grupo B</competicion>
-    <fecha>29 de noviembre</fecha>
-    <hora>15:30</hora>
-    <url>https://livetv.sx/es/eventinfo/676447807__/</url>
-    <datetime_iso>2026-11-29T15:30:00</datetime_iso>
-    <streams total="0" />
-  </evento>
-  <evento id="186">
-    <nombre>Perugia – Livorno</nombre>
-    <deporte>Fútbol</deporte>
-    <competicion>Italia. Serie C. Grupo B</competicion>
-    <fecha>29 de noviembre</fecha>
-    <hora>15:30</hora>
-    <url>https://livetv.sx/es/eventinfo/676447808__/</url>
-    <datetime_iso>2026-11-29T15:30:00</datetime_iso>
-    <streams total="0" />
-  </evento>
-  <evento id="187">
-    <nombre>LKS Lodz – Lechia Gdansk</nombre>
-    <deporte>Fútbol</deporte>
-    <competicion>Polonia. I Liga</competicion>
-    <fecha>29 de noviembre</fecha>
-    <hora>15:30</hora>
-    <url>https://livetv.sx/es/eventinfo/676448585__/</url>
-    <datetime_iso>2026-11-29T15:30:00</datetime_iso>
-    <streams total="0" />
-  </evento>
-  <evento id="188">
-    <nombre>Stabaek – Odd</nombre>
-    <deporte>Fútbol</deporte>
-    <competicion>Noruega. Eliteserien</competicion>
-    <fecha>29 de noviembre</fecha>
-    <hora>15:30</hora>
-    <url>https://livetv.sx/es/eventinfo/703693900__/</url>
-    <datetime_iso>2026-11-29T15:30:00</datetime_iso>
-    <streams total="0" />
-  </evento>
-  <evento id="189">
-    <nombre>Potenza – Audace Ceriñola</nombre>
-    <deporte>Fútbol</deporte>
-    <competicion>Italia. Serie C. Grupo C</competicion>
-    <fecha>29 de noviembre</fecha>
-    <hora>15:30</hora>
-    <url>https://livetv.sx/es/eventinfo/676447833__/</url>
-    <datetime_iso>2026-11-29T15:30:00</datetime_iso>
-    <streams total="0" />
-  </evento>
-  <evento id="190">
-    <nombre>Casarano – Catania</nombre>
-    <deporte>Fútbol</deporte>
-    <competicion>Italia. Serie C. Grupo C</competicion>
-    <fecha>29 de noviembre</fecha>
-    <hora>15:30</hora>
-    <url>https://livetv.sx/es/eventinfo/676447834__/</url>
-    <datetime_iso>2026-11-29T15:30:00</datetime_iso>
-    <streams total="0" />
-  </evento>
-  <evento id="191">
-    <nombre>Sturm – Swarovski Tirol</nombre>
-    <deporte>Fútbol</deporte>
-    <competicion>Austria. Bundesliga</competicion>
-    <fecha>29 de noviembre</fecha>
-    <hora>15:30</hora>
-    <url>https://livetv.sx/es/eventinfo/676446811__/</url>
-    <datetime_iso>2026-11-29T15:30:00</datetime_iso>
-    <streams total="0" />
-  </evento>
-  <evento id="192">
-    <nombre>Ried – Hartberg</nombre>
-    <deporte>Fútbol</deporte>
-    <competicion>Austria. Bundesliga</competicion>
-    <fecha>29 de noviembre</fecha>
-    <hora>15:30</hora>
-    <url>https://livetv.sx/es/eventinfo/676446812__/</url>
-    <datetime_iso>2026-11-29T15:30:00</datetime_iso>
-    <streams total="0" />
-  </evento>
-  <evento id="193">
-    <nombre>Nita FA (W) – East Bengal (W)</nombre>
-    <deporte>Fútbol</deporte>
-    <competicion>India. Mujeres. IWL</competicion>
-    <fecha>29 de noviembre</fecha>
-    <hora>15:30</hora>
-    <url>https://livetv.sx/es/eventinfo/718382474_nita_fa_w_east_bengal_w/</url>
-    <datetime_iso>2026-11-29T15:30:00</datetime_iso>
-    <streams total="0" />
-  </evento>
-  <evento id="194">
-    <nombre>Feyenoord – Ajax</nombre>
-    <deporte>Fútbol</deporte>
-    <competicion>Países Bajos. Eredivisie</competicion>
-    <fecha>29 de noviembre</fecha>
-    <hora>15:30</hora>
-    <url>https://livetv.sx/es/eventinfo/676448404__/</url>
-    <datetime_iso>2026-11-29T15:30:00</datetime_iso>
-    <streams total="0" />
-  </evento>
-  <evento id="195">
-    <nombre>Fortuna Sittard – Heerenveen</nombre>
-    <deporte>Fútbol</deporte>
-    <competicion>Países Bajos. Eredivisie</competicion>
-    <fecha>29 de noviembre</fecha>
-    <hora>15:30</hora>
-    <url>https://livetv.sx/es/eventinfo/676448405__/</url>
-    <datetime_iso>2026-11-29T15:30:00</datetime_iso>
-    <streams total="0" />
-  </evento>
-  <evento id="196">
-    <nombre>Fredrikstad – Aalesund</nombre>
-    <deporte>Fútbol</deporte>
-    <competicion>Noruega. Eliteserien</competicion>
-    <fecha>29 de noviembre</fecha>
-    <hora>15:30</hora>
-    <url>https://livetv.sx/es/eventinfo/676448419__/</url>
-    <datetime_iso>2026-11-29T15:30:00</datetime_iso>
-    <streams total="0" />
-  </evento>
-  <evento id="197">
-    <nombre>Marumo Gallants – Richards Bay</nombre>
-    <deporte>Fútbol</deporte>
-    <competicion>Sudáfrica. PSL</competicion>
-    <fecha>29 de noviembre</fecha>
-    <hora>15:30</hora>
-    <url>https://livetv.sx/es/eventinfo/676449769__/</url>
-    <datetime_iso>2026-11-29T15:30:00</datetime_iso>
-    <streams total="0" />
-  </evento>
-  <evento id="198">
-    <nombre>Radivoj Korac (W) – Novosadska Novi Sad (W)</nombre>
-    <deporte>Baloncesto</deporte>
-    <competicion>Serbia. Mujeres. 1 Liga</competicion>
-    <fecha>29 de noviembre</fecha>
-    <hora>15:30</hora>
-    <url>https://livetv.sx/es/eventinfo/718459552_radivoj_korac_w_novosadska_novi_sad_w/</url>
-    <datetime_iso>2026-11-29T15:30:00</datetime_iso>
-    <streams total="0" />
-  </evento>
-  <evento id="199">
-    <nombre>Lech Poznan – Pogon Szczecin</nombre>
-    <deporte>Fútbol</deporte>
-    <competicion>Polonia. Ekstraklasa</competicion>
-    <fecha>29 de noviembre</fecha>
-    <hora>15:45</hora>
-    <url>https://livetv.sx/es/eventinfo/676489569__/</url>
-    <datetime_iso>2026-11-29T15:45:00</datetime_iso>
-    <streams total="0" />
-  </evento>
-  <evento id="200">
-    <nombre>Auxerre – Marsella</nombre>
-    <deporte>Fútbol</deporte>
-    <competicion>Francia. Ligue 1</competicion>
-    <fecha>29 de noviembre</fecha>
-    <hora>16:00</hora>
-    <url>https://livetv.sx/es/eventinfo/676531173__/</url>
-    <datetime_iso>2026-11-29T16:00:00</datetime_iso>
-    <streams total="0" />
-  </evento>
-  <evento id="201">
-    <nombre>Gorica – Dinamo Zagreb</nombre>
-    <deporte>Fútbol</deporte>
-    <competicion>Croacia. HNL</competicion>
-    <fecha>29 de noviembre</fecha>
-    <hora>16:00</hora>
-    <url>https://livetv.sx/es/eventinfo/676531256__/</url>
-    <datetime_iso>2026-11-29T16:00:00</datetime_iso>
-    <streams total="0" />
-  </evento>
-  <evento id="202">
-    <nombre>East Bengal – Mohun Bagan</nombre>
-    <deporte>Fútbol</deporte>
-    <competicion>India. Superliga</competicion>
-    <fecha>29 de noviembre</fecha>
-    <hora>16:00</hora>
-    <url>https://livetv.sx/es/eventinfo/676529469__/</url>
-    <datetime_iso>2026-11-29T16:00:00</datetime_iso>
-    <streams total="0" />
-  </evento>
-  <evento id="203">
     <nombre>Septemvri – Levski</nombre>
     <deporte>Fútbol</deporte>
     <competicion>Bulgaria. Parva Liga</competicion>
-    <fecha>29 de noviembre</fecha>
+    <fecha>30 de noviembre</fecha>
     <hora>16:00</hora>
     <url>https://livetv.sx/es/eventinfo/676528975__/</url>
-    <datetime_iso>2026-11-29T16:00:00</datetime_iso>
+    <datetime_iso>2026-11-30T16:00:00</datetime_iso>
     <streams total="0" />
   </evento>
-  <evento id="204">
-    <nombre>Felgueiras – Porto B</nombre>
+  <evento id="36">
+    <nombre>NorthEast United – Punyab</nombre>
     <deporte>Fútbol</deporte>
-    <competicion>Portugal. Segunda Liga</competicion>
-    <fecha>29 de noviembre</fecha>
+    <competicion>India. Superliga</competicion>
+    <fecha>30 de noviembre</fecha>
     <hora>16:00</hora>
-    <url>https://livetv.sx/es/eventinfo/676530537__/</url>
-    <datetime_iso>2026-11-29T16:00:00</datetime_iso>
+    <url>https://livetv.sx/es/eventinfo/680495789__/</url>
+    <datetime_iso>2026-11-30T16:00:00</datetime_iso>
     <streams total="0" />
   </evento>
-  <evento id="205">
-    <nombre>Halmstad – Mjaellby</nombre>
-    <deporte>Fútbol</deporte>
-    <competicion>Suecia. Allsvenskan</competicion>
-    <fecha>29 de noviembre</fecha>
-    <hora>16:00</hora>
-    <url>https://livetv.sx/es/eventinfo/676531582__/</url>
-    <datetime_iso>2026-11-29T16:00:00</datetime_iso>
-    <streams total="0" />
-  </evento>
-  <evento id="206">
-    <nombre>Kalmar – AIK</nombre>
-    <deporte>Fútbol</deporte>
-    <competicion>Suecia. Allsvenskan</competicion>
-    <fecha>29 de noviembre</fecha>
-    <hora>16:00</hora>
-    <url>https://livetv.sx/es/eventinfo/676531583__/</url>
-    <datetime_iso>2026-11-29T16:00:00</datetime_iso>
-    <streams total="0" />
-  </evento>
-  <evento id="207">
-    <nombre>Brinje Grosuplje – Olimpija Ljubljana</nombre>
-    <deporte>Fútbol</deporte>
-    <competicion>Eslovenia. PrvaLiga</competicion>
-    <fecha>29 de noviembre</fecha>
-    <hora>16:00</hora>
-    <url>https://livetv.sx/es/eventinfo/676530816__/</url>
-    <datetime_iso>2026-11-29T16:00:00</datetime_iso>
-    <streams total="0" />
-  </evento>
-  <evento id="208">
-    <nombre>Vasteras – Hammarby</nombre>
-    <deporte>Fútbol</deporte>
-    <competicion>Suecia. Allsvenskan</competicion>
-    <fecha>29 de noviembre</fecha>
-    <hora>16:00</hora>
-    <url>https://livetv.sx/es/eventinfo/676531584__/</url>
-    <datetime_iso>2026-11-29T16:00:00</datetime_iso>
-    <streams total="0" />
-  </evento>
-  <evento id="209">
-    <nombre>Degerfors – Oergryte</nombre>
-    <deporte>Fútbol</deporte>
-    <competicion>Suecia. Allsvenskan</competicion>
-    <fecha>29 de noviembre</fecha>
-    <hora>16:00</hora>
-    <url>https://livetv.sx/es/eventinfo/676531585__/</url>
-    <datetime_iso>2026-11-29T16:00:00</datetime_iso>
-    <streams total="0" />
-  </evento>
-  <evento id="210">
-    <nombre>Elfsborg – GAIS</nombre>
-    <deporte>Fútbol</deporte>
-    <competicion>Suecia. Allsvenskan</competicion>
-    <fecha>29 de noviembre</fecha>
-    <hora>16:00</hora>
-    <url>https://livetv.sx/es/eventinfo/676531586__/</url>
-    <datetime_iso>2026-11-29T16:00:00</datetime_iso>
-    <streams total="0" />
-  </evento>
-  <evento id="211">
-    <nombre>Malmoe – Brommapojkarna</nombre>
-    <deporte>Fútbol</deporte>
-    <competicion>Suecia. Allsvenskan</competicion>
-    <fecha>29 de noviembre</fecha>
-    <hora>16:00</hora>
-    <url>https://livetv.sx/es/eventinfo/676531587__/</url>
-    <datetime_iso>2026-11-29T16:00:00</datetime_iso>
-    <streams total="0" />
-  </evento>
-  <evento id="212">
-    <nombre>Goeteborg – Sirius</nombre>
-    <deporte>Fútbol</deporte>
-    <competicion>Suecia. Allsvenskan</competicion>
-    <fecha>29 de noviembre</fecha>
-    <hora>16:00</hora>
-    <url>https://livetv.sx/es/eventinfo/676531588__/</url>
-    <datetime_iso>2026-11-29T16:00:00</datetime_iso>
-    <streams total="0" />
-  </evento>
-  <evento id="213">
-    <nombre>Djurgarden – Haecken</nombre>
-    <deporte>Fútbol</deporte>
-    <competicion>Suecia. Allsvenskan</competicion>
-    <fecha>29 de noviembre</fecha>
-    <hora>16:00</hora>
-    <url>https://livetv.sx/es/eventinfo/676531589__/</url>
-    <datetime_iso>2026-11-29T16:00:00</datetime_iso>
-    <streams total="0" />
-  </evento>
-  <evento id="214">
-    <nombre>Al-Karkh – Al-Zawraa</nombre>
-    <deporte>Fútbol</deporte>
-    <competicion>Irak. Stars League</competicion>
-    <fecha>29 de noviembre</fecha>
-    <hora>16:00</hora>
-    <url>https://livetv.sx/es/eventinfo/691895461__/</url>
-    <datetime_iso>2026-11-29T16:00:00</datetime_iso>
-    <streams total="0" />
-  </evento>
-  <evento id="215">
-    <nombre>Al Jolan – Erbil</nombre>
-    <deporte>Fútbol</deporte>
-    <competicion>Irak. Stars League</competicion>
-    <fecha>29 de noviembre</fecha>
-    <hora>16:00</hora>
-    <url>https://livetv.sx/es/eventinfo/691895462__/</url>
-    <datetime_iso>2026-11-29T16:00:00</datetime_iso>
-    <streams total="0" />
-  </evento>
-  <evento id="216">
-    <nombre>Suedtirol – Mantova</nombre>
-    <deporte>Fútbol</deporte>
-    <competicion>Italia. Serie B</competicion>
-    <fecha>29 de noviembre</fecha>
-    <hora>16:00</hora>
-    <url>https://livetv.sx/es/eventinfo/676529601__/</url>
-    <datetime_iso>2026-11-29T16:00:00</datetime_iso>
-    <streams total="0" />
-  </evento>
-  <evento id="217">
-    <nombre>Modena – Padua</nombre>
-    <deporte>Fútbol</deporte>
-    <competicion>Italia. Serie B</competicion>
-    <fecha>29 de noviembre</fecha>
-    <hora>16:00</hora>
-    <url>https://livetv.sx/es/eventinfo/676529602__/</url>
-    <datetime_iso>2026-11-29T16:00:00</datetime_iso>
-    <streams total="0" />
-  </evento>
-  <evento id="218">
-    <nombre>Sassuolo – Napoli</nombre>
-    <deporte>Fútbol</deporte>
-    <competicion>Italia. Serie A</competicion>
-    <fecha>29 de noviembre</fecha>
-    <hora>16:00</hora>
-    <url>https://livetv.sx/es/eventinfo/676529619__/</url>
-    <datetime_iso>2026-11-29T16:00:00</datetime_iso>
-    <streams total="0" />
-  </evento>
-  <evento id="219">
-    <nombre>Jablonec – Pardubice</nombre>
-    <deporte>Fútbol</deporte>
-    <competicion>República Checa. 1. liga</competicion>
-    <fecha>29 de noviembre</fecha>
-    <hora>16:00</hora>
-    <url>https://livetv.sx/es/eventinfo/676531422__/</url>
-    <datetime_iso>2026-11-29T16:00:00</datetime_iso>
-    <streams total="0" />
-  </evento>
-  <evento id="220">
-    <nombre>Zbrojovka Brno – Viktoria Pilsen</nombre>
-    <deporte>Fútbol</deporte>
-    <competicion>República Checa. 1. liga</competicion>
-    <fecha>29 de noviembre</fecha>
-    <hora>16:00</hora>
-    <url>https://livetv.sx/es/eventinfo/676531423__/</url>
-    <datetime_iso>2026-11-29T16:00:00</datetime_iso>
-    <streams total="0" />
-  </evento>
-  <evento id="221">
-    <nombre>Severstal – Lokomotiv</nombre>
-    <deporte>Hockey</deporte>
-    <competicion>No especificado</competicion>
-    <fecha>29 de noviembre</fecha>
-    <hora>16:00</hora>
-    <url>https://livetv.sx/es/eventinfo/676529985__/</url>
-    <datetime_iso>2026-11-29T16:00:00</datetime_iso>
-    <streams total="0" />
-  </evento>
-  <evento id="222">
-    <nombre>Bili Tygri Liberec – Dynamo Pardubice</nombre>
-    <deporte>Hockey</deporte>
-    <competicion>República Checa. Extraliga</competicion>
-    <fecha>29 de noviembre</fecha>
-    <hora>16:00</hora>
-    <url>https://livetv.sx/es/eventinfo/676698769__/</url>
-    <datetime_iso>2026-11-29T16:00:00</datetime_iso>
-    <streams total="0" />
-  </evento>
-  <evento id="223">
-    <nombre>Olimpiya – Yuzhny Ural</nombre>
+  <evento id="37">
+    <nombre>Yugra – Bars</nombre>
     <deporte>Hockey</deporte>
     <competicion>Rusia. VHL</competicion>
-    <fecha>29 de noviembre</fecha>
+    <fecha>30 de noviembre</fecha>
     <hora>16:00</hora>
-    <url>https://livetv.sx/es/eventinfo/676530612__/</url>
-    <datetime_iso>2026-11-29T16:00:00</datetime_iso>
+    <url>https://livetv.sx/es/eventinfo/680496880__/</url>
+    <datetime_iso>2026-11-30T16:00:00</datetime_iso>
     <streams total="0" />
   </evento>
-  <evento id="224">
-    <nombre>Gorica – Sibenik</nombre>
-    <deporte>Baloncesto</deporte>
-    <competicion>Croacia. Prva Liga</competicion>
-    <fecha>29 de noviembre</fecha>
-    <hora>16:00</hora>
-    <url>https://livetv.sx/es/eventinfo/707005802_gorica_sibenik/</url>
-    <datetime_iso>2026-11-29T16:00:00</datetime_iso>
-    <streams total="0" />
-  </evento>
-  <evento id="225">
-    <nombre>Lions de Geneve Sub-23 –  Lugano Tigers Sub-23</nombre>
-    <deporte>Baloncesto</deporte>
-    <competicion>Suiza. NLB</competicion>
-    <fecha>29 de noviembre</fecha>
-    <hora>16:00</hora>
-    <url>https://livetv.sx/es/eventinfo/722423219__/</url>
-    <datetime_iso>2026-11-29T16:00:00</datetime_iso>
-    <streams total="0" />
-  </evento>
-  <evento id="226">
-    <nombre>Zaporiyia – Khmelnitsky</nombre>
-    <deporte>Baloncesto</deporte>
-    <competicion>Ucrania. Superliga</competicion>
-    <fecha>29 de noviembre</fecha>
-    <hora>16:00</hora>
-    <url>https://livetv.sx/es/eventinfo/695368927__/</url>
-    <datetime_iso>2026-11-29T16:00:00</datetime_iso>
-    <streams total="0" />
-  </evento>
-  <evento id="227">
-    <nombre>CHKS Chelm – Warta Zawiercie</nombre>
-    <deporte>Voleibol</deporte>
-    <competicion>Polonia. PlusLiga</competicion>
-    <fecha>29 de noviembre</fecha>
-    <hora>16:00</hora>
-    <url>https://livetv.sx/es/eventinfo/677029948__/</url>
-    <datetime_iso>2026-11-29T16:00:00</datetime_iso>
-    <streams total="0" />
-  </evento>
-  <evento id="228">
-    <nombre>Onikisubat – Istanbul Genclik</nombre>
-    <deporte>Voleibol</deporte>
-    <competicion>Turquía. Efeler Ligi</competicion>
-    <fecha>29 de noviembre</fecha>
-    <hora>16:00</hora>
-    <url>https://livetv.sx/es/eventinfo/672410113__/</url>
-    <datetime_iso>2026-11-29T16:00:00</datetime_iso>
-    <streams total="0" />
-  </evento>
-  <evento id="229">
-    <nombre>Goztepe (M) –  Turk Hava Yollari (M)</nombre>
-    <deporte>Voleibol</deporte>
-    <competicion>Turquía. Mujeres. Sultanlar Ligi</competicion>
-    <fecha>29 de noviembre</fecha>
-    <hora>16:00</hora>
-    <url>https://livetv.sx/es/eventinfo/676531009__/</url>
-    <datetime_iso>2026-11-29T16:00:00</datetime_iso>
-    <streams total="0" />
-  </evento>
-  <evento id="230">
-    <nombre>Karlsruhe II – TV 1895 Momlingen</nombre>
-    <deporte>Voleibol</deporte>
-    <competicion>Alemania. 2. Bundesliga. Sur</competicion>
-    <fecha>29 de noviembre</fecha>
-    <hora>16:00</hora>
-    <url>https://livetv.sx/es/eventinfo/707255462_karlsruhe_ii_tv_1895_momlingen/</url>
-    <datetime_iso>2026-11-29T16:00:00</datetime_iso>
-    <streams total="0" />
-  </evento>
-  <evento id="231">
-    <nombre>Waiwen – UPCN</nombre>
-    <deporte>Voleibol</deporte>
-    <competicion>Argentina. LVA</competicion>
-    <fecha>29 de noviembre</fecha>
-    <hora>16:00</hora>
-    <url>https://livetv.sx/es/eventinfo/676528857__/</url>
-    <datetime_iso>2026-11-29T16:00:00</datetime_iso>
-    <streams total="0" />
-  </evento>
-  <evento id="232">
-    <nombre>Crystal Palace – Hull City</nombre>
-    <deporte>Fútbol</deporte>
-    <competicion>Inglaterra. Premier League</competicion>
-    <fecha>29 de noviembre</fecha>
-    <hora>16:05</hora>
-    <url>https://livetv.sx/es/eventinfo/676541482__/</url>
-    <datetime_iso>2026-11-29T16:05:00</datetime_iso>
-    <streams total="0" />
-  </evento>
-  <evento id="233">
-    <nombre>Brighton – Newcastle United</nombre>
-    <deporte>Fútbol</deporte>
-    <competicion>Inglaterra. Premier League</competicion>
-    <fecha>29 de noviembre</fecha>
-    <hora>16:05</hora>
-    <url>https://livetv.sx/es/eventinfo/676541483__/</url>
-    <datetime_iso>2026-11-29T16:05:00</datetime_iso>
-    <streams total="0" />
-  </evento>
-  <evento id="234">
-    <nombre>Sunderland – Tottenham</nombre>
-    <deporte>Fútbol</deporte>
-    <competicion>Inglaterra. Premier League</competicion>
-    <fecha>29 de noviembre</fecha>
-    <hora>16:05</hora>
-    <url>https://livetv.sx/es/eventinfo/676541480__/</url>
-    <datetime_iso>2026-11-29T16:05:00</datetime_iso>
-    <streams total="0" />
-  </evento>
-  <evento id="235">
-    <nombre>Fulham – Bournemouth</nombre>
-    <deporte>Fútbol</deporte>
-    <competicion>Inglaterra. Premier League</competicion>
-    <fecha>29 de noviembre</fecha>
-    <hora>16:05</hora>
-    <url>https://livetv.sx/es/eventinfo/676541481__/</url>
-    <datetime_iso>2026-11-29T16:05:00</datetime_iso>
-    <streams total="0" />
-  </evento>
-  <evento id="236">
-    <nombre>Bourges (M) –  Villeneuve-d`Ascq (M)</nombre>
-    <deporte>Baloncesto</deporte>
-    <competicion>Francia. Mujeres. LFB</competicion>
-    <fecha>29 de noviembre</fecha>
-    <hora>16:15</hora>
-    <url>https://livetv.sx/es/eventinfo/722440850__/</url>
-    <datetime_iso>2026-11-29T16:15:00</datetime_iso>
-    <streams total="0" />
-  </evento>
-  <evento id="237">
-    <nombre>Novi Pazar – Estrella Roja</nombre>
-    <deporte>Fútbol</deporte>
-    <competicion>Serbia. Superliga</competicion>
-    <fecha>29 de noviembre</fecha>
-    <hora>16:30</hora>
-    <url>https://livetv.sx/es/eventinfo/673069585__/</url>
-    <datetime_iso>2026-11-29T16:30:00</datetime_iso>
-    <streams total="0" />
-  </evento>
-  <evento id="238">
-    <nombre>Krylia Sovetov – Dinamo M</nombre>
-    <deporte>Fútbol</deporte>
-    <competicion>Rusia. Premier Liga</competicion>
-    <fecha>29 de noviembre</fecha>
-    <hora>16:30</hora>
-    <url>https://livetv.sx/es/eventinfo/676613276__/</url>
-    <datetime_iso>2026-11-29T16:30:00</datetime_iso>
-    <streams total="0" />
-  </evento>
-  <evento id="239">
-    <nombre>Friburgo – RB Leipzig</nombre>
-    <deporte>Fútbol</deporte>
-    <competicion>Alemania. Bundesliga</competicion>
-    <fecha>29 de noviembre</fecha>
-    <hora>16:30</hora>
-    <url>https://livetv.sx/es/eventinfo/676611748__/</url>
-    <datetime_iso>2026-11-29T16:30:00</datetime_iso>
-    <streams total="0" />
-  </evento>
-  <evento id="240">
-    <nombre>Skalica – Zemplin Michalovce</nombre>
-    <deporte>Fútbol</deporte>
-    <competicion>Eslovaquia. 1. liga</competicion>
-    <fecha>29 de noviembre</fecha>
-    <hora>16:30</hora>
-    <url>https://livetv.sx/es/eventinfo/676613358__/</url>
-    <datetime_iso>2026-11-29T16:30:00</datetime_iso>
-    <streams total="0" />
-  </evento>
-  <evento id="241">
-    <nombre>Zurich (N) – Blonay (W)</nombre>
-    <deporte>Baloncesto</deporte>
-    <competicion>Suiza. Mujeres. NLB</competicion>
-    <fecha>29 de noviembre</fecha>
-    <hora>16:30</hora>
-    <url>https://livetv.sx/es/eventinfo/725778762_zurich_w_blonay_w/</url>
-    <datetime_iso>2026-11-29T16:30:00</datetime_iso>
-    <streams total="0" />
-  </evento>
-  <evento id="242">
-    <nombre>Landas (M) – Montpellier (M)</nombre>
-    <deporte>Baloncesto</deporte>
-    <competicion>Francia. Mujeres. LFB</competicion>
-    <fecha>29 de noviembre</fecha>
-    <hora>16:30</hora>
-    <url>https://livetv.sx/es/eventinfo/718373497_landes_w_montpellier_w/</url>
-    <datetime_iso>2026-11-29T16:30:00</datetime_iso>
-    <streams total="0" />
-  </evento>
-  <evento id="243">
-    <nombre>Student Nis (W) – Spartak Subotica (W)</nombre>
-    <deporte>Baloncesto</deporte>
-    <competicion>Serbia. Mujeres. 1 Liga</competicion>
-    <fecha>29 de noviembre</fecha>
-    <hora>16:30</hora>
-    <url>https://livetv.sx/es/eventinfo/718459553_student_nis_w_spartak_subotica_w/</url>
-    <datetime_iso>2026-11-29T16:30:00</datetime_iso>
-    <streams total="0" />
-  </evento>
-  <evento id="244">
-    <nombre>Landes (M) –  BLMA Montpellier (M)</nombre>
-    <deporte>Baloncesto</deporte>
-    <competicion>Francia. Mujeres. LFB</competicion>
-    <fecha>29 de noviembre</fecha>
-    <hora>16:30</hora>
-    <url>https://livetv.sx/es/eventinfo/722410998__/</url>
-    <datetime_iso>2026-11-29T16:30:00</datetime_iso>
-    <streams total="0" />
-  </evento>
-  <evento id="245">
-    <nombre>ETV Hamburgo (M) –  LB Aachen (M)</nombre>
-    <deporte>Voleibol</deporte>
-    <competicion>Alemania. Mujeres. Bundesliga</competicion>
-    <fecha>29 de noviembre</fecha>
-    <hora>16:30</hora>
-    <url>https://livetv.sx/es/eventinfo/676611811__/</url>
-    <datetime_iso>2026-11-29T16:30:00</datetime_iso>
-    <streams total="0" />
-  </evento>
-  <evento id="246">
-    <nombre>Davos – Lugano</nombre>
+  <evento id="38">
+    <nombre>JHC Molot – Loko-76</nombre>
     <deporte>Hockey</deporte>
-    <competicion>Suiza. National League</competicion>
-    <fecha>29 de noviembre</fecha>
-    <hora>16:45</hora>
-    <url>https://livetv.sx/es/eventinfo/676657970__/</url>
-    <datetime_iso>2026-11-29T16:45:00</datetime_iso>
+    <competicion>Rusia. MHL</competicion>
+    <fecha>30 de noviembre</fecha>
+    <hora>16:00</hora>
+    <url>https://livetv.sx/es/eventinfo/680496954__/</url>
+    <datetime_iso>2026-11-30T16:00:00</datetime_iso>
     <streams total="0" />
   </evento>
-  <evento id="247">
-    <nombre>Al-Saqer – Al-Orobah</nombre>
-    <deporte>Fútbol</deporte>
-    <competicion>Arabia Saudita. Division 1</competicion>
-    <fecha>29 de noviembre</fecha>
-    <hora>16:50</hora>
-    <url>https://livetv.sx/es/eventinfo/725837955__/</url>
-    <datetime_iso>2026-11-29T16:50:00</datetime_iso>
+  <evento id="39">
+    <nombre>Rubin Tyumen – Neftyanik</nombre>
+    <deporte>Hockey</deporte>
+    <competicion>Rusia. VHL</competicion>
+    <fecha>30 de noviembre</fecha>
+    <hora>16:00</hora>
+    <url>https://livetv.sx/es/eventinfo/680496879__/</url>
+    <datetime_iso>2026-11-30T16:00:00</datetime_iso>
     <streams total="0" />
   </evento>
-  <evento id="248">
-    <nombre>Royal Antwerp – Anderlecht</nombre>
+  <evento id="40">
+    <nombre>Irlanda Sub-17 –  Costa de Marfil Sub-17</nombre>
     <deporte>Fútbol</deporte>
-    <competicion>Bélgica. Pro League</competicion>
-    <fecha>29 de noviembre</fecha>
+    <competicion>Copa Mundial Sub-17</competicion>
+    <fecha>30 de noviembre</fecha>
+    <hora>16:30</hora>
+    <url>https://livetv.sx/es/eventinfo/723041578__/</url>
+    <datetime_iso>2026-11-30T16:30:00</datetime_iso>
+    <streams total="0" />
+  </evento>
+  <evento id="41">
+    <nombre>Kristall – Zvezda Moscú</nombre>
+    <deporte>Hockey</deporte>
+    <competicion>Rusia. VHL</competicion>
+    <fecha>30 de noviembre</fecha>
+    <hora>16:30</hora>
+    <url>https://livetv.sx/es/eventinfo/680581347__/</url>
+    <datetime_iso>2026-11-30T16:30:00</datetime_iso>
+    <streams total="0" />
+  </evento>
+  <evento id="42">
+    <nombre>México Sub-17 –  Argentina Sub-17</nombre>
+    <deporte>Fútbol</deporte>
+    <competicion>Copa Mundial Sub-17</competicion>
+    <fecha>30 de noviembre</fecha>
     <hora>17:00</hora>
-    <url>https://livetv.sx/es/eventinfo/676694293__/</url>
-    <datetime_iso>2026-11-29T17:00:00</datetime_iso>
+    <url>https://livetv.sx/es/eventinfo/723041579__/</url>
+    <datetime_iso>2026-11-30T17:00:00</datetime_iso>
     <streams total="0" />
   </evento>
-  <evento id="249">
-    <nombre>Heart – Celtic</nombre>
+  <evento id="43">
+    <nombre>Rustavi – Spaeri</nombre>
     <deporte>Fútbol</deporte>
-    <competicion>Escocia. Premiership</competicion>
-    <fecha>29 de noviembre</fecha>
+    <competicion>Georgia. Erovnuli Liga</competicion>
+    <fecha>30 de noviembre</fecha>
     <hora>17:00</hora>
-    <url>https://livetv.sx/es/eventinfo/676698952__/</url>
-    <datetime_iso>2026-11-29T17:00:00</datetime_iso>
+    <url>https://livetv.sx/es/eventinfo/680657978__/</url>
+    <datetime_iso>2026-11-30T17:00:00</datetime_iso>
     <streams total="0" />
   </evento>
-  <evento id="250">
-    <nombre>Atromitos – Panathinaikos</nombre>
+  <evento id="44">
+    <nombre>Torpedo Kt – Gagra</nombre>
     <deporte>Fútbol</deporte>
-    <competicion>Grecia. Super League</competicion>
-    <fecha>29 de noviembre</fecha>
+    <competicion>Georgia. Erovnuli Liga</competicion>
+    <fecha>30 de noviembre</fecha>
     <hora>17:00</hora>
-    <url>https://livetv.sx/es/eventinfo/676694628__/</url>
-    <datetime_iso>2026-11-29T17:00:00</datetime_iso>
+    <url>https://livetv.sx/es/eventinfo/680657979__/</url>
+    <datetime_iso>2026-11-30T17:00:00</datetime_iso>
     <streams total="0" />
   </evento>
-  <evento id="251">
-    <nombre>Copenhague – Midtjylland</nombre>
-    <deporte>Fútbol</deporte>
-    <competicion>Dinamarca. Superliga</competicion>
-    <fecha>29 de noviembre</fecha>
-    <hora>17:00</hora>
-    <url>https://livetv.sx/es/eventinfo/676694665__/</url>
-    <datetime_iso>2026-11-29T17:00:00</datetime_iso>
-    <streams total="0" />
-  </evento>
-  <evento id="252">
-    <nombre>Pyunik – Ararat</nombre>
+  <evento id="45">
+    <nombre>Gandzasar – Alashkert</nombre>
     <deporte>Fútbol</deporte>
     <competicion>Armenia. Premier League</competicion>
-    <fecha>29 de noviembre</fecha>
+    <fecha>30 de noviembre</fecha>
     <hora>17:00</hora>
-    <url>https://livetv.sx/es/eventinfo/676694211__/</url>
-    <datetime_iso>2026-11-29T17:00:00</datetime_iso>
+    <url>https://livetv.sx/es/eventinfo/680657567__/</url>
+    <datetime_iso>2026-11-30T17:00:00</datetime_iso>
     <streams total="0" />
   </evento>
-  <evento id="253">
-    <nombre>Hungría U19 (M) – Liechtenstein U19 (M)</nombre>
-    <deporte>Fútbol</deporte>
-    <competicion>Mujeres. Campeonato de Europa Sub-19. Calificación</competicion>
-    <fecha>29 de noviembre</fecha>
-    <hora>17:00</hora>
-    <url>https://livetv.sx/es/eventinfo/706379207_hungary_u19_w_liechtenstein_u19_w/</url>
-    <datetime_iso>2026-11-29T17:00:00</datetime_iso>
-    <streams total="0" />
-  </evento>
-  <evento id="254">
-    <nombre>Al-Najma – Al-Muharraq</nombre>
-    <deporte>Fútbol</deporte>
-    <competicion>Bahréin. Liga Premier</competicion>
-    <fecha>29 de noviembre</fecha>
-    <hora>17:00</hora>
-    <url>https://livetv.sx/es/eventinfo/676694216__/</url>
-    <datetime_iso>2026-11-29T17:00:00</datetime_iso>
-    <streams total="0" />
-  </evento>
-  <evento id="255">
-    <nombre>Al-Hidd – Al-Khaldiya</nombre>
-    <deporte>Fútbol</deporte>
-    <competicion>Bahréin. Liga Premier</competicion>
-    <fecha>29 de noviembre</fecha>
-    <hora>17:00</hora>
-    <url>https://livetv.sx/es/eventinfo/676694217__/</url>
-    <datetime_iso>2026-11-29T17:00:00</datetime_iso>
-    <streams total="0" />
-  </evento>
-  <evento id="256">
-    <nombre>Brest – Vitebsk</nombre>
-    <deporte>Hockey</deporte>
-    <competicion>Bielorrusia. Extraliga</competicion>
-    <fecha>29 de noviembre</fecha>
-    <hora>17:00</hora>
-    <url>https://livetv.sx/es/eventinfo/676694277__/</url>
-    <datetime_iso>2026-11-29T17:00:00</datetime_iso>
-    <streams total="0" />
-  </evento>
-  <evento id="257">
-    <nombre>Ceske Budejovice – Vitkovice</nombre>
-    <deporte>Hockey</deporte>
-    <competicion>República Checa. Extraliga</competicion>
-    <fecha>29 de noviembre</fecha>
-    <hora>17:00</hora>
-    <url>https://livetv.sx/es/eventinfo/676698764__/</url>
-    <datetime_iso>2026-11-29T17:00:00</datetime_iso>
-    <streams total="0" />
-  </evento>
-  <evento id="258">
-    <nombre>Mountfield – Litvinov</nombre>
-    <deporte>Hockey</deporte>
-    <competicion>República Checa. Extraliga</competicion>
-    <fecha>29 de noviembre</fecha>
-    <hora>17:00</hora>
-    <url>https://livetv.sx/es/eventinfo/676698766__/</url>
-    <datetime_iso>2026-11-29T17:00:00</datetime_iso>
-    <streams total="0" />
-  </evento>
-  <evento id="259">
-    <nombre>Sparta Praga – Pilsen</nombre>
-    <deporte>Hockey</deporte>
-    <competicion>República Checa. Extraliga</competicion>
-    <fecha>29 de noviembre</fecha>
-    <hora>17:00</hora>
-    <url>https://livetv.sx/es/eventinfo/676698767__/</url>
-    <datetime_iso>2026-11-29T17:00:00</datetime_iso>
-    <streams total="0" />
-  </evento>
-  <evento id="260">
-    <nombre>Karlovy Vary – Olomouc</nombre>
-    <deporte>Hockey</deporte>
-    <competicion>República Checa. Extraliga</competicion>
-    <fecha>29 de noviembre</fecha>
-    <hora>17:00</hora>
-    <url>https://livetv.sx/es/eventinfo/676698768__/</url>
-    <datetime_iso>2026-11-29T17:00:00</datetime_iso>
-    <streams total="0" />
-  </evento>
-  <evento id="261">
-    <nombre>Kronos (W) – Amyntas (W)</nombre>
-    <deporte>Baloncesto</deporte>
-    <competicion>Grecia. Mujeres. A1 Ethniki</competicion>
-    <fecha>29 de noviembre</fecha>
-    <hora>17:00</hora>
-    <url>https://livetv.sx/es/eventinfo/707000066_kronos_w_amyntas_w/</url>
-    <datetime_iso>2026-11-29T17:00:00</datetime_iso>
-    <streams total="0" />
-  </evento>
-  <evento id="262">
-    <nombre>Troistorrents (W) – Nyon (W)</nombre>
-    <deporte>Baloncesto</deporte>
-    <competicion>Suiza. Mujeres. National League A</competicion>
-    <fecha>29 de noviembre</fecha>
-    <hora>17:00</hora>
-    <url>https://livetv.sx/es/eventinfo/721720909_troistorrents_w_nyon_w/</url>
-    <datetime_iso>2026-11-29T17:00:00</datetime_iso>
-    <streams total="0" />
-  </evento>
-  <evento id="263">
-    <nombre>Elfic Fribourg (W) – Geneve (W)</nombre>
-    <deporte>Baloncesto</deporte>
-    <competicion>Suiza. Mujeres. National League A</competicion>
-    <fecha>29 de noviembre</fecha>
-    <hora>17:00</hora>
-    <url>https://livetv.sx/es/eventinfo/721720910_elfic_fribourg_w_geneve_w/</url>
-    <datetime_iso>2026-11-29T17:00:00</datetime_iso>
-    <streams total="0" />
-  </evento>
-  <evento id="264">
-    <nombre>Novi Zagreb – Marsonia</nombre>
-    <deporte>Baloncesto</deporte>
-    <competicion>Croacia. Prva Liga</competicion>
-    <fecha>29 de noviembre</fecha>
-    <hora>17:00</hora>
-    <url>https://livetv.sx/es/eventinfo/707005803_novi_zagreb_marsonia/</url>
-    <datetime_iso>2026-11-29T17:00:00</datetime_iso>
-    <streams total="0" />
-  </evento>
-  <evento id="265">
-    <nombre>Bourges (M) – Villeneuve-d’Ascq (M)</nombre>
-    <deporte>Baloncesto</deporte>
-    <competicion>Francia. Mujeres. LFB</competicion>
-    <fecha>29 de noviembre</fecha>
-    <hora>17:00</hora>
-    <url>https://livetv.sx/es/eventinfo/718373498_bourges_w_villeneuve_dascq_w/</url>
-    <datetime_iso>2026-11-29T17:00:00</datetime_iso>
-    <streams total="0" />
-  </evento>
-  <evento id="266">
-    <nombre>Lyon (M) – Chartres (W)</nombre>
-    <deporte>Baloncesto</deporte>
-    <competicion>Francia. Mujeres. LFB</competicion>
-    <fecha>29 de noviembre</fecha>
-    <hora>17:00</hora>
-    <url>https://livetv.sx/es/eventinfo/718373499_lyon_w_chartres_w/</url>
-    <datetime_iso>2026-11-29T17:00:00</datetime_iso>
-    <streams total="0" />
-  </evento>
-  <evento id="267">
-    <nombre>ASVEL (M) –  Chartres (M)</nombre>
-    <deporte>Baloncesto</deporte>
-    <competicion>Francia. Mujeres. LFB</competicion>
-    <fecha>29 de noviembre</fecha>
-    <hora>17:00</hora>
-    <url>https://livetv.sx/es/eventinfo/722440852__/</url>
-    <datetime_iso>2026-11-29T17:00:00</datetime_iso>
-    <streams total="0" />
-  </evento>
-  <evento id="268">
-    <nombre>Bären Kleinbasel – Vevey Riviera</nombre>
-    <deporte>Baloncesto</deporte>
-    <competicion>Suiza. NLB</competicion>
-    <fecha>29 de noviembre</fecha>
-    <hora>17:00</hora>
-    <url>https://livetv.sx/es/eventinfo/722423220__/</url>
-    <datetime_iso>2026-11-29T17:00:00</datetime_iso>
-    <streams total="0" />
-  </evento>
-  <evento id="269">
-    <nombre>Reino Unido – Suiza</nombre>
-    <deporte>Baloncesto</deporte>
-    <competicion>EuroBasket. Calificación</competicion>
-    <fecha>29 de noviembre</fecha>
-    <hora>17:00</hora>
-    <url>https://livetv.sx/es/eventinfo/726052308__/</url>
-    <datetime_iso>2026-11-29T17:00:00</datetime_iso>
-    <streams total="0" />
-  </evento>
-  <evento id="270">
-    <nombre>Darica (W) – Kirklareli (W)</nombre>
+  <evento id="46">
+    <nombre>TED Ankara (W) – Istanbul Utku (W)</nombre>
     <deporte>Baloncesto</deporte>
     <competicion>Turquía. Mujeres. TKBL</competicion>
-    <fecha>29 de noviembre</fecha>
+    <fecha>30 de noviembre</fecha>
     <hora>17:00</hora>
-    <url>https://livetv.sx/es/eventinfo/710896880_darica_w_kirklareli_w/</url>
-    <datetime_iso>2026-11-29T17:00:00</datetime_iso>
+    <url>https://livetv.sx/es/eventinfo/710896881_ted_ankara_w_istanbul_utku_w/</url>
+    <datetime_iso>2026-11-30T17:00:00</datetime_iso>
     <streams total="0" />
   </evento>
-  <evento id="271">
-    <nombre>Moraca (W) – Buducnost (M)</nombre>
-    <deporte>Voleibol</deporte>
-    <competicion>Montenegro. Primera División</competicion>
-    <fecha>29 de noviembre</fecha>
-    <hora>17:00</hora>
-    <url>https://livetv.sx/es/eventinfo/713875474_moraca_w_buducnost_w/</url>
-    <datetime_iso>2026-11-29T17:00:00</datetime_iso>
-    <streams total="0" />
-  </evento>
-  <evento id="272">
-    <nombre>MTV Stuttgart (M) –  Vilsbiburg (M)</nombre>
-    <deporte>Voleibol</deporte>
-    <competicion>Alemania. Mujeres. Bundesliga</competicion>
-    <fecha>29 de noviembre</fecha>
-    <hora>17:00</hora>
-    <url>https://livetv.sx/es/eventinfo/676694583__/</url>
-    <datetime_iso>2026-11-29T17:00:00</datetime_iso>
-    <streams total="0" />
-  </evento>
-  <evento id="273">
-    <nombre>Eczacibasi (M) –  Galatasaray (M)</nombre>
-    <deporte>Voleibol</deporte>
-    <competicion>Turquía. Mujeres. Sultanlar Ligi</competicion>
-    <fecha>29 de noviembre</fecha>
-    <hora>17:00</hora>
-    <url>https://livetv.sx/es/eventinfo/676698186__/</url>
-    <datetime_iso>2026-11-29T17:00:00</datetime_iso>
-    <streams total="0" />
-  </evento>
-  <evento id="274">
-    <nombre>Leschede (W) – Berlin (M)</nombre>
-    <deporte>Voleibol</deporte>
-    <competicion>Alemania. Mujeres. 2. Bundesliga. Norte</competicion>
-    <fecha>29 de noviembre</fecha>
-    <hora>17:00</hora>
-    <url>https://livetv.sx/es/eventinfo/707255463_leschede_w_berlin_w/</url>
-    <datetime_iso>2026-11-29T17:00:00</datetime_iso>
-    <streams total="0" />
-  </evento>
-  <evento id="275">
-    <nombre>Bad Soden (W) – Stuttgart II (W)</nombre>
-    <deporte>Voleibol</deporte>
-    <competicion>Alemania. Mujeres. 2. Bundesliga. Sur</competicion>
-    <fecha>29 de noviembre</fecha>
-    <hora>17:00</hora>
-    <url>https://livetv.sx/es/eventinfo/707255464_bad_soden_w_stuttgart_ii_w/</url>
-    <datetime_iso>2026-11-29T17:00:00</datetime_iso>
-    <streams total="0" />
-  </evento>
-  <evento id="276">
-    <nombre>Juniors Frankfurt – Giesen II</nombre>
-    <deporte>Voleibol</deporte>
-    <competicion>Alemania. 2. Bundesliga. Norte</competicion>
-    <fecha>29 de noviembre</fecha>
-    <hora>17:00</hora>
-    <url>https://livetv.sx/es/eventinfo/707255465_juniors_frankfurt_giesen_ii/</url>
-    <datetime_iso>2026-11-29T17:00:00</datetime_iso>
-    <streams total="0" />
-  </evento>
-  <evento id="277">
-    <nombre>Bonn (W) – Sorpesee (W)</nombre>
-    <deporte>Voleibol</deporte>
-    <competicion>Alemania. Mujeres. 2. Bundesliga. Norte</competicion>
-    <fecha>29 de noviembre</fecha>
-    <hora>17:00</hora>
-    <url>https://livetv.sx/es/eventinfo/707255466_bonn_w_sorpesee_w/</url>
-    <datetime_iso>2026-11-29T17:00:00</datetime_iso>
-    <streams total="0" />
-  </evento>
-  <evento id="278">
-    <nombre>Dachau – Kriftel</nombre>
-    <deporte>Voleibol</deporte>
-    <competicion>Alemania. 2. Bundesliga. Sur</competicion>
-    <fecha>29 de noviembre</fecha>
-    <hora>17:00</hora>
-    <url>https://livetv.sx/es/eventinfo/707255467_dachau_kriftel/</url>
-    <datetime_iso>2026-11-29T17:00:00</datetime_iso>
-    <streams total="0" />
-  </evento>
-  <evento id="279">
-    <nombre>VCO Munster (W) – Schweriner II (W)</nombre>
-    <deporte>Voleibol</deporte>
-    <competicion>Alemania. Mujeres. 2. Bundesliga. Norte</competicion>
-    <fecha>29 de noviembre</fecha>
-    <hora>17:00</hora>
-    <url>https://livetv.sx/es/eventinfo/707255468_vco_munster_w_schweriner_ii_w/</url>
-    <datetime_iso>2026-11-29T17:00:00</datetime_iso>
-    <streams total="0" />
-  </evento>
-  <evento id="280">
-    <nombre>Horde (W) – Ostbevern (W)</nombre>
-    <deporte>Voleibol</deporte>
-    <competicion>Alemania. Mujeres. 2. Bundesliga. Norte</competicion>
-    <fecha>29 de noviembre</fecha>
-    <hora>17:00</hora>
-    <url>https://livetv.sx/es/eventinfo/707255469_horde_w_ostbevern_w/</url>
-    <datetime_iso>2026-11-29T17:00:00</datetime_iso>
-    <streams total="0" />
-  </evento>
-  <evento id="281">
-    <nombre>Deportivo – Barcelona</nombre>
-    <deporte>Fútbol</deporte>
-    <competicion>España. Primera División</competicion>
-    <fecha>29 de noviembre</fecha>
-    <hora>17:15</hora>
-    <url>https://livetv.sx/es/eventinfo/676733262__/</url>
-    <datetime_iso>2026-11-29T17:15:00</datetime_iso>
-    <streams total="0" />
-  </evento>
-  <evento id="282">
-    <nombre>Mallorca – Castellón</nombre>
-    <deporte>Fútbol</deporte>
-    <competicion>España. Segunda División</competicion>
-    <fecha>29 de noviembre</fecha>
-    <hora>17:15</hora>
-    <url>https://livetv.sx/es/eventinfo/676733286__/</url>
-    <datetime_iso>2026-11-29T17:15:00</datetime_iso>
-    <streams total="0" />
-  </evento>
-  <evento id="283">
-    <nombre>Qatar SC – Al-Shahania</nombre>
-    <deporte>Fútbol</deporte>
-    <competicion>Qatar. Stars League</competicion>
-    <fecha>29 de noviembre</fecha>
-    <hora>17:30</hora>
-    <url>https://livetv.sx/es/eventinfo/721555477__/</url>
-    <datetime_iso>2026-11-29T17:30:00</datetime_iso>
-    <streams total="0" />
-  </evento>
-  <evento id="284">
-    <nombre>Europa Point – Lincoln Red Imps</nombre>
-    <deporte>Fútbol</deporte>
-    <competicion>Gibraltar. Primera División</competicion>
-    <fecha>29 de noviembre</fecha>
-    <hora>17:30</hora>
-    <url>https://livetv.sx/es/eventinfo/676777819__/</url>
-    <datetime_iso>2026-11-29T17:30:00</datetime_iso>
-    <streams total="0" />
-  </evento>
-  <evento id="285">
-    <nombre>OFI – Levadiakos</nombre>
-    <deporte>Fútbol</deporte>
-    <competicion>Grecia. Super League</competicion>
-    <fecha>29 de noviembre</fecha>
-    <hora>17:30</hora>
-    <url>https://livetv.sx/es/eventinfo/676777857__/</url>
-    <datetime_iso>2026-11-29T17:30:00</datetime_iso>
-    <streams total="0" />
-  </evento>
-  <evento id="286">
-    <nombre>Paksi – Puskas</nombre>
-    <deporte>Fútbol</deporte>
-    <competicion>Hungría. NB I</competicion>
-    <fecha>29 de noviembre</fecha>
-    <hora>17:30</hora>
-    <url>https://livetv.sx/es/eventinfo/676777616__/</url>
-    <datetime_iso>2026-11-29T17:30:00</datetime_iso>
-    <streams total="0" />
-  </evento>
-  <evento id="287">
-    <nombre>Wehen – Meppen</nombre>
-    <deporte>Fútbol</deporte>
-    <competicion>Alemania. 3 Bundesliga</competicion>
-    <fecha>29 de noviembre</fecha>
-    <hora>17:30</hora>
-    <url>https://livetv.sx/es/eventinfo/676777692__/</url>
-    <datetime_iso>2026-11-29T17:30:00</datetime_iso>
-    <streams total="0" />
-  </evento>
-  <evento id="288">
-    <nombre>Thun – San Galo</nombre>
-    <deporte>Fútbol</deporte>
-    <competicion>Suiza. Superliga</competicion>
-    <fecha>29 de noviembre</fecha>
-    <hora>17:30</hora>
-    <url>https://livetv.sx/es/eventinfo/676782056__/</url>
-    <datetime_iso>2026-11-29T17:30:00</datetime_iso>
-    <streams total="0" />
-  </evento>
-  <evento id="289">
-    <nombre>Sion – Young Boys</nombre>
-    <deporte>Fútbol</deporte>
-    <competicion>Suiza. Superliga</competicion>
-    <fecha>29 de noviembre</fecha>
-    <hora>17:30</hora>
-    <url>https://livetv.sx/es/eventinfo/676782060__/</url>
-    <datetime_iso>2026-11-29T17:30:00</datetime_iso>
-    <streams total="0" />
-  </evento>
-  <evento id="290">
-    <nombre>Núremberg – Loeven Fráncfort</nombre>
-    <deporte>Hockey</deporte>
-    <competicion>Alemania. DEL</competicion>
-    <fecha>29 de noviembre</fecha>
-    <hora>17:30</hora>
-    <url>https://livetv.sx/es/eventinfo/676777782__/</url>
-    <datetime_iso>2026-11-29T17:30:00</datetime_iso>
-    <streams total="0" />
-  </evento>
-  <evento id="291">
-    <nombre>RB Múnich – Straubing Tigers</nombre>
-    <deporte>Hockey</deporte>
-    <competicion>Alemania. DEL</competicion>
-    <fecha>29 de noviembre</fecha>
-    <hora>17:30</hora>
-    <url>https://livetv.sx/es/eventinfo/676777783__/</url>
-    <datetime_iso>2026-11-29T17:30:00</datetime_iso>
-    <streams total="0" />
-  </evento>
-  <evento id="292">
-    <nombre>Krefeld Pinguine – Iserlohn Roosters</nombre>
-    <deporte>Hockey</deporte>
-    <competicion>Alemania. DEL</competicion>
-    <fecha>29 de noviembre</fecha>
-    <hora>17:30</hora>
-    <url>https://livetv.sx/es/eventinfo/676777784__/</url>
-    <datetime_iso>2026-11-29T17:30:00</datetime_iso>
-    <streams total="0" />
-  </evento>
-  <evento id="293">
-    <nombre>Vimmerby – Mora</nombre>
-    <deporte>Hockey</deporte>
-    <competicion>Suecia. Allsvenskan</competicion>
-    <fecha>29 de noviembre</fecha>
-    <hora>17:30</hora>
-    <url>https://livetv.sx/es/eventinfo/676782490__/</url>
-    <datetime_iso>2026-11-29T17:30:00</datetime_iso>
-    <streams total="0" />
-  </evento>
-  <evento id="294">
-    <nombre>Georgia – Portugal</nombre>
+  <evento id="47">
+    <nombre>Kazajstán – EAU</nombre>
     <deporte>Baloncesto</deporte>
-    <competicion>Clasificación para la Copa Mundial. Europa</competicion>
-    <fecha>29 de noviembre</fecha>
+    <competicion>Copa Asiática. Clasificatoria</competicion>
+    <fecha>30 de noviembre</fecha>
+    <hora>17:00</hora>
+    <url>https://livetv.sx/es/eventinfo/713608348_kazakhstan_uae/</url>
+    <datetime_iso>2026-11-30T17:00:00</datetime_iso>
+    <streams total="0" />
+  </evento>
+  <evento id="48">
+    <nombre>Emlak Konut Gelisim 2 (W) – Konya (W)</nombre>
+    <deporte>Baloncesto</deporte>
+    <competicion>Turquía. Mujeres. TKBL</competicion>
+    <fecha>30 de noviembre</fecha>
+    <hora>17:00</hora>
+    <url>https://livetv.sx/es/eventinfo/710896871_emlak_konut_gelisim_2_w_konya_w/</url>
+    <datetime_iso>2026-11-30T17:00:00</datetime_iso>
+    <streams total="0" />
+  </evento>
+  <evento id="49">
+    <nombre>Daria Khomutyanskaya (M) –  Jessika Ponchet (M)</nombre>
+    <deporte>Tenis</deporte>
+    <competicion>WTA. Angers</competicion>
+    <fecha>30 de noviembre</fecha>
+    <hora>17:00</hora>
+    <url>https://livetv.sx/es/eventinfo/727051078__/</url>
+    <datetime_iso>2026-11-30T17:00:00</datetime_iso>
+    <streams total="0" />
+  </evento>
+  <evento id="50">
+    <nombre>Al Wehda La Meca – Al-Najma</nombre>
+    <deporte>Fútbol</deporte>
+    <competicion>Arabia Saudita. Division 1</competicion>
+    <fecha>30 de noviembre</fecha>
+    <hora>17:15</hora>
+    <url>https://livetv.sx/es/eventinfo/729723268__/</url>
+    <datetime_iso>2026-11-30T17:15:00</datetime_iso>
+    <streams total="0" />
+  </evento>
+  <evento id="51">
+    <nombre>Chile Sub-17 –  Marruecos Sub-17</nombre>
+    <deporte>Fútbol</deporte>
+    <competicion>Copa Mundial Sub-17</competicion>
+    <fecha>30 de noviembre</fecha>
     <hora>17:30</hora>
-    <url>https://livetv.sx/es/eventinfo/676779010__/</url>
-    <datetime_iso>2026-11-29T17:30:00</datetime_iso>
+    <url>https://livetv.sx/es/eventinfo/723041580__/</url>
+    <datetime_iso>2026-11-30T17:30:00</datetime_iso>
     <streams total="0" />
   </evento>
-  <evento id="295">
-    <nombre>PEC Zwolle – AZ</nombre>
+  <evento id="52">
+    <nombre>España Sub-17 –  Uzbekistan Sub-17</nombre>
     <deporte>Fútbol</deporte>
-    <competicion>Países Bajos. Eredivisie</competicion>
-    <fecha>29 de noviembre</fecha>
-    <hora>17:45</hora>
-    <url>https://livetv.sx/es/eventinfo/676817417__/</url>
-    <datetime_iso>2026-11-29T17:45:00</datetime_iso>
+    <competicion>Copa Mundial Sub-17</competicion>
+    <fecha>30 de noviembre</fecha>
+    <hora>17:30</hora>
+    <url>https://livetv.sx/es/eventinfo/723041581__/</url>
+    <datetime_iso>2026-11-30T17:30:00</datetime_iso>
     <streams total="0" />
   </evento>
-  <evento id="296">
-    <nombre>Roda JC – De Graafschap</nombre>
-    <deporte>Fútbol</deporte>
-    <competicion>Países Bajos. Eerste Divisie</competicion>
-    <fecha>29 de noviembre</fecha>
-    <hora>17:45</hora>
-    <url>https://livetv.sx/es/eventinfo/721424319__/</url>
-    <datetime_iso>2026-11-29T17:45:00</datetime_iso>
+  <evento id="53">
+    <nombre>Tambov – SKA-VMF</nombre>
+    <deporte>Hockey</deporte>
+    <competicion>Rusia. VHL</competicion>
+    <fecha>30 de noviembre</fecha>
+    <hora>17:30</hora>
+    <url>https://livetv.sx/es/eventinfo/680738855__/</url>
+    <datetime_iso>2026-11-30T17:30:00</datetime_iso>
     <streams total="0" />
   </evento>
-  <evento id="297">
-    <nombre>Conegliano (M) –  Consolini Volley (M)</nombre>
-    <deporte>Voleibol</deporte>
-    <competicion>Italia. Mujeres. Serie A</competicion>
-    <fecha>29 de noviembre</fecha>
-    <hora>17:55</hora>
-    <url>https://livetv.sx/es/eventinfo/723250448__/</url>
-    <datetime_iso>2026-11-29T17:55:00</datetime_iso>
+  <evento id="54">
+    <nombre>Fenerbahce 2 (W) – Burhaniye (W)</nombre>
+    <deporte>Baloncesto</deporte>
+    <competicion>Turquía. Mujeres. TKBL</competicion>
+    <fecha>30 de noviembre</fecha>
+    <hora>17:30</hora>
+    <url>https://livetv.sx/es/eventinfo/710899058_fenerbahce_2_w_burhaniye_w/</url>
+    <datetime_iso>2026-11-30T17:30:00</datetime_iso>
     <streams total="0" />
   </evento>
-  <evento id="298">
-    <nombre>Zeleznicar Pancevo – OFK Belgrado</nombre>
-    <deporte>Fútbol</deporte>
-    <competicion>Serbia. Superliga</competicion>
-    <fecha>29 de noviembre</fecha>
-    <hora>18:00</hora>
-    <url>https://livetv.sx/es/eventinfo/673069582__/</url>
-    <datetime_iso>2026-11-29T18:00:00</datetime_iso>
-    <streams total="0" />
-  </evento>
-  <evento id="299">
-    <nombre>Sfaxien – Black Bulls</nombre>
-    <deporte>Fútbol</deporte>
-    <competicion>Copa Confederaciones CAF</competicion>
-    <fecha>29 de noviembre</fecha>
-    <hora>18:00</hora>
-    <url>https://livetv.sx/es/eventinfo/672891460__/</url>
-    <datetime_iso>2026-11-29T18:00:00</datetime_iso>
-    <streams total="0" />
-  </evento>
-  <evento id="300">
-    <nombre>Al-Ahly El Cairo – 1º de Agosto</nombre>
-    <deporte>Fútbol</deporte>
-    <competicion>Copa Confederaciones CAF</competicion>
-    <fecha>29 de noviembre</fecha>
-    <hora>18:00</hora>
-    <url>https://livetv.sx/es/eventinfo/672891464__/</url>
-    <datetime_iso>2026-11-29T18:00:00</datetime_iso>
-    <streams total="0" />
-  </evento>
-  <evento id="301">
-    <nombre>Fenerbahce – BB Erzurumspor</nombre>
+  <evento id="55">
+    <nombre>Goztepe – Trabzonspor</nombre>
     <deporte>Fútbol</deporte>
     <competicion>Turquía. Superliga</competicion>
-    <fecha>29 de noviembre</fecha>
+    <fecha>30 de noviembre</fecha>
     <hora>18:00</hora>
-    <url>https://livetv.sx/es/eventinfo/676859978__/</url>
-    <datetime_iso>2026-11-29T18:00:00</datetime_iso>
+    <url>https://livetv.sx/es/eventinfo/680818259__/</url>
+    <datetime_iso>2026-11-30T18:00:00</datetime_iso>
     <streams total="0" />
   </evento>
-  <evento id="302">
-    <nombre>Start – Sarpsborg 08</nombre>
+  <evento id="56">
+    <nombre>Al Tadamun Buri – Bahrain SC</nombre>
     <deporte>Fútbol</deporte>
-    <competicion>Noruega. Eliteserien</competicion>
-    <fecha>29 de noviembre</fecha>
+    <competicion>Bahréin. 2 Division</competicion>
+    <fecha>30 de noviembre</fecha>
     <hora>18:00</hora>
-    <url>https://livetv.sx/es/eventinfo/676859218__/</url>
-    <datetime_iso>2026-11-29T18:00:00</datetime_iso>
+    <url>https://livetv.sx/es/eventinfo/728117876__/</url>
+    <datetime_iso>2026-11-30T18:00:00</datetime_iso>
     <streams total="0" />
   </evento>
-  <evento id="303">
-    <nombre>Sandefjord – Tromsoe</nombre>
-    <deporte>Fútbol</deporte>
-    <competicion>Noruega. Eliteserien</competicion>
-    <fecha>29 de noviembre</fecha>
-    <hora>18:00</hora>
-    <url>https://livetv.sx/es/eventinfo/676859219__/</url>
-    <datetime_iso>2026-11-29T18:00:00</datetime_iso>
-    <streams total="0" />
-  </evento>
-  <evento id="304">
-    <nombre>Brann – Kristiansund</nombre>
-    <deporte>Fútbol</deporte>
-    <competicion>Noruega. Eliteserien</competicion>
-    <fecha>29 de noviembre</fecha>
-    <hora>18:00</hora>
-    <url>https://livetv.sx/es/eventinfo/676859220__/</url>
-    <datetime_iso>2026-11-29T18:00:00</datetime_iso>
-    <streams total="0" />
-  </evento>
-  <evento id="305">
-    <nombre>Perú (M) –  República Dominicana (M)</nombre>
-    <deporte>Fútbol</deporte>
-    <competicion>Mujeres. Partido amistoso. Selecciones</competicion>
-    <fecha>29 de noviembre</fecha>
-    <hora>18:00</hora>
-    <url>https://livetv.sx/es/eventinfo/677533282__/</url>
-    <datetime_iso>2026-11-29T18:00:00</datetime_iso>
-    <streams total="0" />
-  </evento>
-  <evento id="306">
-    <nombre>Karpaty – Polissya</nombre>
+  <evento id="57">
+    <nombre>Shajtar Donetsk – Bukovyna</nombre>
     <deporte>Fútbol</deporte>
     <competicion>Ucrania. Liga Premier</competicion>
-    <fecha>29 de noviembre</fecha>
+    <fecha>30 de noviembre</fecha>
     <hora>18:00</hora>
-    <url>https://livetv.sx/es/eventinfo/676860022__/</url>
-    <datetime_iso>2026-11-29T18:00:00</datetime_iso>
+    <url>https://livetv.sx/es/eventinfo/680818305__/</url>
+    <datetime_iso>2026-11-30T18:00:00</datetime_iso>
     <streams total="0" />
   </evento>
-  <evento id="307">
-    <nombre>Keciorengucu – Kayserispor</nombre>
-    <deporte>Fútbol</deporte>
-    <competicion>Turquía. 1 Lig</competicion>
-    <fecha>29 de noviembre</fecha>
+  <evento id="58">
+    <nombre>AKM-Junior – Kuznezkie Medvedi</nombre>
+    <deporte>Hockey</deporte>
+    <competicion>Rusia. MHL</competicion>
+    <fecha>30 de noviembre</fecha>
     <hora>18:00</hora>
-    <url>https://livetv.sx/es/eventinfo/677030534__/</url>
-    <datetime_iso>2026-11-29T18:00:00</datetime_iso>
+    <url>https://livetv.sx/es/eventinfo/680817923__/</url>
+    <datetime_iso>2026-11-30T18:00:00</datetime_iso>
     <streams total="0" />
   </evento>
-  <evento id="308">
-    <nombre>Ordino – Santa Coloma</nombre>
-    <deporte>Fútbol</deporte>
-    <competicion>Andorra. Primera División</competicion>
-    <fecha>29 de noviembre</fecha>
+  <evento id="59">
+    <nombre>Krylia Sovetov – Spartak MAH</nombre>
+    <deporte>Hockey</deporte>
+    <competicion>Rusia. MHL</competicion>
+    <fecha>30 de noviembre</fecha>
     <hora>18:00</hora>
-    <url>https://livetv.sx/es/eventinfo/676857744__/</url>
-    <datetime_iso>2026-11-29T18:00:00</datetime_iso>
+    <url>https://livetv.sx/es/eventinfo/680817924__/</url>
+    <datetime_iso>2026-11-30T18:00:00</datetime_iso>
     <streams total="0" />
   </evento>
-  <evento id="309">
-    <nombre>Sekhukhune United – Siwelele</nombre>
-    <deporte>Fútbol</deporte>
-    <competicion>Sudáfrica. PSL</competicion>
-    <fecha>29 de noviembre</fecha>
+  <evento id="60">
+    <nombre>Dizel – Dinamo St Pburg</nombre>
+    <deporte>Hockey</deporte>
+    <competicion>Rusia. VHL</competicion>
+    <fecha>30 de noviembre</fecha>
     <hora>18:00</hora>
-    <url>https://livetv.sx/es/eventinfo/676860613__/</url>
-    <datetime_iso>2026-11-29T18:00:00</datetime_iso>
+    <url>https://livetv.sx/es/eventinfo/680817848__/</url>
+    <datetime_iso>2026-11-30T18:00:00</datetime_iso>
     <streams total="0" />
   </evento>
-  <evento id="310">
-    <nombre>RB Salzburgo – LASK</nombre>
-    <deporte>Fútbol</deporte>
-    <competicion>Austria. Bundesliga</competicion>
-    <fecha>29 de noviembre</fecha>
+  <evento id="61">
+    <nombre>Turk Telekom 2 – Estambul BB</nombre>
+    <deporte>Baloncesto</deporte>
+    <competicion>Turquía. TB2L</competicion>
+    <fecha>30 de noviembre</fecha>
     <hora>18:00</hora>
-    <url>https://livetv.sx/es/eventinfo/676857570__/</url>
-    <datetime_iso>2026-11-29T18:00:00</datetime_iso>
+    <url>https://livetv.sx/es/eventinfo/710899061_turk_telekom_2_istanbul_bb/</url>
+    <datetime_iso>2026-11-30T18:00:00</datetime_iso>
     <streams total="0" />
   </evento>
-  <evento id="311">
-    <nombre>Puszcza – Stal Mielec</nombre>
+  <evento id="62">
+    <nombre>Miedz Legnica – Polonia Bytom</nombre>
     <deporte>Fútbol</deporte>
     <competicion>Polonia. I Liga</competicion>
-    <fecha>29 de noviembre</fecha>
-    <hora>18:00</hora>
-    <url>https://livetv.sx/es/eventinfo/676859390__/</url>
-    <datetime_iso>2026-11-29T18:00:00</datetime_iso>
-    <streams total="0" />
-  </evento>
-  <evento id="312">
-    <nombre>Panathlitikos (W) – Proteas Voulas (W)</nombre>
-    <deporte>Baloncesto</deporte>
-    <competicion>Grecia. Mujeres. A1 Ethniki</competicion>
-    <fecha>29 de noviembre</fecha>
-    <hora>18:00</hora>
-    <url>https://livetv.sx/es/eventinfo/707000067_panathlitikos_w_proteas_voulas_w/</url>
-    <datetime_iso>2026-11-29T18:00:00</datetime_iso>
-    <streams total="0" />
-  </evento>
-  <evento id="313">
-    <nombre>TFT Skopie – Millenium Strumica</nombre>
-    <deporte>Baloncesto</deporte>
-    <competicion>Macedonia del Norte. Superliga</competicion>
-    <fecha>29 de noviembre</fecha>
-    <hora>18:00</hora>
-    <url>https://livetv.sx/es/eventinfo/676859661__/</url>
-    <datetime_iso>2026-11-29T18:00:00</datetime_iso>
-    <streams total="0" />
-  </evento>
-  <evento id="314">
-    <nombre>Kozuv – Pelister</nombre>
-    <deporte>Baloncesto</deporte>
-    <competicion>Macedonia del Norte. Superliga</competicion>
-    <fecha>29 de noviembre</fecha>
-    <hora>18:00</hora>
-    <url>https://livetv.sx/es/eventinfo/676859662__/</url>
-    <datetime_iso>2026-11-29T18:00:00</datetime_iso>
-    <streams total="0" />
-  </evento>
-  <evento id="315">
-    <nombre>Stip – Rabotnicki</nombre>
-    <deporte>Baloncesto</deporte>
-    <competicion>Macedonia del Norte. Superliga</competicion>
-    <fecha>29 de noviembre</fecha>
-    <hora>18:00</hora>
-    <url>https://livetv.sx/es/eventinfo/676859663__/</url>
-    <datetime_iso>2026-11-29T18:00:00</datetime_iso>
-    <streams total="0" />
-  </evento>
-  <evento id="316">
-    <nombre>Kumanovo – Skopje 2023</nombre>
-    <deporte>Baloncesto</deporte>
-    <competicion>Macedonia del Norte. Superliga</competicion>
-    <fecha>29 de noviembre</fecha>
-    <hora>18:00</hora>
-    <url>https://livetv.sx/es/eventinfo/676859664__/</url>
-    <datetime_iso>2026-11-29T18:00:00</datetime_iso>
-    <streams total="0" />
-  </evento>
-  <evento id="317">
-    <nombre>Tikvesh – MZT Skopie</nombre>
-    <deporte>Baloncesto</deporte>
-    <competicion>Macedonia del Norte. Superliga</competicion>
-    <fecha>29 de noviembre</fecha>
-    <hora>18:00</hora>
-    <url>https://livetv.sx/es/eventinfo/676859665__/</url>
-    <datetime_iso>2026-11-29T18:00:00</datetime_iso>
-    <streams total="0" />
-  </evento>
-  <evento id="318">
-    <nombre>Studio Zagreb (W) – Ragusa Dubrovnik (W)</nombre>
-    <deporte>Baloncesto</deporte>
-    <competicion>Croacia. Mujeres. Premijer Liga</competicion>
-    <fecha>29 de noviembre</fecha>
-    <hora>18:00</hora>
-    <url>https://livetv.sx/es/eventinfo/718446873_studio_zagreb_w_ragusa_dubrovnik_w/</url>
-    <datetime_iso>2026-11-29T18:00:00</datetime_iso>
-    <streams total="0" />
-  </evento>
-  <evento id="319">
-    <nombre>Slovanka (M) –  Basket Ostrava (M)</nombre>
-    <deporte>Baloncesto</deporte>
-    <competicion>República Checa. Mujeres. ZBL</competicion>
-    <fecha>29 de noviembre</fecha>
-    <hora>18:00</hora>
-    <url>https://livetv.sx/es/eventinfo/676860337__/</url>
-    <datetime_iso>2026-11-29T18:00:00</datetime_iso>
-    <streams total="0" />
-  </evento>
-  <evento id="320">
-    <nombre>SBS Ostrava (M) –  DSK Brandys (M)</nombre>
-    <deporte>Baloncesto</deporte>
-    <competicion>República Checa. Mujeres. ZBL</competicion>
-    <fecha>29 de noviembre</fecha>
-    <hora>18:00</hora>
-    <url>https://livetv.sx/es/eventinfo/676860338__/</url>
-    <datetime_iso>2026-11-29T18:00:00</datetime_iso>
-    <streams total="0" />
-  </evento>
-  <evento id="321">
-    <nombre>Arabia Saudita – Corea del Sur</nombre>
-    <deporte>Baloncesto</deporte>
-    <competicion>Clasificación para la Copa Mundial. Asia</competicion>
-    <fecha>29 de noviembre</fecha>
-    <hora>18:00</hora>
-    <url>https://livetv.sx/es/eventinfo/676859343__/</url>
-    <datetime_iso>2026-11-29T18:00:00</datetime_iso>
-    <streams total="0" />
-  </evento>
-  <evento id="322">
-    <nombre>Turquía – Islandia</nombre>
-    <deporte>Baloncesto</deporte>
-    <competicion>Clasificación para la Copa Mundial. Europa</competicion>
-    <fecha>29 de noviembre</fecha>
-    <hora>18:00</hora>
-    <url>https://livetv.sx/es/eventinfo/676859363__/</url>
-    <datetime_iso>2026-11-29T18:00:00</datetime_iso>
-    <streams total="0" />
-  </evento>
-  <evento id="323">
-    <nombre>Rumania – Dinamarca</nombre>
-    <deporte>Baloncesto</deporte>
-    <competicion>EuroBasket. Calificación</competicion>
-    <fecha>29 de noviembre</fecha>
-    <hora>18:00</hora>
-    <url>https://livetv.sx/es/eventinfo/722289898__/</url>
-    <datetime_iso>2026-11-29T18:00:00</datetime_iso>
-    <streams total="0" />
-  </evento>
-  <evento id="324">
-    <nombre>Oxigen Bucuresti (W) – Cluj (W)</nombre>
-    <deporte>Baloncesto</deporte>
-    <competicion>Rumania. Mujeres. Divizia A1</competicion>
-    <fecha>29 de noviembre</fecha>
-    <hora>18:00</hora>
-    <url>https://livetv.sx/es/eventinfo/718464490_oxigen_bucuresti_w_cluj_w/</url>
-    <datetime_iso>2026-11-29T18:00:00</datetime_iso>
-    <streams total="0" />
-  </evento>
-  <evento id="325">
-    <nombre>Melilla – Rio Duero Soria</nombre>
-    <deporte>Voleibol</deporte>
-    <competicion>España. Superliga</competicion>
-    <fecha>29 de noviembre</fecha>
-    <hora>18:00</hora>
-    <url>https://livetv.sx/es/eventinfo/676858488__/</url>
-    <datetime_iso>2026-11-29T18:00:00</datetime_iso>
-    <streams total="0" />
-  </evento>
-  <evento id="326">
-    <nombre>Dueren – VCO Berlin</nombre>
-    <deporte>Voleibol</deporte>
-    <competicion>Alemania. Bundesliga</competicion>
-    <fecha>29 de noviembre</fecha>
-    <hora>18:00</hora>
-    <url>https://livetv.sx/es/eventinfo/676858090__/</url>
-    <datetime_iso>2026-11-29T18:00:00</datetime_iso>
-    <streams total="0" />
-  </evento>
-  <evento id="327">
-    <nombre>Trentino (M) –  Roma (M)</nombre>
-    <deporte>Voleibol</deporte>
-    <competicion>Italia. Mujeres. Serie A2</competicion>
-    <fecha>29 de noviembre</fecha>
-    <hora>18:00</hora>
-    <url>https://livetv.sx/es/eventinfo/727700736__/</url>
-    <datetime_iso>2026-11-29T18:00:00</datetime_iso>
-    <streams total="0" />
-  </evento>
-  <evento id="328">
-    <nombre>AltaFratte Padua (M) –  Mesina (M)</nombre>
-    <deporte>Voleibol</deporte>
-    <competicion>Italia. Mujeres. Serie A2</competicion>
-    <fecha>29 de noviembre</fecha>
-    <hora>18:00</hora>
-    <url>https://livetv.sx/es/eventinfo/727700737__/</url>
-    <datetime_iso>2026-11-29T18:00:00</datetime_iso>
-    <streams total="0" />
-  </evento>
-  <evento id="329">
-    <nombre>Bisonte Florencia (M) –  Helvia Rechina (M)</nombre>
-    <deporte>Voleibol</deporte>
-    <competicion>Italia. Mujeres. Serie A</competicion>
-    <fecha>29 de noviembre</fecha>
-    <hora>18:00</hora>
-    <url>https://livetv.sx/es/eventinfo/723250449__/</url>
-    <datetime_iso>2026-11-29T18:00:00</datetime_iso>
-    <streams total="0" />
-  </evento>
-  <evento id="330">
-    <nombre>Brescia (M) –  UYBA (M)</nombre>
-    <deporte>Voleibol</deporte>
-    <competicion>Italia. Mujeres. Serie A</competicion>
-    <fecha>29 de noviembre</fecha>
-    <hora>18:00</hora>
-    <url>https://livetv.sx/es/eventinfo/723250450__/</url>
-    <datetime_iso>2026-11-29T18:00:00</datetime_iso>
-    <streams total="0" />
-  </evento>
-  <evento id="331">
-    <nombre>Novara (M) –  Vallefoglia (M)</nombre>
-    <deporte>Voleibol</deporte>
-    <competicion>Italia. Mujeres. Serie A</competicion>
-    <fecha>29 de noviembre</fecha>
-    <hora>18:00</hora>
-    <url>https://livetv.sx/es/eventinfo/723250455__/</url>
-    <datetime_iso>2026-11-29T18:00:00</datetime_iso>
-    <streams total="0" />
-  </evento>
-  <evento id="332">
-    <nombre>Besiktas (M) –  Nilufer Belediyespor (M)</nombre>
-    <deporte>Voleibol</deporte>
-    <competicion>Turquía. Mujeres. Sultanlar Ligi</competicion>
-    <fecha>29 de noviembre</fecha>
-    <hora>18:00</hora>
-    <url>https://livetv.sx/es/eventinfo/676859949__/</url>
-    <datetime_iso>2026-11-29T18:00:00</datetime_iso>
-    <streams total="0" />
-  </evento>
-  <evento id="333">
-    <nombre>Gran Premio de Qatar</nombre>
-    <deporte>Automovilismo</deporte>
-    <competicion>Fórmula 1</competicion>
-    <fecha>29 de noviembre</fecha>
-    <hora>18:00</hora>
-    <url>https://livetv.sx/es/eventinfo/706429655_qatar_grand_prix/</url>
-    <datetime_iso>2026-11-29T18:00:00</datetime_iso>
-    <streams total="0" />
-  </evento>
-  <evento id="334">
-    <nombre>Toulouse – Rennes</nombre>
-    <deporte>Fútbol</deporte>
-    <competicion>Francia. Ligue 1</competicion>
-    <fecha>29 de noviembre</fecha>
+    <fecha>30 de noviembre</fecha>
     <hora>18:15</hora>
-    <url>https://livetv.sx/es/eventinfo/676895669__/</url>
-    <datetime_iso>2026-11-29T18:15:00</datetime_iso>
+    <url>https://livetv.sx/es/eventinfo/680860442__/</url>
+    <datetime_iso>2026-11-30T18:15:00</datetime_iso>
     <streams total="0" />
   </evento>
-  <evento id="335">
-    <nombre>Sampdoria – Cremonese</nombre>
-    <deporte>Fútbol</deporte>
-    <competicion>Italia. Serie B</competicion>
-    <fecha>29 de noviembre</fecha>
-    <hora>18:15</hora>
-    <url>https://livetv.sx/es/eventinfo/676894082__/</url>
-    <datetime_iso>2026-11-29T18:15:00</datetime_iso>
-    <streams total="0" />
-  </evento>
-  <evento id="336">
-    <nombre>Arsenal – Manchester City</nombre>
-    <deporte>Fútbol</deporte>
-    <competicion>Inglaterra. Premier League</competicion>
-    <fecha>29 de noviembre</fecha>
-    <hora>18:30</hora>
-    <url>https://livetv.sx/es/eventinfo/676935288__/</url>
-    <datetime_iso>2026-11-29T18:30:00</datetime_iso>
-    <streams total="0" />
-  </evento>
-  <evento id="337">
-    <nombre>Hoffenheim – Augsburgo</nombre>
-    <deporte>Fútbol</deporte>
-    <competicion>Alemania. Bundesliga</competicion>
-    <fecha>29 de noviembre</fecha>
-    <hora>18:30</hora>
-    <url>https://livetv.sx/es/eventinfo/676935686__/</url>
-    <datetime_iso>2026-11-29T18:30:00</datetime_iso>
-    <streams total="0" />
-  </evento>
-  <evento id="338">
-    <nombre>Vis Pesaro – Sambenedettese</nombre>
-    <deporte>Fútbol</deporte>
-    <competicion>Italia. Serie C. Grupo B</competicion>
-    <fecha>29 de noviembre</fecha>
-    <hora>18:30</hora>
-    <url>https://livetv.sx/es/eventinfo/676936205__/</url>
-    <datetime_iso>2026-11-29T18:30:00</datetime_iso>
-    <streams total="0" />
-  </evento>
-  <evento id="339">
-    <nombre>Atalanta Sub-23 – Forli</nombre>
-    <deporte>Fútbol</deporte>
-    <competicion>Italia. Serie C. Grupo B</competicion>
-    <fecha>29 de noviembre</fecha>
-    <hora>18:30</hora>
-    <url>https://livetv.sx/es/eventinfo/676936206__/</url>
-    <datetime_iso>2026-11-29T18:30:00</datetime_iso>
-    <streams total="0" />
-  </evento>
-  <evento id="340">
-    <nombre>Crotona – Picerno</nombre>
-    <deporte>Fútbol</deporte>
-    <competicion>Italia. Serie C. Grupo C</competicion>
-    <fecha>29 de noviembre</fecha>
-    <hora>18:30</hora>
-    <url>https://livetv.sx/es/eventinfo/676936233__/</url>
-    <datetime_iso>2026-11-29T18:30:00</datetime_iso>
-    <streams total="0" />
-  </evento>
-  <evento id="341">
-    <nombre>Bari – Savoia</nombre>
-    <deporte>Fútbol</deporte>
-    <competicion>Italia. Serie C. Grupo C</competicion>
-    <fecha>29 de noviembre</fecha>
-    <hora>18:30</hora>
-    <url>https://livetv.sx/es/eventinfo/676936234__/</url>
-    <datetime_iso>2026-11-29T18:30:00</datetime_iso>
-    <streams total="0" />
-  </evento>
-  <evento id="342">
-    <nombre>Legia de Varsovia – Wieczysta</nombre>
-    <deporte>Fútbol</deporte>
-    <competicion>Polonia. Ekstraklasa</competicion>
-    <fecha>29 de noviembre</fecha>
-    <hora>18:30</hora>
-    <url>https://livetv.sx/es/eventinfo/676937056__/</url>
-    <datetime_iso>2026-11-29T18:30:00</datetime_iso>
-    <streams total="0" />
-  </evento>
-  <evento id="343">
-    <nombre>Borac Bania Luka – Sarajevo</nombre>
-    <deporte>Fútbol</deporte>
-    <competicion>Bosnia y Herzegovina. Premijer liga</competicion>
-    <fecha>29 de noviembre</fecha>
-    <hora>18:30</hora>
-    <url>https://livetv.sx/es/eventinfo/672890483__/</url>
-    <datetime_iso>2026-11-29T18:30:00</datetime_iso>
-    <streams total="0" />
-  </evento>
-  <evento id="344">
-    <nombre>Duhok – Diala</nombre>
-    <deporte>Fútbol</deporte>
-    <competicion>Irak. Stars League</competicion>
-    <fecha>29 de noviembre</fecha>
-    <hora>18:30</hora>
-    <url>https://livetv.sx/es/eventinfo/691895458__/</url>
-    <datetime_iso>2026-11-29T18:30:00</datetime_iso>
-    <streams total="0" />
-  </evento>
-  <evento id="345">
-    <nombre>Naft Maysan – Al-Shorta</nombre>
-    <deporte>Fútbol</deporte>
-    <competicion>Irak. Stars League</competicion>
-    <fecha>29 de noviembre</fecha>
-    <hora>18:30</hora>
-    <url>https://livetv.sx/es/eventinfo/691895463__/</url>
-    <datetime_iso>2026-11-29T18:30:00</datetime_iso>
-    <streams total="0" />
-  </evento>
-  <evento id="346">
-    <nombre>Koper – Celje</nombre>
-    <deporte>Fútbol</deporte>
-    <competicion>Eslovenia. PrvaLiga</competicion>
-    <fecha>29 de noviembre</fecha>
-    <hora>18:30</hora>
-    <url>https://livetv.sx/es/eventinfo/676937403__/</url>
-    <datetime_iso>2026-11-29T18:30:00</datetime_iso>
-    <streams total="0" />
-  </evento>
-  <evento id="347">
-    <nombre>Renate – Folgore Caratese</nombre>
-    <deporte>Fútbol</deporte>
-    <competicion>Italia. Serie C. Grupo A</competicion>
-    <fecha>29 de noviembre</fecha>
-    <hora>18:30</hora>
-    <url>https://livetv.sx/es/eventinfo/676936181__/</url>
-    <datetime_iso>2026-11-29T18:30:00</datetime_iso>
-    <streams total="0" />
-  </evento>
-  <evento id="348">
-    <nombre>AlbinoLeffe – Treviso</nombre>
-    <deporte>Fútbol</deporte>
-    <competicion>Italia. Serie C. Grupo A</competicion>
-    <fecha>29 de noviembre</fecha>
-    <hora>18:30</hora>
-    <url>https://livetv.sx/es/eventinfo/676936182__/</url>
-    <datetime_iso>2026-11-29T18:30:00</datetime_iso>
-    <streams total="0" />
-  </evento>
-  <evento id="349">
-    <nombre>Ucrania – Montenegro</nombre>
-    <deporte>Baloncesto</deporte>
-    <competicion>Clasificación para la Copa Mundial. Europa</competicion>
-    <fecha>29 de noviembre</fecha>
-    <hora>18:30</hora>
-    <url>https://livetv.sx/es/eventinfo/676936968__/</url>
-    <datetime_iso>2026-11-29T18:30:00</datetime_iso>
-    <streams total="0" />
-  </evento>
-  <evento id="350">
-    <nombre>Virtus Fano – Brescia</nombre>
-    <deporte>Voleibol</deporte>
-    <competicion>Italia. Serie A2</competicion>
-    <fecha>29 de noviembre</fecha>
-    <hora>18:30</hora>
-    <url>https://livetv.sx/es/eventinfo/676936158__/</url>
-    <datetime_iso>2026-11-29T18:30:00</datetime_iso>
-    <streams total="0" />
-  </evento>
-  <evento id="351">
-    <nombre>Lokomotiv M – Dynamo Makhachkala</nombre>
+  <evento id="63">
+    <nombre>Fakel – Spartak M</nombre>
     <deporte>Fútbol</deporte>
     <competicion>Rusia. Premier Liga</competicion>
-    <fecha>29 de noviembre</fecha>
-    <hora>18:45</hora>
-    <url>https://livetv.sx/es/eventinfo/676982678__/</url>
-    <datetime_iso>2026-11-29T18:45:00</datetime_iso>
+    <fecha>30 de noviembre</fecha>
+    <hora>18:30</hora>
+    <url>https://livetv.sx/es/eventinfo/680908165__/</url>
+    <datetime_iso>2026-11-30T18:30:00</datetime_iso>
     <streams total="0" />
   </evento>
-  <evento id="352">
-    <nombre>República Checa – Bélgica</nombre>
+  <evento id="64">
+    <nombre>Dinamarca (M) Sub-17 –   Bielorrusia (M) Sub-17</nombre>
+    <deporte>Fútbol</deporte>
+    <competicion>Mujeres. Campeonato de Europa Sub-17</competicion>
+    <fecha>30 de noviembre</fecha>
+    <hora>18:30</hora>
+    <url>https://livetv.sx/es/eventinfo/680905150__/</url>
+    <datetime_iso>2026-11-30T18:30:00</datetime_iso>
+    <streams total="0" />
+  </evento>
+  <evento id="65">
+    <nombre>Sochi – Admiral</nombre>
+    <deporte>Hockey</deporte>
+    <competicion>No especificado</competicion>
+    <fecha>30 de noviembre</fecha>
+    <hora>18:30</hora>
+    <url>https://livetv.sx/es/eventinfo/680905694__/</url>
+    <datetime_iso>2026-11-30T18:30:00</datetime_iso>
+    <streams total="0" />
+  </evento>
+  <evento id="66">
+    <nombre>Dynamo Msk – Torpedo NN</nombre>
+    <deporte>Hockey</deporte>
+    <competicion>No especificado</competicion>
+    <fecha>30 de noviembre</fecha>
+    <hora>18:30</hora>
+    <url>https://livetv.sx/es/eventinfo/680905695__/</url>
+    <datetime_iso>2026-11-30T18:30:00</datetime_iso>
+    <streams total="0" />
+  </evento>
+  <evento id="67">
+    <nombre>CSKA – Shanghai Dragons</nombre>
+    <deporte>Hockey</deporte>
+    <competicion>No especificado</competicion>
+    <fecha>30 de noviembre</fecha>
+    <hora>18:30</hora>
+    <url>https://livetv.sx/es/eventinfo/680905696__/</url>
+    <datetime_iso>2026-11-30T18:30:00</datetime_iso>
+    <streams total="0" />
+  </evento>
+  <evento id="68">
+    <nombre>Finlandia – Estonia</nombre>
     <deporte>Baloncesto</deporte>
-    <competicion>EuroBasket. Calificación</competicion>
-    <fecha>29 de noviembre</fecha>
-    <hora>18:45</hora>
-    <url>https://livetv.sx/es/eventinfo/726073788__/</url>
-    <datetime_iso>2026-11-29T18:45:00</datetime_iso>
+    <competicion>Clasificación para la Copa Mundial. Europa</competicion>
+    <fecha>30 de noviembre</fecha>
+    <hora>18:30</hora>
+    <url>https://livetv.sx/es/eventinfo/680907825__/</url>
+    <datetime_iso>2026-11-30T18:30:00</datetime_iso>
     <streams total="0" />
   </evento>
-  <evento id="353">
-    <nombre>Aris – Olympiakos</nombre>
-    <deporte>Fútbol</deporte>
-    <competicion>Grecia. Super League</competicion>
-    <fecha>29 de noviembre</fecha>
-    <hora>19:00</hora>
-    <url>https://livetv.sx/es/eventinfo/677026685__/</url>
-    <datetime_iso>2026-11-29T19:00:00</datetime_iso>
+  <evento id="69">
+    <nombre>Zhibek  Kulambayeva (M) –  Colmegna Martina (M)</nombre>
+    <deporte>Tenis</deporte>
+    <competicion>WTA. Quito</competicion>
+    <fecha>30 de noviembre</fecha>
+    <hora>18:30</hora>
+    <url>https://livetv.sx/es/eventinfo/731679583__/</url>
+    <datetime_iso>2026-11-30T18:30:00</datetime_iso>
     <streams total="0" />
   </evento>
-  <evento id="354">
-    <nombre>Spartak Trnava – Trencin</nombre>
-    <deporte>Fútbol</deporte>
-    <competicion>Eslovaquia. 1. liga</competicion>
-    <fecha>29 de noviembre</fecha>
-    <hora>19:00</hora>
-    <url>https://livetv.sx/es/eventinfo/677030278__/</url>
-    <datetime_iso>2026-11-29T19:00:00</datetime_iso>
+  <evento id="70">
+    <nombre>Lea Ma (M) –  Polona Hercog (M)</nombre>
+    <deporte>Tenis</deporte>
+    <competicion>WTA. Quito</competicion>
+    <fecha>30 de noviembre</fecha>
+    <hora>18:30</hora>
+    <url>https://livetv.sx/es/eventinfo/731679584__/</url>
+    <datetime_iso>2026-11-30T18:30:00</datetime_iso>
     <streams total="0" />
   </evento>
-  <evento id="355">
-    <nombre>Zlin – Sparta Praga</nombre>
-    <deporte>Fútbol</deporte>
-    <competicion>República Checa. 1. liga</competicion>
-    <fecha>29 de noviembre</fecha>
-    <hora>19:00</hora>
-    <url>https://livetv.sx/es/eventinfo/677031062__/</url>
-    <datetime_iso>2026-11-29T19:00:00</datetime_iso>
+  <evento id="71">
+    <nombre>Resovia Rzeszow – Katowice</nombre>
+    <deporte>Voleibol</deporte>
+    <competicion>Polonia. PlusLiga</competicion>
+    <fecha>30 de noviembre</fecha>
+    <hora>18:30</hora>
+    <url>https://livetv.sx/es/eventinfo/673069284__/</url>
+    <datetime_iso>2026-11-30T18:30:00</datetime_iso>
     <streams total="0" />
   </evento>
-  <evento id="356">
-    <nombre>Silkeborg – AGF</nombre>
-    <deporte>Fútbol</deporte>
-    <competicion>Dinamarca. Superliga</competicion>
-    <fecha>29 de noviembre</fecha>
-    <hora>19:00</hora>
-    <url>https://livetv.sx/es/eventinfo/677026723__/</url>
-    <datetime_iso>2026-11-29T19:00:00</datetime_iso>
-    <streams total="0" />
-  </evento>
-  <evento id="357">
-    <nombre>Hajduk – Rudes</nombre>
-    <deporte>Fútbol</deporte>
-    <competicion>Croacia. HNL</competicion>
-    <fecha>29 de noviembre</fecha>
-    <hora>19:00</hora>
-    <url>https://livetv.sx/es/eventinfo/677030834__/</url>
-    <datetime_iso>2026-11-29T19:00:00</datetime_iso>
-    <streams total="0" />
-  </evento>
-  <evento id="358">
-    <nombre>Pafos – Aris de Limassol</nombre>
+  <evento id="72">
+    <nombre>Nea Salamina – Omonia</nombre>
     <deporte>Fútbol</deporte>
     <competicion>Chipre. 1 División</competicion>
-    <fecha>29 de noviembre</fecha>
+    <fecha>30 de noviembre</fecha>
     <hora>19:00</hora>
-    <url>https://livetv.sx/es/eventinfo/677027273__/</url>
-    <datetime_iso>2026-11-29T19:00:00</datetime_iso>
+    <url>https://livetv.sx/es/eventinfo/680984974__/</url>
+    <datetime_iso>2026-11-30T19:00:00</datetime_iso>
     <streams total="0" />
   </evento>
-  <evento id="359">
-    <nombre>Roma – Monza</nombre>
-    <deporte>Fútbol</deporte>
-    <competicion>Italia. Serie A</competicion>
-    <fecha>29 de noviembre</fecha>
-    <hora>19:00</hora>
-    <url>https://livetv.sx/es/eventinfo/677027029__/</url>
-    <datetime_iso>2026-11-29T19:00:00</datetime_iso>
-    <streams total="0" />
-  </evento>
-  <evento id="360">
-    <nombre>Kometa Brno – Rytiri Kladno</nombre>
-    <deporte>Hockey</deporte>
-    <competicion>República Checa. Extraliga</competicion>
-    <fecha>29 de noviembre</fecha>
-    <hora>19:00</hora>
-    <url>https://livetv.sx/es/eventinfo/676860423__/</url>
-    <datetime_iso>2026-11-29T19:00:00</datetime_iso>
-    <streams total="0" />
-  </evento>
-  <evento id="361">
-    <nombre>Brod na Savi (W) – KAZL Split (W)</nombre>
-    <deporte>Baloncesto</deporte>
-    <competicion>Croacia. Mujeres. Premijer Liga</competicion>
-    <fecha>29 de noviembre</fecha>
-    <hora>19:00</hora>
-    <url>https://livetv.sx/es/eventinfo/718446874_brod_na_savi_w_kazl_split_w/</url>
-    <datetime_iso>2026-11-29T19:00:00</datetime_iso>
-    <streams total="0" />
-  </evento>
-  <evento id="362">
-    <nombre>Austria – Chipre</nombre>
-    <deporte>Baloncesto</deporte>
-    <competicion>EuroBasket. Calificación</competicion>
-    <fecha>29 de noviembre</fecha>
-    <hora>19:00</hora>
-    <url>https://livetv.sx/es/eventinfo/725380916__/</url>
-    <datetime_iso>2026-11-29T19:00:00</datetime_iso>
-    <streams total="0" />
-  </evento>
-  <evento id="363">
-    <nombre>España – Grecia</nombre>
-    <deporte>Baloncesto</deporte>
-    <competicion>Clasificación para la Copa Mundial. Europa</competicion>
-    <fecha>29 de noviembre</fecha>
-    <hora>19:00</hora>
-    <url>https://livetv.sx/es/eventinfo/677029699__/</url>
-    <datetime_iso>2026-11-29T19:00:00</datetime_iso>
-    <streams total="0" />
-  </evento>
-  <evento id="364">
-    <nombre>Bosnia y Herzegovina – Lituania</nombre>
-    <deporte>Baloncesto</deporte>
-    <competicion>Clasificación para la Copa Mundial. Europa</competicion>
-    <fecha>29 de noviembre</fecha>
-    <hora>19:00</hora>
-    <url>https://livetv.sx/es/eventinfo/677029705__/</url>
-    <datetime_iso>2026-11-29T19:00:00</datetime_iso>
-    <streams total="0" />
-  </evento>
-  <evento id="365">
-    <nombre>Pineto – Porto Robur Costa</nombre>
-    <deporte>Voleibol</deporte>
-    <competicion>Italia. Serie A2</competicion>
-    <fecha>29 de noviembre</fecha>
-    <hora>19:00</hora>
-    <url>https://livetv.sx/es/eventinfo/677027045__/</url>
-    <datetime_iso>2026-11-29T19:00:00</datetime_iso>
-    <streams total="0" />
-  </evento>
-  <evento id="366">
-    <nombre>Scuola Grottazzolina – Sviluppo Sud</nombre>
-    <deporte>Voleibol</deporte>
-    <competicion>Italia. Serie A2</competicion>
-    <fecha>29 de noviembre</fecha>
-    <hora>19:00</hora>
-    <url>https://livetv.sx/es/eventinfo/677027046__/</url>
-    <datetime_iso>2026-11-29T19:00:00</datetime_iso>
-    <streams total="0" />
-  </evento>
-  <evento id="367">
-    <nombre>Belluno – Lagonegro</nombre>
-    <deporte>Voleibol</deporte>
-    <competicion>Italia. Serie A2</competicion>
-    <fecha>29 de noviembre</fecha>
-    <hora>19:00</hora>
-    <url>https://livetv.sx/es/eventinfo/677027047__/</url>
-    <datetime_iso>2026-11-29T19:00:00</datetime_iso>
-    <streams total="0" />
-  </evento>
-  <evento id="368">
-    <nombre>Radomka Radom (M) –  UNI Opole (M)</nombre>
-    <deporte>Voleibol</deporte>
-    <competicion>Polonia. Mujeres. MP</competicion>
-    <fecha>29 de noviembre</fecha>
-    <hora>19:00</hora>
-    <url>https://livetv.sx/es/eventinfo/677029914__/</url>
-    <datetime_iso>2026-11-29T19:00:00</datetime_iso>
-    <streams total="0" />
-  </evento>
-  <evento id="369">
-    <nombre>Chieri (M) –  Zanetti (M)</nombre>
-    <deporte>Voleibol</deporte>
-    <competicion>Italia. Mujeres. Serie A</competicion>
-    <fecha>29 de noviembre</fecha>
-    <hora>19:00</hora>
-    <url>https://livetv.sx/es/eventinfo/723250468__/</url>
-    <datetime_iso>2026-11-29T19:00:00</datetime_iso>
-    <streams total="0" />
-  </evento>
-  <evento id="370">
-    <nombre>Celta – Villarreal</nombre>
-    <deporte>Fútbol</deporte>
-    <competicion>España. Primera División</competicion>
-    <fecha>29 de noviembre</fecha>
-    <hora>19:30</hora>
-    <url>https://livetv.sx/es/eventinfo/677112003__/</url>
-    <datetime_iso>2026-11-29T19:30:00</datetime_iso>
-    <streams total="0" />
-  </evento>
-  <evento id="371">
-    <nombre>Finlandia (M) Sub-19 –   Portugal (M) Sub-19</nombre>
-    <deporte>Fútbol</deporte>
-    <competicion>Mujeres. Campeonato de Europa Sub-19. Calificación</competicion>
-    <fecha>29 de noviembre</fecha>
-    <hora>19:30</hora>
-    <url>https://livetv.sx/es/eventinfo/676529427__/</url>
-    <datetime_iso>2026-11-29T19:30:00</datetime_iso>
-    <streams total="0" />
-  </evento>
-  <evento id="372">
-    <nombre>Standard Lieja – Brujas</nombre>
-    <deporte>Fútbol</deporte>
-    <competicion>Bélgica. Pro League</competicion>
-    <fecha>29 de noviembre</fecha>
-    <hora>19:30</hora>
-    <url>https://livetv.sx/es/eventinfo/677111410__/</url>
-    <datetime_iso>2026-11-29T19:30:00</datetime_iso>
-    <streams total="0" />
-  </evento>
-  <evento id="373">
-    <nombre>Cádiz – Córdoba</nombre>
-    <deporte>Fútbol</deporte>
-    <competicion>España. Segunda División</competicion>
-    <fecha>29 de noviembre</fecha>
-    <hora>19:30</hora>
-    <url>https://livetv.sx/es/eventinfo/677112028__/</url>
-    <datetime_iso>2026-11-29T19:30:00</datetime_iso>
-    <streams total="0" />
-  </evento>
-  <evento id="374">
-    <nombre>Sibenik (W) – Zadar Plus (W)</nombre>
-    <deporte>Baloncesto</deporte>
-    <competicion>Croacia. Mujeres. Premijer Liga</competicion>
-    <fecha>29 de noviembre</fecha>
-    <hora>19:30</hora>
-    <url>https://livetv.sx/es/eventinfo/718446875_sibenik_w_zadar_plus_w/</url>
-    <datetime_iso>2026-11-29T19:30:00</datetime_iso>
-    <streams total="0" />
-  </evento>
-  <evento id="375">
-    <nombre>Malta (M) –  Kosovo (M)</nombre>
+  <evento id="73">
+    <nombre>Túnez (M) –  Rusia (M)</nombre>
     <deporte>Fútbol</deporte>
     <competicion>Mujeres. Partido amistoso. Selecciones</competicion>
-    <fecha>29 de noviembre</fecha>
-    <hora>20:00</hora>
-    <url>https://livetv.sx/es/eventinfo/718309749__/</url>
-    <datetime_iso>2026-11-29T20:00:00</datetime_iso>
+    <fecha>30 de noviembre</fecha>
+    <hora>19:00</hora>
+    <url>https://livetv.sx/es/eventinfo/730065808__/</url>
+    <datetime_iso>2026-11-30T19:00:00</datetime_iso>
     <streams total="0" />
   </evento>
-  <evento id="376">
-    <nombre>Rapid Bucarest – Botosani</nombre>
+  <evento id="74">
+    <nombre>Mauritania (M) –  Gambia (M)</nombre>
     <deporte>Fútbol</deporte>
-    <competicion>Rumania. Liga 1</competicion>
-    <fecha>29 de noviembre</fecha>
-    <hora>20:00</hora>
-    <url>https://livetv.sx/es/eventinfo/673069533__/</url>
-    <datetime_iso>2026-11-29T20:00:00</datetime_iso>
+    <competicion>Mujeres. Partido amistoso. Selecciones</competicion>
+    <fecha>30 de noviembre</fecha>
+    <hora>19:00</hora>
+    <url>https://livetv.sx/es/eventinfo/730065809__/</url>
+    <datetime_iso>2026-11-30T19:00:00</datetime_iso>
     <streams total="0" />
   </evento>
-  <evento id="377">
-    <nombre>Gil Vicente – Estoril Praia</nombre>
+  <evento id="75">
+    <nombre>Algeria (M) –  Nigeria (M)</nombre>
     <deporte>Fútbol</deporte>
-    <competicion>Portugal. Primeira Liga</competicion>
-    <fecha>29 de noviembre</fecha>
-    <hora>20:00</hora>
-    <url>https://livetv.sx/es/eventinfo/677191657__/</url>
-    <datetime_iso>2026-11-29T20:00:00</datetime_iso>
+    <competicion>Mujeres. Partido amistoso. Selecciones</competicion>
+    <fecha>30 de noviembre</fecha>
+    <hora>19:00</hora>
+    <url>https://livetv.sx/es/eventinfo/730065810__/</url>
+    <datetime_iso>2026-11-30T19:00:00</datetime_iso>
     <streams total="0" />
   </evento>
-  <evento id="378">
-    <nombre>Halifax Mooseheads – Armada BLB</nombre>
-    <deporte>Hockey</deporte>
-    <competicion>Canadá. QMJHL</competicion>
-    <fecha>29 de noviembre</fecha>
-    <hora>20:00</hora>
-    <url>https://livetv.sx/es/eventinfo/677190953__/</url>
-    <datetime_iso>2026-11-29T20:00:00</datetime_iso>
-    <streams total="0" />
-  </evento>
-  <evento id="379">
-    <nombre>Schwenninger – Grizzlys Wolfsburgo</nombre>
-    <deporte>Hockey</deporte>
-    <competicion>Alemania. DEL</competicion>
-    <fecha>29 de noviembre</fecha>
-    <hora>20:00</hora>
-    <url>https://livetv.sx/es/eventinfo/677190300__/</url>
-    <datetime_iso>2026-11-29T20:00:00</datetime_iso>
-    <streams total="0" />
-  </evento>
-  <evento id="380">
-    <nombre>Lavovi (W) – Mladi Krajisnik (W)</nombre>
-    <deporte>Baloncesto</deporte>
-    <competicion>Bosnia y Herzegovina. Mujeres. Prvenstvo</competicion>
-    <fecha>29 de noviembre</fecha>
-    <hora>20:00</hora>
-    <url>https://livetv.sx/es/eventinfo/718371907_lavovi_w_mladi_krajisnik_w/</url>
-    <datetime_iso>2026-11-29T20:00:00</datetime_iso>
-    <streams total="0" />
-  </evento>
-  <evento id="381">
-    <nombre>Serbia – Italia</nombre>
+  <evento id="76">
+    <nombre>Hungría – Eslovenia</nombre>
     <deporte>Baloncesto</deporte>
     <competicion>Clasificación para la Copa Mundial. Europa</competicion>
-    <fecha>29 de noviembre</fecha>
-    <hora>20:00</hora>
-    <url>https://livetv.sx/es/eventinfo/677191557__/</url>
-    <datetime_iso>2026-11-29T20:00:00</datetime_iso>
+    <fecha>30 de noviembre</fecha>
+    <hora>19:00</hora>
+    <url>https://livetv.sx/es/eventinfo/680985551__/</url>
+    <datetime_iso>2026-11-30T19:00:00</datetime_iso>
     <streams total="0" />
   </evento>
-  <evento id="382">
-    <nombre>Delta Porto Viro – Reggio Emilia</nombre>
-    <deporte>Voleibol</deporte>
-    <competicion>Italia. Serie A2</competicion>
-    <fecha>29 de noviembre</fecha>
-    <hora>20:00</hora>
-    <url>https://livetv.sx/es/eventinfo/677190741__/</url>
-    <datetime_iso>2026-11-29T20:00:00</datetime_iso>
-    <streams total="0" />
-  </evento>
-  <evento id="383">
-    <nombre>Gimnazijalac (W) – Jedinstvo (W)</nombre>
-    <deporte>Voleibol</deporte>
-    <competicion>Montenegro. Primera División</competicion>
-    <fecha>29 de noviembre</fecha>
-    <hora>20:00</hora>
-    <url>https://livetv.sx/es/eventinfo/713875475_gimnazijalac_w_jedinstvo_w/</url>
-    <datetime_iso>2026-11-29T20:00:00</datetime_iso>
-    <streams total="0" />
-  </evento>
-  <evento id="384">
-    <nombre>San Lorenzo – Monteros</nombre>
-    <deporte>Voleibol</deporte>
-    <competicion>Argentina. LVA</competicion>
-    <fecha>29 de noviembre</fecha>
-    <hora>20:00</hora>
-    <url>https://livetv.sx/es/eventinfo/677189923__/</url>
-    <datetime_iso>2026-11-29T20:00:00</datetime_iso>
-    <streams total="0" />
-  </evento>
-  <evento id="385">
-    <nombre>Gimnazijalac (W) – Jedinstvo (W)</nombre>
-    <deporte>Voleibol</deporte>
-    <competicion>Montenegro. Mujeres. Superliga</competicion>
-    <fecha>29 de noviembre</fecha>
-    <hora>20:00</hora>
-    <url>https://livetv.sx/es/eventinfo/718561672_gimnazijalac_w_jedinstvo_w/</url>
-    <datetime_iso>2026-11-29T20:00:00</datetime_iso>
-    <streams total="0" />
-  </evento>
-  <evento id="386">
-    <nombre>Union Saint-Gilloise – Gante</nombre>
-    <deporte>Fútbol</deporte>
-    <competicion>Bélgica. Pro League</competicion>
-    <fecha>29 de noviembre</fecha>
-    <hora>20:15</hora>
-    <url>https://livetv.sx/es/eventinfo/677232691__/</url>
-    <datetime_iso>2026-11-29T20:15:00</datetime_iso>
-    <streams total="0" />
-  </evento>
-  <evento id="387">
-    <nombre>Viking – Valerenga</nombre>
-    <deporte>Fútbol</deporte>
-    <competicion>Noruega. Eliteserien</competicion>
-    <fecha>29 de noviembre</fecha>
-    <hora>20:15</hora>
-    <url>https://livetv.sx/es/eventinfo/677234078__/</url>
-    <datetime_iso>2026-11-29T20:15:00</datetime_iso>
-    <streams total="0" />
-  </evento>
-  <evento id="388">
-    <nombre>Ingolstadt – Ratisbona</nombre>
-    <deporte>Fútbol</deporte>
-    <competicion>Alemania. 3 Bundesliga</competicion>
-    <fecha>29 de noviembre</fecha>
-    <hora>20:30</hora>
-    <url>https://livetv.sx/es/eventinfo/677275472__/</url>
-    <datetime_iso>2026-11-29T20:30:00</datetime_iso>
-    <streams total="0" />
-  </evento>
-  <evento id="389">
-    <nombre>Arezzo – Pisa</nombre>
-    <deporte>Fútbol</deporte>
-    <competicion>Italia. Serie B</competicion>
-    <fecha>29 de noviembre</fecha>
-    <hora>20:30</hora>
-    <url>https://livetv.sx/es/eventinfo/677277058__/</url>
-    <datetime_iso>2026-11-29T20:30:00</datetime_iso>
-    <streams total="0" />
-  </evento>
-  <evento id="390">
-    <nombre>Dortmund – Leverkusen</nombre>
-    <deporte>Fútbol</deporte>
-    <competicion>Alemania. Bundesliga</competicion>
-    <fecha>29 de noviembre</fecha>
-    <hora>20:30</hora>
-    <url>https://livetv.sx/es/eventinfo/677275528__/</url>
-    <datetime_iso>2026-11-29T20:30:00</datetime_iso>
-    <streams total="0" />
-  </evento>
-  <evento id="391">
-    <nombre>Salcedo – Moca</nombre>
-    <deporte>Fútbol</deporte>
-    <competicion>República Dominicana. LDF</competicion>
-    <fecha>29 de noviembre</fecha>
-    <hora>20:30</hora>
-    <url>https://livetv.sx/es/eventinfo/726709409__/</url>
-    <datetime_iso>2026-11-29T20:30:00</datetime_iso>
-    <streams total="0" />
-  </evento>
-  <evento id="392">
-    <nombre>Magpies – Europa</nombre>
-    <deporte>Fútbol</deporte>
-    <competicion>Gibraltar. Primera División</competicion>
-    <fecha>29 de noviembre</fecha>
-    <hora>20:30</hora>
-    <url>https://livetv.sx/es/eventinfo/677275607__/</url>
-    <datetime_iso>2026-11-29T20:30:00</datetime_iso>
-    <streams total="0" />
-  </evento>
-  <evento id="393">
-    <nombre>AEK – PAOK</nombre>
-    <deporte>Fútbol</deporte>
-    <competicion>Grecia. Super League</competicion>
-    <fecha>29 de noviembre</fecha>
-    <hora>21:00</hora>
-    <url>https://livetv.sx/es/eventinfo/677357570__/</url>
-    <datetime_iso>2026-11-29T21:00:00</datetime_iso>
-    <streams total="0" />
-  </evento>
-  <evento id="394">
-    <nombre>Inter Club Escaldes – Casa de Portugal</nombre>
-    <deporte>Fútbol</deporte>
-    <competicion>Andorra. Primera División</competicion>
-    <fecha>29 de noviembre</fecha>
-    <hora>21:00</hora>
-    <url>https://livetv.sx/es/eventinfo/677357103__/</url>
-    <datetime_iso>2026-11-29T21:00:00</datetime_iso>
-    <streams total="0" />
-  </evento>
-  <evento id="395">
-    <nombre>USM Alger – Real Bamako</nombre>
-    <deporte>Fútbol</deporte>
-    <competicion>Copa Confederaciones CAF</competicion>
-    <fecha>29 de noviembre</fecha>
-    <hora>21:00</hora>
-    <url>https://livetv.sx/es/eventinfo/672891459__/</url>
-    <datetime_iso>2026-11-29T21:00:00</datetime_iso>
-    <streams total="0" />
-  </evento>
-  <evento id="396">
-    <nombre>Ibis – América PE</nombre>
-    <deporte>Fútbol</deporte>
-    <competicion>Brasil. Campeonato Pernambucano</competicion>
-    <fecha>29 de noviembre</fecha>
-    <hora>21:00</hora>
-    <url>https://livetv.sx/es/eventinfo/726849144__/</url>
-    <datetime_iso>2026-11-29T21:00:00</datetime_iso>
-    <streams total="0" />
-  </evento>
-  <evento id="397">
-    <nombre>Vitória-BA – Santos-SP</nombre>
-    <deporte>Fútbol</deporte>
-    <competicion>Brasil. Serie A</competicion>
-    <fecha>29 de noviembre</fecha>
-    <hora>21:00</hora>
-    <url>https://livetv.sx/es/eventinfo/677357295__/</url>
-    <datetime_iso>2026-11-29T21:00:00</datetime_iso>
-    <streams total="0" />
-  </evento>
-  <evento id="398">
-    <nombre>Coritiba – Flamengo-RJ</nombre>
-    <deporte>Fútbol</deporte>
-    <competicion>Brasil. Serie A</competicion>
-    <fecha>29 de noviembre</fecha>
-    <hora>21:00</hora>
-    <url>https://livetv.sx/es/eventinfo/677357296__/</url>
-    <datetime_iso>2026-11-29T21:00:00</datetime_iso>
-    <streams total="0" />
-  </evento>
-  <evento id="399">
-    <nombre>NEC – Twente</nombre>
-    <deporte>Fútbol</deporte>
-    <competicion>Países Bajos. Eredivisie</competicion>
-    <fecha>29 de noviembre</fecha>
-    <hora>21:00</hora>
-    <url>https://livetv.sx/es/eventinfo/677358581__/</url>
-    <datetime_iso>2026-11-29T21:00:00</datetime_iso>
-    <streams total="0" />
-  </evento>
-  <evento id="400">
-    <nombre>Chicago – Minnesota</nombre>
-    <deporte>Hockey</deporte>
-    <competicion>No especificado</competicion>
-    <fecha>29 de noviembre</fecha>
-    <hora>21:00</hora>
-    <url>https://livetv.sx/es/eventinfo/677358702__/</url>
-    <datetime_iso>2026-11-29T21:00:00</datetime_iso>
-    <streams total="0" />
-  </evento>
-  <evento id="401">
-    <nombre>Cape Breton Eagles – Moncton Wildcats</nombre>
-    <deporte>Hockey</deporte>
-    <competicion>Canadá. QMJHL</competicion>
-    <fecha>29 de noviembre</fecha>
-    <hora>21:00</hora>
-    <url>https://livetv.sx/es/eventinfo/677358142__/</url>
-    <datetime_iso>2026-11-29T21:00:00</datetime_iso>
-    <streams total="0" />
-  </evento>
-  <evento id="402">
-    <nombre>Manitoba Moose – Belleville Senators</nombre>
-    <deporte>Hockey</deporte>
-    <competicion>EUA. AHL</competicion>
-    <fecha>29 de noviembre</fecha>
-    <hora>21:00</hora>
-    <url>https://livetv.sx/es/eventinfo/677359256__/</url>
-    <datetime_iso>2026-11-29T21:00:00</datetime_iso>
-    <streams total="0" />
-  </evento>
-  <evento id="403">
-    <nombre>Líbano – China</nombre>
+  <evento id="77">
+    <nombre>Partizan – Lovcen</nombre>
     <deporte>Baloncesto</deporte>
-    <competicion>Clasificación para la Copa Mundial. Asia</competicion>
-    <fecha>29 de noviembre</fecha>
-    <hora>21:00</hora>
-    <url>https://livetv.sx/es/eventinfo/677358724__/</url>
-    <datetime_iso>2026-11-29T21:00:00</datetime_iso>
+    <competicion>Montenegro. Primera División</competicion>
+    <fecha>30 de noviembre</fecha>
+    <hora>19:00</hora>
+    <url>https://livetv.sx/es/eventinfo/718376438_partizan_lovcen/</url>
+    <datetime_iso>2026-11-30T19:00:00</datetime_iso>
     <streams total="0" />
   </evento>
-  <evento id="404">
-    <nombre>Jagiellonia – Radomiak</nombre>
-    <deporte>Fútbol</deporte>
-    <competicion>Polonia. Ekstraklasa</competicion>
-    <fecha>29 de noviembre</fecha>
-    <hora>21:15</hora>
-    <url>https://livetv.sx/es/eventinfo/677401248__/</url>
-    <datetime_iso>2026-11-29T21:15:00</datetime_iso>
-    <streams total="0" />
-  </evento>
-  <evento id="405">
-    <nombre>Rzeszow (M) –  Bydgoszcz (M)</nombre>
-    <deporte>Voleibol</deporte>
-    <competicion>Polonia. Mujeres. MP</competicion>
-    <fecha>29 de noviembre</fecha>
-    <hora>21:30</hora>
-    <url>https://livetv.sx/es/eventinfo/677029913__/</url>
-    <datetime_iso>2026-11-29T21:30:00</datetime_iso>
-    <streams total="0" />
-  </evento>
-  <evento id="406">
-    <nombre>Lyon – AS Mónaco</nombre>
-    <deporte>Fútbol</deporte>
-    <competicion>Francia. Ligue 1</competicion>
-    <fecha>29 de noviembre</fecha>
-    <hora>21:45</hora>
-    <url>https://livetv.sx/es/eventinfo/677489726__/</url>
-    <datetime_iso>2026-11-29T21:45:00</datetime_iso>
-    <streams total="0" />
-  </evento>
-  <evento id="407">
-    <nombre>Como – Juventus</nombre>
+  <evento id="78">
+    <nombre>Lecce – Atalanta</nombre>
     <deporte>Fútbol</deporte>
     <competicion>Italia. Serie A</competicion>
-    <fecha>29 de noviembre</fecha>
-    <hora>21:45</hora>
-    <url>https://livetv.sx/es/eventinfo/677488134__/</url>
-    <datetime_iso>2026-11-29T21:45:00</datetime_iso>
+    <fecha>30 de noviembre</fecha>
+    <hora>19:30</hora>
+    <url>https://livetv.sx/es/eventinfo/681061241__/</url>
+    <datetime_iso>2026-11-30T19:30:00</datetime_iso>
     <streams total="0" />
   </evento>
-  <evento id="408">
-    <nombre>Real Sociedad – Sevilla</nombre>
+  <evento id="79">
+    <nombre>Israel – Letonia</nombre>
+    <deporte>Baloncesto</deporte>
+    <competicion>Clasificación para la Copa Mundial. Europa</competicion>
+    <fecha>30 de noviembre</fecha>
+    <hora>19:30</hora>
+    <url>https://livetv.sx/es/eventinfo/681063472__/</url>
+    <datetime_iso>2026-11-30T19:30:00</datetime_iso>
+    <streams total="0" />
+  </evento>
+  <evento id="80">
+    <nombre>Sonay Kartal (M) –  Barbora Palicova (M)</nombre>
+    <deporte>Tenis</deporte>
+    <competicion>WTA. Angers</competicion>
+    <fecha>30 de noviembre</fecha>
+    <hora>19:30</hora>
+    <url>https://livetv.sx/es/eventinfo/727051068__/</url>
+    <datetime_iso>2026-11-30T19:30:00</datetime_iso>
+    <streams total="0" />
+  </evento>
+  <evento id="81">
+    <nombre>Besiktas – Galatasaray</nombre>
     <deporte>Fútbol</deporte>
-    <competicion>España. Primera División</competicion>
-    <fecha>29 de noviembre</fecha>
-    <hora>22:00</hora>
-    <url>https://livetv.sx/es/eventinfo/677533387__/</url>
-    <datetime_iso>2026-11-29T22:00:00</datetime_iso>
+    <competicion>Turquía. Superliga</competicion>
+    <fecha>30 de noviembre</fecha>
+    <hora>20:00</hora>
+    <url>https://livetv.sx/es/eventinfo/681145354__/</url>
+    <datetime_iso>2026-11-30T20:00:00</datetime_iso>
     <streams total="0" />
   </evento>
-  <evento id="409">
-    <nombre>Herediano – Municipal Liberia</nombre>
+  <evento id="82">
+    <nombre>Academica – Torreense</nombre>
     <deporte>Fútbol</deporte>
-    <competicion>Costa Rica. Primera División</competicion>
-    <fecha>29 de noviembre</fecha>
-    <hora>22:00</hora>
-    <url>https://livetv.sx/es/eventinfo/677533753__/</url>
-    <datetime_iso>2026-11-29T22:00:00</datetime_iso>
+    <competicion>Portugal. Segunda Liga</competicion>
+    <fecha>30 de noviembre</fecha>
+    <hora>20:00</hora>
+    <url>https://livetv.sx/es/eventinfo/681144868__/</url>
+    <datetime_iso>2026-11-30T20:00:00</datetime_iso>
     <streams total="0" />
   </evento>
-  <evento id="410">
-    <nombre>Rosario Central – Barracas Central</nombre>
+  <evento id="83">
+    <nombre>Países Bajos (M) Sub-23 –   Suecia (M) Sub-23</nombre>
     <deporte>Fútbol</deporte>
-    <competicion>Argentina. Liga Profesional</competicion>
-    <fecha>29 de noviembre</fecha>
-    <hora>22:00</hora>
-    <url>https://livetv.sx/es/eventinfo/707627848__/</url>
-    <datetime_iso>2026-11-29T22:00:00</datetime_iso>
+    <competicion>Mujeres. Partido amistoso Sub-23</competicion>
+    <fecha>30 de noviembre</fecha>
+    <hora>20:00</hora>
+    <url>https://livetv.sx/es/eventinfo/730164491__/</url>
+    <datetime_iso>2026-11-30T20:00:00</datetime_iso>
     <streams total="0" />
   </evento>
-  <evento id="411">
-    <nombre>Union Touarga – KACM</nombre>
+  <evento id="84">
+    <nombre>Korona Kielce – Cracovie</nombre>
     <deporte>Fútbol</deporte>
-    <competicion>Marruecos. Botola Pro</competicion>
-    <fecha>29 de noviembre</fecha>
-    <hora>22:00</hora>
-    <url>https://livetv.sx/es/eventinfo/715143516__/</url>
-    <datetime_iso>2026-11-29T22:00:00</datetime_iso>
+    <competicion>Polonia. Ekstraklasa</competicion>
+    <fecha>30 de noviembre</fecha>
+    <hora>20:00</hora>
+    <url>https://livetv.sx/es/eventinfo/681144848__/</url>
+    <datetime_iso>2026-11-30T20:00:00</datetime_iso>
     <streams total="0" />
   </evento>
-  <evento id="412">
-    <nombre>Almería – Sporting Gijon</nombre>
+  <evento id="85">
+    <nombre>Lillestroem – HamKam</nombre>
+    <deporte>Fútbol</deporte>
+    <competicion>Noruega. Eliteserien</competicion>
+    <fecha>30 de noviembre</fecha>
+    <hora>20:00</hora>
+    <url>https://livetv.sx/es/eventinfo/681144613__/</url>
+    <datetime_iso>2026-11-30T20:00:00</datetime_iso>
+    <streams total="0" />
+  </evento>
+  <evento id="86">
+    <nombre>OB – Nordsjaelland</nombre>
+    <deporte>Fútbol</deporte>
+    <competicion>Dinamarca. Superliga</competicion>
+    <fecha>30 de noviembre</fecha>
+    <hora>20:00</hora>
+    <url>https://livetv.sx/es/eventinfo/681143666__/</url>
+    <datetime_iso>2026-11-30T20:00:00</datetime_iso>
+    <streams total="0" />
+  </evento>
+  <evento id="87">
+    <nombre>U Craiova – Dinamo de Bucarest</nombre>
+    <deporte>Fútbol</deporte>
+    <competicion>Rumania. Liga 1</competicion>
+    <fecha>30 de noviembre</fecha>
+    <hora>20:00</hora>
+    <url>https://livetv.sx/es/eventinfo/673069527__/</url>
+    <datetime_iso>2026-11-30T20:00:00</datetime_iso>
+    <streams total="0" />
+  </evento>
+  <evento id="88">
+    <nombre>Maccabi Netanya – Hapoel Beerseba</nombre>
+    <deporte>Fútbol</deporte>
+    <competicion>Israel. Liga Premier</competicion>
+    <fecha>30 de noviembre</fecha>
+    <hora>20:00</hora>
+    <url>https://livetv.sx/es/eventinfo/681143798__/</url>
+    <datetime_iso>2026-11-30T20:00:00</datetime_iso>
+    <streams total="0" />
+  </evento>
+  <evento id="89">
+    <nombre>Nashville – Ottawa</nombre>
+    <deporte>Hockey</deporte>
+    <competicion>No especificado</competicion>
+    <fecha>30 de noviembre</fecha>
+    <hora>20:00</hora>
+    <url>https://livetv.sx/es/eventinfo/681144713__/</url>
+    <datetime_iso>2026-11-30T20:00:00</datetime_iso>
+    <streams total="0" />
+  </evento>
+  <evento id="90">
+    <nombre>MoDo (M) –  SDE (M)</nombre>
+    <deporte>Hockey</deporte>
+    <competicion>Suecia. Mujeres. SDHL</competicion>
+    <fecha>30 de noviembre</fecha>
+    <hora>20:00</hora>
+    <url>https://livetv.sx/es/eventinfo/726992237__/</url>
+    <datetime_iso>2026-11-30T20:00:00</datetime_iso>
+    <streams total="0" />
+  </evento>
+  <evento id="91">
+    <nombre>Halkida – Panionios</nombre>
+    <deporte>Baloncesto</deporte>
+    <competicion>Grecia. A2 Ethniki</competicion>
+    <fecha>30 de noviembre</fecha>
+    <hora>20:00</hora>
+    <url>https://livetv.sx/es/eventinfo/718166085_halkida_panionios/</url>
+    <datetime_iso>2026-11-30T20:00:00</datetime_iso>
+    <streams total="0" />
+  </evento>
+  <evento id="92">
+    <nombre>Palestina – Bahréin</nombre>
+    <deporte>Baloncesto</deporte>
+    <competicion>Copa Asiática. Clasificatoria</competicion>
+    <fecha>30 de noviembre</fecha>
+    <hora>20:00</hora>
+    <url>https://livetv.sx/es/eventinfo/713608349_palestine_bahrain/</url>
+    <datetime_iso>2026-11-30T20:00:00</datetime_iso>
+    <streams total="0" />
+  </evento>
+  <evento id="93">
+    <nombre>Breno Braga – Maxime Janvier</nombre>
+    <deporte>Tenis</deporte>
+    <competicion>ATP Challenger. Temuco</competicion>
+    <fecha>30 de noviembre</fecha>
+    <hora>20:00</hora>
+    <url>https://livetv.sx/es/eventinfo/727718152__/</url>
+    <datetime_iso>2026-11-30T20:00:00</datetime_iso>
+    <streams total="0" />
+  </evento>
+  <evento id="94">
+    <nombre>Maria Aran Teixido Garcia (M) –  Carolina Alves (M)</nombre>
+    <deporte>Tenis</deporte>
+    <competicion>WTA. Quito</competicion>
+    <fecha>30 de noviembre</fecha>
+    <hora>20:00</hora>
+    <url>https://livetv.sx/es/eventinfo/731679585__/</url>
+    <datetime_iso>2026-11-30T20:00:00</datetime_iso>
+    <streams total="0" />
+  </evento>
+  <evento id="95">
+    <nombre>Valentina Vargas (M) –  Laura Pigossi (M)</nombre>
+    <deporte>Tenis</deporte>
+    <competicion>WTA. Quito</competicion>
+    <fecha>30 de noviembre</fecha>
+    <hora>20:00</hora>
+    <url>https://livetv.sx/es/eventinfo/731679586__/</url>
+    <datetime_iso>2026-11-30T20:00:00</datetime_iso>
+    <streams total="0" />
+  </evento>
+  <evento id="96">
+    <nombre>Bielsko-Biala (M) –  Chemik Police (M)</nombre>
+    <deporte>Voleibol</deporte>
+    <competicion>Polonia. Mujeres. MP</competicion>
+    <fecha>30 de noviembre</fecha>
+    <hora>20:00</hora>
+    <url>https://livetv.sx/es/eventinfo/680985590__/</url>
+    <datetime_iso>2026-11-30T20:00:00</datetime_iso>
+    <streams total="0" />
+  </evento>
+  <evento id="97">
+    <nombre>Alemania – Polonia</nombre>
+    <deporte>Baloncesto</deporte>
+    <competicion>Clasificación para la Copa Mundial. Europa</competicion>
+    <fecha>30 de noviembre</fecha>
+    <hora>20:30</hora>
+    <url>https://livetv.sx/es/eventinfo/681235277__/</url>
+    <datetime_iso>2026-11-30T20:30:00</datetime_iso>
+    <streams total="0" />
+  </evento>
+  <evento id="98">
+    <nombre>Daniel Dutra da Silva – Matt Kuhar</nombre>
+    <deporte>Tenis</deporte>
+    <competicion>ATP Challenger. Temuco</competicion>
+    <fecha>30 de noviembre</fecha>
+    <hora>20:30</hora>
+    <url>https://livetv.sx/es/eventinfo/727718148__/</url>
+    <datetime_iso>2026-11-30T20:30:00</datetime_iso>
+    <streams total="0" />
+  </evento>
+  <evento id="99">
+    <nombre>Croacia – Países Bajos</nombre>
+    <deporte>Baloncesto</deporte>
+    <competicion>Clasificación para la Copa Mundial. Europa</competicion>
+    <fecha>30 de noviembre</fecha>
+    <hora>21:00</hora>
+    <url>https://livetv.sx/es/eventinfo/681323421__/</url>
+    <datetime_iso>2026-11-30T21:00:00</datetime_iso>
+    <streams total="0" />
+  </evento>
+  <evento id="100">
+    <nombre>Carlos Maria Zarate – Luka Bojicic Ono</nombre>
+    <deporte>Tenis</deporte>
+    <competicion>ATP Challenger. Temuco</competicion>
+    <fecha>30 de noviembre</fecha>
+    <hora>21:00</hora>
+    <url>https://livetv.sx/es/eventinfo/727718149__/</url>
+    <datetime_iso>2026-11-30T21:00:00</datetime_iso>
+    <streams total="0" />
+  </evento>
+  <evento id="101">
+    <nombre>Manon Leonard (M) –  Teodora Kostovic (M)</nombre>
+    <deporte>Tenis</deporte>
+    <competicion>WTA. Angers</competicion>
+    <fecha>30 de noviembre</fecha>
+    <hora>21:00</hora>
+    <url>https://livetv.sx/es/eventinfo/727051077__/</url>
+    <datetime_iso>2026-11-30T21:00:00</datetime_iso>
+    <streams total="0" />
+  </evento>
+  <evento id="102">
+    <nombre>Real Oviedo – Celta de Vigo B</nombre>
     <deporte>Fútbol</deporte>
     <competicion>España. Segunda División</competicion>
-    <fecha>29 de noviembre</fecha>
-    <hora>22:00</hora>
-    <url>https://livetv.sx/es/eventinfo/677533413__/</url>
-    <datetime_iso>2026-11-29T22:00:00</datetime_iso>
+    <fecha>30 de noviembre</fecha>
+    <hora>21:30</hora>
+    <url>https://livetv.sx/es/eventinfo/681406620__/</url>
+    <datetime_iso>2026-11-30T21:30:00</datetime_iso>
     <streams total="0" />
   </evento>
-  <evento id="413">
-    <nombre>Sport Huancayo – Universitario</nombre>
+  <evento id="103">
+    <nombre>Latina – Grosseto</nombre>
     <deporte>Fútbol</deporte>
-    <competicion>Perú. Liga 1</competicion>
-    <fecha>29 de noviembre</fecha>
+    <competicion>Italia. Serie C. Grupo B</competicion>
+    <fecha>30 de noviembre</fecha>
+    <hora>21:30</hora>
+    <url>https://livetv.sx/es/eventinfo/681406754__/</url>
+    <datetime_iso>2026-11-30T21:30:00</datetime_iso>
+    <streams total="0" />
+  </evento>
+  <evento id="104">
+    <nombre>Catanzaro – Avellino</nombre>
+    <deporte>Fútbol</deporte>
+    <competicion>Italia. Serie B</competicion>
+    <fecha>30 de noviembre</fecha>
+    <hora>21:30</hora>
+    <url>https://livetv.sx/es/eventinfo/681406673__/</url>
+    <datetime_iso>2026-11-30T21:30:00</datetime_iso>
+    <streams total="0" />
+  </evento>
+  <evento id="105">
+    <nombre>Francia – Suecia</nombre>
+    <deporte>Baloncesto</deporte>
+    <competicion>Clasificación para la Copa Mundial. Europa</competicion>
+    <fecha>30 de noviembre</fecha>
+    <hora>21:30</hora>
+    <url>https://livetv.sx/es/eventinfo/681407638__/</url>
+    <datetime_iso>2026-11-30T21:30:00</datetime_iso>
+    <streams total="0" />
+  </evento>
+  <evento id="106">
+    <nombre>Dos Santos / Dickerson – Fancutt / Ayeni</nombre>
+    <deporte>Tenis</deporte>
+    <competicion>ATP Challenger. Temuco. Doubles</competicion>
+    <fecha>30 de noviembre</fecha>
+    <hora>21:30</hora>
+    <url>https://livetv.sx/es/eventinfo/726705400__/</url>
+    <datetime_iso>2026-11-30T21:30:00</datetime_iso>
+    <streams total="0" />
+  </evento>
+  <evento id="107">
+    <nombre>Projekt Warszawa – Trefl Gdansk</nombre>
+    <deporte>Voleibol</deporte>
+    <competicion>Polonia. PlusLiga</competicion>
+    <fecha>30 de noviembre</fecha>
+    <hora>21:30</hora>
+    <url>https://livetv.sx/es/eventinfo/680985618__/</url>
+    <datetime_iso>2026-11-30T21:30:00</datetime_iso>
+    <streams total="0" />
+  </evento>
+  <evento id="108">
+    <nombre>Futura Giovani (M) –  Clai Imola (M)</nombre>
+    <deporte>Voleibol</deporte>
+    <competicion>Italia. Mujeres. Serie A2</competicion>
+    <fecha>30 de noviembre</fecha>
+    <hora>21:30</hora>
+    <url>https://livetv.sx/es/eventinfo/732043084__/</url>
+    <datetime_iso>2026-11-30T21:30:00</datetime_iso>
+    <streams total="0" />
+  </evento>
+  <evento id="109">
+    <nombre>Cagliari – Milán</nombre>
+    <deporte>Fútbol</deporte>
+    <competicion>Italia. Serie A</competicion>
+    <fecha>30 de noviembre</fecha>
+    <hora>21:45</hora>
+    <url>https://livetv.sx/es/eventinfo/681442774__/</url>
+    <datetime_iso>2026-11-30T21:45:00</datetime_iso>
+    <streams total="0" />
+  </evento>
+  <evento id="110">
+    <nombre>Reggiana – Ostiamare</nombre>
+    <deporte>Fútbol</deporte>
+    <competicion>Italia. Serie C. Grupo B</competicion>
+    <fecha>30 de noviembre</fecha>
+    <hora>21:45</hora>
+    <url>https://livetv.sx/es/eventinfo/681442830__/</url>
+    <datetime_iso>2026-11-30T21:45:00</datetime_iso>
+    <streams total="0" />
+  </evento>
+  <evento id="111">
+    <nombre>Espanyol – Getafe</nombre>
+    <deporte>Fútbol</deporte>
+    <competicion>España. Primera División</competicion>
+    <fecha>30 de noviembre</fecha>
     <hora>22:00</hora>
-    <url>https://livetv.sx/es/eventinfo/706412286__/</url>
-    <datetime_iso>2026-11-29T22:00:00</datetime_iso>
+    <url>https://livetv.sx/es/eventinfo/681482802__/</url>
+    <datetime_iso>2026-11-30T22:00:00</datetime_iso>
     <streams total="0" />
   </evento>
-  <evento id="414">
-    <nombre>Quebec Remparts – Chicoutimi Sagueneens</nombre>
-    <deporte>Hockey</deporte>
-    <competicion>Canadá. QMJHL</competicion>
-    <fecha>29 de noviembre</fecha>
+  <evento id="112">
+    <nombre>Ittihad Tanger – HUSA</nombre>
+    <deporte>Fútbol</deporte>
+    <competicion>Marruecos. Botola Pro</competicion>
+    <fecha>30 de noviembre</fecha>
     <hora>22:00</hora>
-    <url>https://livetv.sx/es/eventinfo/677533723__/</url>
-    <datetime_iso>2026-11-29T22:00:00</datetime_iso>
+    <url>https://livetv.sx/es/eventinfo/715143517__/</url>
+    <datetime_iso>2026-11-30T22:00:00</datetime_iso>
     <streams total="0" />
   </evento>
-  <evento id="415">
-    <nombre>Gatineau Olympiques – Drummondville</nombre>
-    <deporte>Hockey</deporte>
-    <competicion>Canadá. QMJHL</competicion>
-    <fecha>29 de noviembre</fecha>
-    <hora>22:00</hora>
-    <url>https://livetv.sx/es/eventinfo/677533724__/</url>
-    <datetime_iso>2026-11-29T22:00:00</datetime_iso>
-    <streams total="0" />
-  </evento>
-  <evento id="416">
-    <nombre>Hartford Wolf Pack – Springfield Thunderbirds</nombre>
-    <deporte>Hockey</deporte>
-    <competicion>EUA. AHL</competicion>
-    <fecha>29 de noviembre</fecha>
-    <hora>22:00</hora>
-    <url>https://livetv.sx/es/eventinfo/677534831__/</url>
-    <datetime_iso>2026-11-29T22:00:00</datetime_iso>
-    <streams total="0" />
-  </evento>
-  <evento id="417">
-    <nombre>Wilkes-Barre/Scranton – Lehigh Valley Phantoms</nombre>
-    <deporte>Hockey</deporte>
-    <competicion>EUA. AHL</competicion>
-    <fecha>29 de noviembre</fecha>
-    <hora>22:05</hora>
-    <url>https://livetv.sx/es/eventinfo/677547760__/</url>
-    <datetime_iso>2026-11-29T22:05:00</datetime_iso>
-    <streams total="0" />
-  </evento>
-  <evento id="418">
-    <nombre>Porto – Sporting</nombre>
+  <evento id="113">
+    <nombre>Benfica – Famalicao</nombre>
     <deporte>Fútbol</deporte>
     <competicion>Portugal. Primeira Liga</competicion>
-    <fecha>29 de noviembre</fecha>
+    <fecha>30 de noviembre</fecha>
+    <hora>22:15</hora>
+    <url>https://livetv.sx/es/eventinfo/681526968__/</url>
+    <datetime_iso>2026-11-30T22:15:00</datetime_iso>
+    <streams total="0" />
+  </evento>
+  <evento id="114">
+    <nombre>Casa Pia – Braga</nombre>
+    <deporte>Fútbol</deporte>
+    <competicion>Portugal. Primeira Liga</competicion>
+    <fecha>30 de noviembre</fecha>
+    <hora>22:15</hora>
+    <url>https://livetv.sx/es/eventinfo/681526969__/</url>
+    <datetime_iso>2026-11-30T22:15:00</datetime_iso>
+    <streams total="0" />
+  </evento>
+  <evento id="115">
+    <nombre>Mushuc Runa – Técnico Univ</nombre>
+    <deporte>Fútbol</deporte>
+    <competicion>Ecuador. Serie A</competicion>
+    <fecha>30 de noviembre</fecha>
     <hora>22:30</hora>
-    <url>https://livetv.sx/es/eventinfo/677619238__/</url>
-    <datetime_iso>2026-11-29T22:30:00</datetime_iso>
+    <url>https://livetv.sx/es/eventinfo/677704748__/</url>
+    <datetime_iso>2026-11-30T22:30:00</datetime_iso>
     <streams total="0" />
   </evento>
-  <evento id="419">
-    <nombre>Cleveland – Miami</nombre>
-    <deporte>Baloncesto</deporte>
-    <competicion>No especificado</competicion>
-    <fecha>29 de noviembre</fecha>
+  <evento id="116">
+    <nombre>Carou / Arias – Villalon / Torrealba</nombre>
+    <deporte>Tenis</deporte>
+    <competicion>ATP Challenger. Temuco. Doubles</competicion>
+    <fecha>30 de noviembre</fecha>
     <hora>22:30</hora>
-    <url>https://livetv.sx/es/eventinfo/678053311__/</url>
-    <datetime_iso>2026-11-29T22:30:00</datetime_iso>
+    <url>https://livetv.sx/es/eventinfo/726705403__/</url>
+    <datetime_iso>2026-11-30T22:30:00</datetime_iso>
     <streams total="0" />
   </evento>
-  <evento id="420">
-    <nombre>Universidad Católica – Huachipato</nombre>
-    <deporte>Fútbol</deporte>
-    <competicion>Chile. Primera División</competicion>
-    <fecha>29 de noviembre</fecha>
+  <evento id="117">
+    <nombre>Soto / Cossu – Leite / Couto Loureiro</nombre>
+    <deporte>Tenis</deporte>
+    <competicion>ATP Challenger. Temuco. Doubles</competicion>
+    <fecha>30 de noviembre</fecha>
     <hora>23:00</hora>
-    <url>https://livetv.sx/es/eventinfo/677704566__/</url>
-    <datetime_iso>2026-11-29T23:00:00</datetime_iso>
-    <streams total="0" />
-  </evento>
-  <evento id="421">
-    <nombre>Deportes Concepción – Universidad de Chile</nombre>
-    <deporte>Fútbol</deporte>
-    <competicion>Chile. Primera División</competicion>
-    <fecha>29 de noviembre</fecha>
-    <hora>23:00</hora>
-    <url>https://livetv.sx/es/eventinfo/677704570__/</url>
-    <datetime_iso>2026-11-29T23:00:00</datetime_iso>
-    <streams total="0" />
-  </evento>
-  <evento id="422">
-    <nombre>Stockton Heat – Ontario Reign</nombre>
-    <deporte>Hockey</deporte>
-    <competicion>EUA. AHL</competicion>
-    <fecha>29 de noviembre</fecha>
-    <hora>23:00</hora>
-    <url>https://livetv.sx/es/eventinfo/677703949__/</url>
-    <datetime_iso>2026-11-29T23:00:00</datetime_iso>
-    <streams total="0" />
-  </evento>
-  <evento id="423">
-    <nombre>Toronto Marlies – Rochester Americans</nombre>
-    <deporte>Hockey</deporte>
-    <competicion>EUA. AHL</competicion>
-    <fecha>29 de noviembre</fecha>
-    <hora>23:00</hora>
-    <url>https://livetv.sx/es/eventinfo/677703951__/</url>
-    <datetime_iso>2026-11-29T23:00:00</datetime_iso>
-    <streams total="0" />
-  </evento>
-  <evento id="424">
-    <nombre>Chicago Wolves – Texas Stars</nombre>
-    <deporte>Hockey</deporte>
-    <competicion>EUA. AHL</competicion>
-    <fecha>29 de noviembre</fecha>
-    <hora>23:00</hora>
-    <url>https://livetv.sx/es/eventinfo/677703952__/</url>
-    <datetime_iso>2026-11-29T23:00:00</datetime_iso>
-    <streams total="0" />
-  </evento>
-  <evento id="425">
-    <nombre>Grand Rapids Griffins – Iowa Wild</nombre>
-    <deporte>Hockey</deporte>
-    <competicion>EUA. AHL</competicion>
-    <fecha>29 de noviembre</fecha>
-    <hora>23:00</hora>
-    <url>https://livetv.sx/es/eventinfo/677703953__/</url>
-    <datetime_iso>2026-11-29T23:00:00</datetime_iso>
-    <streams total="0" />
-  </evento>
-  <evento id="426">
-    <nombre>Victoriaville Tigres – Saint John Sea Dogs</nombre>
-    <deporte>Hockey</deporte>
-    <competicion>Canadá. QMJHL</competicion>
-    <fecha>29 de noviembre</fecha>
-    <hora>23:00</hora>
-    <url>https://livetv.sx/es/eventinfo/677702727__/</url>
-    <datetime_iso>2026-11-29T23:00:00</datetime_iso>
-    <streams total="0" />
-  </evento>
-  <evento id="427">
-    <nombre>Rouyn-Noranda Huskies – Charlottetown Islanders</nombre>
-    <deporte>Hockey</deporte>
-    <competicion>Canadá. QMJHL</competicion>
-    <fecha>29 de noviembre</fecha>
-    <hora>23:00</hora>
-    <url>https://livetv.sx/es/eventinfo/677702728__/</url>
-    <datetime_iso>2026-11-29T23:00:00</datetime_iso>
-    <streams total="0" />
-  </evento>
-  <evento id="428">
-    <nombre>San Antonio – Boston</nombre>
-    <deporte>Baloncesto</deporte>
-    <competicion>No especificado</competicion>
-    <fecha>29 de noviembre</fecha>
-    <hora>23:00</hora>
-    <url>https://livetv.sx/es/eventinfo/677703197__/</url>
-    <datetime_iso>2026-11-29T23:00:00</datetime_iso>
-    <streams total="0" />
-  </evento>
-  <evento id="429">
-    <nombre>Memphis – LA Lakers</nombre>
-    <deporte>Baloncesto</deporte>
-    <competicion>No especificado</competicion>
-    <fecha>29 de noviembre</fecha>
-    <hora>23:00</hora>
-    <url>https://livetv.sx/es/eventinfo/677703198__/</url>
-    <datetime_iso>2026-11-29T23:00:00</datetime_iso>
-    <streams total="0" />
-  </evento>
-  <evento id="430">
-    <nombre>Velez Sarsfield – Ferro Carril Oeste</nombre>
-    <deporte>Voleibol</deporte>
-    <competicion>Argentina. LVA</competicion>
-    <fecha>29 de noviembre</fecha>
-    <hora>23:00</hora>
-    <url>https://livetv.sx/es/eventinfo/677700874__/</url>
-    <datetime_iso>2026-11-29T23:00:00</datetime_iso>
-    <streams total="0" />
-  </evento>
-  <evento id="431">
-    <nombre>Argentina – Canadá</nombre>
-    <deporte>Baloncesto</deporte>
-    <competicion>Clasificación para la Copa Mundial. America</competicion>
-    <fecha>29 de noviembre</fecha>
-    <hora>23:10</hora>
-    <url>https://livetv.sx/es/eventinfo/677728402__/</url>
-    <datetime_iso>2026-11-29T23:10:00</datetime_iso>
-    <streams total="0" />
-  </evento>
-  <evento id="432">
-    <nombre>Inter-RS – RB Bragantino</nombre>
-    <deporte>Fútbol</deporte>
-    <competicion>Brasil. Serie A</competicion>
-    <fecha>29 de noviembre</fecha>
-    <hora>23:30</hora>
-    <url>https://livetv.sx/es/eventinfo/677782112__/</url>
-    <datetime_iso>2026-11-29T23:30:00</datetime_iso>
-    <streams total="0" />
-  </evento>
-  <evento id="433">
-    <nombre>Mirassol – Athletico-PR</nombre>
-    <deporte>Fútbol</deporte>
-    <competicion>Brasil. Serie A</competicion>
-    <fecha>29 de noviembre</fecha>
-    <hora>23:30</hora>
-    <url>https://livetv.sx/es/eventinfo/677782115__/</url>
-    <datetime_iso>2026-11-29T23:30:00</datetime_iso>
-    <streams total="0" />
-  </evento>
-  <evento id="434">
-    <nombre>Corinthians – Gremio-RS</nombre>
-    <deporte>Fútbol</deporte>
-    <competicion>Brasil. Serie A</competicion>
-    <fecha>29 de noviembre</fecha>
-    <hora>23:30</hora>
-    <url>https://livetv.sx/es/eventinfo/677782118__/</url>
-    <datetime_iso>2026-11-29T23:30:00</datetime_iso>
+    <url>https://livetv.sx/es/eventinfo/726705402__/</url>
+    <datetime_iso>2026-11-30T23:00:00</datetime_iso>
     <streams total="0" />
   </evento>
 </eventos>
